@@ -15,6 +15,9 @@ export function SiteFooter() {
             Arquivo e enciclopédia da premiação de jogos apresentada por Cellbit:
             categorias, indicados e vencedores de cada edição.
           </p>
+          <p className="mt-3 text-xs text-bone-500">
+            Projeto de fã feito por Beatriz Faria. Não é oficial nem afiliado ao Cellbit.
+          </p>
         </div>
         <nav aria-label="Rodapé">
           <p className="eyebrow mb-3">Todas as edições</p>
