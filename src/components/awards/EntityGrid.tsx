@@ -7,11 +7,24 @@ import type { Entity, VotingMethod } from "@/lib/types";
 import { methodMeta, TONE_ICON } from "./method-meta";
 
 /** Grade de jogos ou personagens com contagem de indicações e vitórias. */
-export function EntityGrid({ entities, methods }: { entities: Entity[]; methods: VotingMethod[] }) {
+export function EntityGrid({
+  entities,
+  methods,
+  year,
+}: {
+  entities: Entity[];
+  methods: VotingMethod[];
+  /** Conta só as indicações desta edição. Sem ano: todas as edições. */
+  year?: number;
+}) {
   return (
     <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
       {entities.map((entity) => {
-        const tally = tallyNominations(entity.nominations, methods);
+        const nominations = year
+          ? entity.nominations.filter((n) => n.editionYear === year)
+          : entity.nominations;
+        const tally = tallyNominations(nominations, methods);
+        const years = [...new Set(entity.nominations.map((n) => n.editionYear))];
         return (
           <li key={entity.id}>
             <Link href={entity.href} className="surface surface-interactive group flex h-full items-center gap-4 p-3">
@@ -20,6 +33,7 @@ export function EntityGrid({ entities, methods }: { entities: Entity[]; methods:
                 <EntityName name={entity.name} className="block text-pretty text-bone-50 transition-colors group-hover:text-gold-200" />
                 <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-bone-400">
                   <span>{plural(tally.nominations, "indicação", "indicações")}</span>
+                  {!year && <span className="font-mono text-[0.6875rem] text-bone-500">{years.join(" · ")}</span>}
                   {methods.map((m) => {
                     const wins = tally.winsByMethod[m.id] ?? 0;
                     if (!wins) return null;

@@ -1,0 +1,269 @@
+{
+  "edition": {
+    "name": "Cellbit Awards",
+    "year": 2025,
+    "description": "Premiação de jogos apresentada por Cellbit.",
+    "totalCategories": 11,
+    "votingMethods": [
+      {
+        "id": "chat",
+        "name": "Votação do Chat",
+        "description": "Vencedor escolhido pelo público."
+      },
+      {
+        "id": "cellbit",
+        "name": "Escolha do Cellbit",
+        "description": "Vencedor escolhido pelo próprio Cellbit."
+      }
+    ],
+    "vod": {
+      "url": "https://www.youtube.com/watch?v=cDRutfo0ue4",
+      "title": "CELLBIT AWARDS 2025 [COMPLETO]",
+      "channel": "Cellbit Lives",
+      "date": "2025-12-11"
+    }
+  },
+  "categories": [
+    {
+      "id": "multiplayer",
+      "name": "Multiplayer",
+      "nominees": [
+        { "id": "elden-ring-nightreign", "name": "Elden Ring Nightreign" },
+        { "id": "repo", "name": "R.E.P.O." },
+        { "id": "split-fiction", "name": "Split Fiction" },
+        { "id": "blood-typers", "name": "Blood Typers" }
+      ],
+      "winners": {
+        "chat": "repo",
+        "cellbit": "split-fiction"
+      },
+      "vodTimestamps": {
+        "nominees": 251,
+        "winners": {
+          "chat": 430,
+          "cellbit": 456
+        }
+      }
+    },
+    {
+      "id": "terror",
+      "name": "Terror",
+      "nominees": [
+        { "id": "white-knuckle", "name": "White Knuckle" },
+        { "id": "post-trauma", "name": "Post Trauma" },
+        { "id": "look-outside", "name": "Look Outside" },
+        { "id": "dead-letter-dept", "name": "Dead Letter Dept." },
+        { "id": "no-im-not-a-human", "name": "No, I'm Not a Human" }
+      ],
+      "winners": {
+        "chat": "no-im-not-a-human",
+        "cellbit": "white-knuckle"
+      },
+      "vodTimestamps": {
+        "nominees": 577,
+        "winners": {
+          "chat": 751,
+          "cellbit": 774
+        }
+      }
+    },
+    {
+      "id": "melhor-jogo-que-eu-nao-joguei",
+      "name": "Melhor Jogo que Eu Não Joguei",
+      "nominees": [
+        { "id": "silent-hill-f", "name": "Silent Hill f" },
+        { "id": "death-stranding-2", "name": "Death Stranding 2: On the Beach" },
+        { "id": "hades-ii", "name": "Hades II" },
+        { "id": "hell-is-us", "name": "Hell is Us" },
+        { "id": "tormented-souls-2", "name": "Tormented Souls 2" }
+      ],
+      "winners": {
+        "chat": "silent-hill-f",
+        "cellbit": "silent-hill-f"
+      },
+      "vodTimestamps": {
+        "nominees": 946,
+        "winners": {
+          "chat": 1145,
+          "cellbit": 1177
+        }
+      }
+    },
+    {
+      "id": "enigma",
+      "name": "Enigma",
+      "nominees": [
+        { "id": "blue-prince", "name": "Blue Prince" },
+        { "id": "daemon-masquerade", "name": "Daemon Masquerade" },
+        { "id": "utter-a-name", "name": "Utter a Name" },
+        { "id": "tormenture", "name": "Tormenture" },
+        { "id": "golden-idol-the-sins-of-new-wells", "name": "Golden Idol Investigations: The Sins of New Wells" }
+      ],
+      "winners": {
+        "chat": "blue-prince",
+        "cellbit": "blue-prince"
+      },
+      "vodTimestamps": {
+        "nominees": 1301,
+        "winners": {
+          "chat": 1473,
+          "cellbit": 1495
+        }
+      }
+    },
+    {
+      "id": "melhor-personagem",
+      "name": "Melhor Personagem",
+      "nominees": [
+        { "id": "susie", "name": "Susie (Deltarune)" },
+        { "id": "hornet", "name": "Hornet (Hollow Knight: Silksong)" },
+        { "id": "verso", "name": "Verso (Clair Obscur: Expedition 33)" },
+        { "id": "o-visitante", "name": "O Visitante (Look Outside)" },
+        { "id": "mt-holly", "name": "Mt. Holly, a Mansão (Blue Prince)" }
+      ],
+      "winners": {
+        "chat": "hornet",
+        "cellbit": "verso"
+      },
+      "vodTimestamps": {
+        "nominees": 1623,
+        "winners": {
+          "chat": 1843,
+          "cellbit": 1909
+        }
+      }
+    },
+    {
+      "id": "diamante-escondido",
+      "name": "Diamante Escondido",
+      "nominees": [
+        { "id": "dead-letter-dept", "name": "Dead Letter Dept." },
+        { "id": "tetradome", "name": "Tetradome" },
+        { "id": "utter-a-name", "name": "Utter a Name" },
+        { "id": "laser-tag-massacre", "name": "Laser Tag Massacre" },
+        { "id": "the-flayed-man", "name": "The Flayed Man" }
+      ],
+      "winners": {
+        "chat": "tetradome",
+        "cellbit": "dead-letter-dept"
+      },
+      "vodTimestamps": {
+        "nominees": 2042,
+        "winners": {
+          "chat": 2219,
+          "cellbit": 2263
+        }
+      }
+    },
+    {
+      "id": "melhor-jogo-que-eu-nao-joguei-mas-o-edu-jogou",
+      "name": "Melhor Jogo que Eu Não Joguei, mas o Edu Jogou",
+      "nominees": [
+        { "id": "silent-hill-f", "name": "Silent Hill f" },
+        { "id": "death-stranding-2", "name": "Death Stranding 2: On the Beach" },
+        { "id": "final-fantasy-tactics-the-ivalice-chronicles", "name": "Final Fantasy Tactics: The Ivalice Chronicles" },
+        { "id": "wuchang-fallen-feathers", "name": "Wuchang: Fallen Feathers" },
+        { "id": "like-a-dragon-pirate-yakuza-in-hawaii", "name": "Like a Dragon: Pirate Yakuza in Hawaii" }
+      ],
+      "winners": {
+        "chat": "death-stranding-2",
+        "cellbit": "death-stranding-2"
+      },
+      "vodTimestamps": {
+        "nominees": 2394,
+        "winners": {
+          "chat": 2593,
+          "cellbit": 2638
+        }
+      }
+    },
+    {
+      "id": "trilha-sonora",
+      "name": "Trilha Sonora",
+      "nominees": [
+        { "id": "deltarune", "name": "Deltarune" },
+        { "id": "clair-obscur-expedition-33", "name": "Clair Obscur: Expedition 33" },
+        { "id": "hollow-knight-silksong", "name": "Hollow Knight: Silksong" },
+        { "id": "blue-prince", "name": "Blue Prince" },
+        { "id": "the-midnight-walk", "name": "The Midnight Walk" }
+      ],
+      "winners": {
+        "chat": "clair-obscur-expedition-33",
+        "cellbit": "clair-obscur-expedition-33"
+      },
+      "vodTimestamps": {
+        "nominees": 2713,
+        "winners": {
+          "chat": 2913,
+          "cellbit": 2963
+        }
+      }
+    },
+    {
+      "id": "direcao-de-arte",
+      "name": "Direção de Arte",
+      "nominees": [
+        { "id": "clair-obscur-expedition-33", "name": "Clair Obscur: Expedition 33" },
+        { "id": "hollow-knight-silksong", "name": "Hollow Knight: Silksong" },
+        { "id": "the-midnight-walk", "name": "The Midnight Walk" },
+        { "id": "look-outside", "name": "Look Outside" },
+        { "id": "doom-the-dark-ages", "name": "Doom: The Dark Ages" }
+      ],
+      "winners": {
+        "chat": "hollow-knight-silksong",
+        "cellbit": "hollow-knight-silksong"
+      },
+      "vodTimestamps": {
+        "nominees": 3096,
+        "winners": {
+          "chat": 3278,
+          "cellbit": 3318
+        }
+      }
+    },
+    {
+      "id": "narrativa",
+      "name": "Narrativa",
+      "nominees": [
+        { "id": "blue-prince", "name": "Blue Prince" },
+        { "id": "clair-obscur-expedition-33", "name": "Clair Obscur: Expedition 33" },
+        { "id": "hollow-knight-silksong", "name": "Hollow Knight: Silksong" },
+        { "id": "golden-idol-the-sins-of-new-wells", "name": "Golden Idol Investigations: The Sins of New Wells" },
+        { "id": "deltarune", "name": "Deltarune" }
+      ],
+      "winners": {
+        "chat": "deltarune",
+        "cellbit": "clair-obscur-expedition-33"
+      },
+      "vodTimestamps": {
+        "nominees": 3428,
+        "winners": {
+          "chat": 3618,
+          "cellbit": 3676
+        }
+      }
+    },
+    {
+      "id": "jogo-do-ano",
+      "name": "Jogo do Ano",
+      "nominees": [
+        { "id": "blue-prince", "name": "Blue Prince" },
+        { "id": "white-knuckle", "name": "White Knuckle" },
+        { "id": "hollow-knight-silksong", "name": "Hollow Knight: Silksong" },
+        { "id": "look-outside", "name": "Look Outside" },
+        { "id": "clair-obscur-expedition-33", "name": "Clair Obscur: Expedition 33" }
+      ],
+      "winners": {
+        "chat": "hollow-knight-silksong",
+        "cellbit": "blue-prince"
+      },
+      "vodTimestamps": {
+        "nominees": 3750,
+        "winners": {
+          "chat": 3987,
+          "cellbit": 4209
+        }
+      }
+    }
+  ]
+}

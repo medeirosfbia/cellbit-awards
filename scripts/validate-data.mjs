@@ -8,7 +8,9 @@
  * - quantidade de categorias e de indicados declarada na edição;
  * - modalidades de votação presentes em `winners`;
  * - vencedores (não nulos) existentes entre os indicados da categoria;
- * - o mesmo id sempre com o mesmo nome dentro da edição.
+ * - o mesmo id sempre com o mesmo nome dentro da edição;
+ * - tempos do vídeo (vodTimestamps): segundos válidos, modalidades declaradas
+ *   e edition.vod presente.
  */
 import { readdirSync, readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
@@ -42,6 +44,9 @@ for (const file of files) {
     errors.push(where(`edition.year (${edition.year}) não corresponde ao nome do arquivo`));
 
   const methods = (edition.votingMethods ?? []).map((m) => m.id);
+  if (edition.vod !== undefined && !/^https:\/\/(www\.)?(youtube\.com|youtu\.be|twitch\.tv)\//.test(edition.vod.url ?? ""))
+    errors.push(where("edition.vod.url deve ser um link do YouTube ou da Twitch"));
+  const isSec = (v) => Number.isInteger(v) && v >= 0;
   if (methods.length === 0) errors.push(where("edition.votingMethods está vazio"));
 
   if (edition.totalCategories !== undefined && edition.totalCategories !== categories.length)
@@ -86,6 +91,18 @@ for (const file of files) {
       if (!methods.includes(m)) errors.push(at(`winners.${m} não é uma modalidade declarada`));
       if (winner !== null && !ids.has(winner))
         errors.push(at(`winners.${m} = "${winner}" não está entre os indicados`));
+    }
+  }
+
+  for (const c of categories) {
+    const t = c.vodTimestamps;
+    if (t === undefined) continue;
+    const at = (msg) => where(`categoria "${c.id}": vodTimestamps ${msg}`);
+    if (!edition.vod) errors.push(at("definido, mas edition.vod está ausente"));
+    if (t.nominees !== undefined && !isSec(t.nominees)) errors.push(at("nominees não é um número de segundos"));
+    for (const [m, v] of Object.entries(t.winners ?? {})) {
+      if (!methods.includes(m)) errors.push(at(`winners.${m} não é uma modalidade declarada`));
+      if (!isSec(v)) errors.push(at(`winners.${m} não é um número de segundos`));
     }
   }
 

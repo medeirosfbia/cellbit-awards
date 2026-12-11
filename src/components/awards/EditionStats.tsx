@@ -3,7 +3,7 @@ import { StatCard } from "@/components/ui/StatCard";
 import { EntityName } from "@/components/ui/EntityName";
 import { plural } from "@/lib/format";
 import type { EditionStats } from "@/lib/stats";
-import type { Edition } from "@/lib/types";
+import type { VotingMethod } from "@/lib/types";
 import { SweepBadge } from "./Badges";
 import { Leaderboard } from "./Leaderboard";
 import { methodMeta, TONE_ICON } from "./method-meta";
@@ -75,8 +75,18 @@ export function EditionLeaderboards({ stats }: { stats: EditionStats }) {
 }
 
 /** Categorias com o mesmo vencedor em todas as modalidades e com decisões divididas. */
-export function SweepsAndSplits({ stats, edition }: { stats: EditionStats; edition: Edition }) {
-  const methods = edition.votingMethods;
+export function SweepsAndSplits({
+  stats,
+  methods,
+  showYear = false,
+}: {
+  stats: EditionStats;
+  methods: VotingMethod[];
+  /** Mostra o ano junto da categoria (visão com todas as edições). */
+  showYear?: boolean;
+}) {
+  const label = (c: { name: string; editionYear: number }) =>
+    showYear ? `${c.name} · ${c.editionYear}` : c.name;
   return (
     <div className="grid gap-3 md:grid-cols-2">
       <section className="surface p-5 sm:p-6" aria-label="Vitórias em todas as modalidades">
@@ -86,13 +96,13 @@ export function SweepsAndSplits({ stats, edition }: { stats: EditionStats; editi
         </p>
         <ul className="flex flex-col gap-3">
           {stats.sweeps.map(({ category, nominee }) => (
-            <li key={category.id} className="flex flex-wrap items-center justify-between gap-2 border-b border-bone-100/6 pb-3 last:border-0 last:pb-0">
+            <li key={`${category.editionYear}-${category.id}`} className="flex flex-wrap items-center justify-between gap-2 border-b border-bone-100/6 pb-3 last:border-0 last:pb-0">
               <div className="min-w-0">
                 <Link href={nominee.href} className="text-bone-50 hover:text-gold-200">
                   <EntityName name={nominee.name} />
                 </Link>
                 <Link href={category.href} className="block text-xs text-bone-400 hover:text-gold-300">
-                  {category.name}
+                  {label(category)}
                 </Link>
               </div>
               <SweepBadge methods={methods} />
@@ -107,9 +117,9 @@ export function SweepsAndSplits({ stats, edition }: { stats: EditionStats; editi
         </p>
         <ul className="flex flex-col gap-3">
           {stats.splitDecisions.map((category) => (
-            <li key={category.id} className="border-b border-bone-100/6 pb-3 last:border-0 last:pb-0">
+            <li key={`${category.editionYear}-${category.id}`} className="border-b border-bone-100/6 pb-3 last:border-0 last:pb-0">
               <Link href={category.href} className="text-bone-50 hover:text-gold-200">
-                {category.name}
+                {label(category)}
               </Link>
               <dl className="mt-1 flex flex-col gap-0.5 text-xs text-bone-300">
                 {methods.map((m) => {
@@ -134,10 +144,10 @@ export function SweepsAndSplits({ stats, edition }: { stats: EditionStats; editi
           <p className="mt-5 border-t border-bone-100/8 pt-4 text-xs text-bone-400">
             Não incluídas por terem resultado não registrado:{" "}
             {stats.pendingResults.map(({ category, method }, i) => (
-              <span key={`${category.id}-${method.id}`}>
+              <span key={`${category.editionYear}-${category.id}-${method.id}`}>
                 {i > 0 && ", "}
                 <Link href={category.href} className="text-bone-200 hover:text-gold-300">
-                  {category.name}
+                  {label(category)}
                 </Link>{" "}
                 ({method.name})
               </span>

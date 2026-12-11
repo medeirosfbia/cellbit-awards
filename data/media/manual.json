@@ -1,13 +1,19 @@
 {
   "$comment": "Imagens adicionadas manualmente (não são tocadas por `npm run covers`). Caminhos relativos a /public. Formato recomendado: WebP 600×900 (2:3).",
   "games": {
-    "tenebrae-lux": "/images/games/tenebrae-lux.webp"
+    "tenebrae-lux": "/images/games/tenebrae-lux.webp",
+    "golden-idol-the-sins-of-new-wells": "/images/games/golden-idol-the-sins-of-new-wells.webp"
   },
   "characters": {
     "bras-cubas": "/images/characters/bras-cubas.webp",
     "declan-ward": "/images/characters/declan-ward.webp",
+    "hornet": "/images/characters/hornet.webp",
     "johannes-zuch": "/images/characters/johannes-zuch.webp",
     "lucia-caminos": "/images/characters/lucia-caminos.webp",
-    "simetria": "/images/characters/simetria.webp"
+    "mt-holly": "/images/characters/mt-holly.webp",
+    "o-visitante": "/images/characters/o-visitante.webp",
+    "simetria": "/images/characters/simetria.webp",
+    "susie": "/images/characters/susie.webp",
+    "verso": "/images/characters/verso.webp"
   }
 }

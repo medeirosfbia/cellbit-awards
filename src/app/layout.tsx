@@ -3,6 +3,7 @@ import { Barlow_Condensed, Geist, Geist_Mono } from "next/font/google";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SearchDialog } from "@/components/search/SearchDialog";
+import { getEditions } from "@/lib/awards";
 import { buildSearchIndex } from "@/lib/search-index";
 import { site } from "@/lib/site";
 import "./globals.css";
@@ -52,7 +53,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         >
           Pular para o conteúdo
         </a>
-        <SiteHeader />
+        <SiteHeader years={getEditions().map((e) => e.year)} />
         <main id="conteudo" className="flex-1">
           {children}
         </main>

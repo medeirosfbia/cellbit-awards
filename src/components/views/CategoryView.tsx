@@ -8,6 +8,7 @@ import { Container } from "@/components/ui/Container";
 import { EntityName } from "@/components/ui/EntityName";
 import { getWinner, KIND_LABEL } from "@/lib/awards";
 import { padNumber, plural } from "@/lib/format";
+import { sectionHref } from "@/lib/site";
 import type { Category, Edition } from "@/lib/types";
 
 /** Página individual de categoria. */
@@ -23,14 +24,12 @@ export function CategoryView({ edition, category }: { edition: Edition; category
   const prev = edition.categories[index - 1];
   const next = edition.categories[index + 1];
 
-  const crumbs: Crumb[] = edition.isLatest
-    ? [{ href: "/", label: "Início" }, { href: "/categories", label: "Categorias" }, { label: category.name }]
-    : [
-        { href: "/", label: "Início" },
-        { href: "/editions", label: "Edições" },
-        { href: edition.href, label: String(edition.year) },
-        { label: category.name },
-      ];
+  const crumbs: Crumb[] = [
+    { href: "/", label: "Início" },
+    { href: edition.href, label: `Edição ${edition.year}` },
+    { href: sectionHref("categories", edition.year), label: "Categorias" },
+    { label: category.name },
+  ];
 
   return (
     <Container className="pt-10 sm:pt-14">

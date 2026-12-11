@@ -46,7 +46,13 @@ while (queue.length) {
   }
 }
 
-for (const path of ["/games/jogo-inexistente", "/categories/categoria-inexistente", "/editions/1999"]) {
+for (const path of [
+  "/games/jogo-inexistente",
+  "/categories/categoria-inexistente",
+  "/editions/2026/categories/categoria-inexistente",
+  "/editions/1999",
+  "/editions/1999/results",
+]) {
   const res = await fetch(new URL(path, base));
   if (res.status !== 404) broken.push(`esperado 404, recebido ${res.status}: ${path}`);
 }

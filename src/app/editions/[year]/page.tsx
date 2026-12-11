@@ -17,8 +17,7 @@ export async function generateMetadata({ params }: PageProps<"/editions/[year]">
   return {
     title: `Edição ${edition.year}`,
     description: `${edition.description} Categorias, vencedores e estatísticas da edição ${edition.year}.`,
-    // A edição mais recente também é a página inicial.
-    alternates: { canonical: edition.isLatest ? "/" : edition.href },
+    alternates: { canonical: edition.href },
   };
 }
 

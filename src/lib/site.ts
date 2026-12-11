@@ -17,11 +17,26 @@ export const site = {
   locale: "pt_BR",
 };
 
-export const navigation = [
-  { href: "/categories", label: "Categorias" },
-  { href: "/results", label: "Resultados" },
-  { href: "/games", label: "Jogos" },
-  { href: "/characters", label: "Personagens" },
-  { href: "/stats", label: "Estatísticas" },
-  { href: "/editions", label: "Edições" },
+/**
+ * Seções do arquivo. Cada uma existe em duas versões:
+ * - geral, com todas as edições: `/categories`, `/results`...
+ * - de uma edição: `/editions/2025/categories`, `/editions/2025/results`...
+ */
+export const sections = [
+  { key: "categories", label: "Categorias" },
+  { key: "results", label: "Resultados" },
+  { key: "games", label: "Jogos" },
+  { key: "characters", label: "Personagens" },
+  { key: "stats", label: "Estatísticas" },
 ] as const;
+
+export type SectionKey = (typeof sections)[number]["key"];
+
+export function isSectionKey(value: string | undefined): value is SectionKey {
+  return sections.some((s) => s.key === value);
+}
+
+/** Link de uma seção: geral (`year` ausente) ou de uma edição. */
+export function sectionHref(key: SectionKey, year?: number | null): string {
+  return year ? `/editions/${year}/${key}` : `/${key}`;
+}

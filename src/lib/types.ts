@@ -32,6 +32,24 @@ export interface RawCategory {
    * `null` significa resultado ainda não registrado — e não ausência de premiação.
    */
   winners: Record<string, string | null>;
+  /**
+   * Momentos da categoria no vídeo da edição (`edition.vod`), em segundos:
+   * `nominees` = apresentação dos indicados; `winners` = anúncio de cada
+   * vencedor, por modalidade de votação.
+   */
+  vodTimestamps?: {
+    nominees?: number;
+    winners?: Record<string, number>;
+  };
+}
+
+/** Vídeo oficial da cerimônia. */
+export interface RawVod {
+  url: string;
+  title?: string;
+  channel?: string;
+  /** Data da transmissão (AAAA-MM-DD). */
+  date?: string;
 }
 
 export interface RawEdition {
@@ -42,6 +60,7 @@ export interface RawEdition {
     totalCategories?: number;
     nomineesPerCategory?: number;
     votingMethods: RawVotingMethod[];
+    vod?: RawVod;
   };
   categories: RawCategory[];
 }

@@ -2,7 +2,7 @@
  * Estatísticas calculadas automaticamente a partir dos dados.
  * Nenhum número exibido no site é digitado manualmente.
  */
-import { getEntitiesForEdition, getWinner } from "./awards";
+import { getEditions, getEntities, getEntitiesForEdition, getWinner } from "./awards";
 import type { Category, Edition, Entity, Nomination, Nominee, VotingMethod } from "./types";
 
 export interface EntityTally {
@@ -90,14 +90,40 @@ export interface EditionStats {
 }
 
 export function computeEditionStats(edition: Edition): EditionStats {
-  const { categories, votingMethods } = edition;
-  const entities = getEntitiesForEdition(edition);
+  return computeStats(
+    edition.categories,
+    edition.votingMethods,
+    getEntitiesForEdition(edition),
+    (n) => n.editionYear === edition.year,
+  );
+}
+
+/** Modalidades de votação de todas as edições (sem repetir ids). */
+export function allVotingMethods(): VotingMethod[] {
+  const byId = new Map<string, VotingMethod>();
+  for (const e of getEditions()) for (const m of e.votingMethods) if (!byId.has(m.id)) byId.set(m.id, m);
+  return [...byId.values()];
+}
+
+/** Estatísticas somando todas as edições. */
+export function computeAllTimeStats(): EditionStats {
+  return computeStats(
+    getEditions().flatMap((e) => e.categories),
+    allVotingMethods(),
+    getEntities(),
+    () => true,
+  );
+}
+
+function computeStats(
+  categories: Category[],
+  votingMethods: VotingMethod[],
+  entities: Entity[],
+  includeNomination: (n: Nomination) => boolean,
+): EditionStats {
   const tallies = entities.map((entity) => ({
     entity,
-    tally: tallyNominations(
-      entity.nominations.filter((n) => n.editionYear === edition.year),
-      votingMethods,
-    ),
+    tally: tallyNominations(entity.nominations.filter(includeNomination), votingMethods),
   }));
 
   const methods = votingMethods.map((method) => {

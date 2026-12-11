@@ -6,15 +6,28 @@ import { Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Container } from "@/components/ui/Container";
 import { SearchTrigger } from "@/components/search/SearchTrigger";
-import { navigation } from "@/lib/site";
+import { parseRoute, rememberScope, useRememberedScope } from "@/lib/edition-scope";
+import { sectionHref, sections } from "@/lib/site";
+import { EditionSwitcher } from "./EditionSwitcher";
 import { Logo } from "./Logo";
 
-function isActive(pathname: string, href: string) {
-  return pathname === href || pathname.startsWith(`${href}/`);
-}
-
-export function SiteHeader() {
+export function SiteHeader({ years }: { years: number[] }) {
   const pathname = usePathname();
+  const route = parseRoute(pathname);
+  const remembered = useRememberedScope(years);
+  const scope = route.scope ?? remembered;
+  const year = scope === "all" ? null : scope;
+  const navigation = sections.map((s) => ({
+    key: s.key,
+    label: s.label,
+    href: sectionHref(s.key, year),
+    active: route.section === s.key,
+  }));
+
+  // Guarda a edição das páginas que definem uma (para as páginas neutras).
+  useEffect(() => {
+    if (route.scope !== null) rememberScope(route.scope);
+  }, [route.scope]);
   const [open, setOpen] = useState(false);
 
   // Fecha o menu móvel ao trocar de página.
@@ -34,13 +47,16 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-bone-100/8 bg-ink-950/95">
       <Container className="flex h-16 items-center justify-between gap-6">
-        <Logo />
-        <nav aria-label="Principal" className="hidden md:block">
+        <div className="flex min-w-0 items-center gap-4">
+          <Logo />
+          <EditionSwitcher years={years} scope={scope} pathname={pathname} className="hidden md:inline-flex" />
+        </div>
+        <nav aria-label="Principal" className="hidden xl:block">
           <ul className="flex items-center gap-1">
             {navigation.map((item) => {
-              const active = isActive(pathname, item.href);
+              const active = item.active;
               return (
-                <li key={item.href}>
+                <li key={item.key}>
                   <Link
                     href={item.href}
                     aria-current={active ? "page" : undefined}
@@ -59,7 +75,7 @@ export function SiteHeader() {
           <SearchTrigger />
           <button
             type="button"
-            className="grid size-9 place-items-center rounded-full border border-bone-100/12 text-bone-200 md:hidden"
+            className="grid size-9 place-items-center rounded-full border border-bone-100/12 text-bone-200 xl:hidden"
             aria-expanded={open}
             aria-controls="mobile-nav"
             aria-label={open ? "Fechar menu" : "Abrir menu"}
@@ -70,13 +86,14 @@ export function SiteHeader() {
         </div>
       </Container>
       {open && (
-        <nav id="mobile-nav" aria-label="Principal (móvel)" className="animate-fade border-t border-bone-100/8 md:hidden">
+        <nav id="mobile-nav" aria-label="Principal (móvel)" className="animate-fade border-t border-bone-100/8 xl:hidden">
           <Container as="div" className="py-3">
+            <EditionSwitcher years={years} scope={scope} pathname={pathname} className="mb-2 flex w-full md:hidden" />
             <ul className="flex flex-col">
               {navigation.map((item) => {
-                const active = isActive(pathname, item.href);
+                const active = item.active;
                 return (
-                  <li key={item.href}>
+                  <li key={item.key}>
                     <Link
                       href={item.href}
                       aria-current={active ? "page" : undefined}

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Container } from "@/components/ui/Container";
 import { getEditions } from "@/lib/awards";
-import { navigation } from "@/lib/site";
+import { sectionHref, sections } from "@/lib/site";
 import { Logo } from "./Logo";
 
 export function SiteFooter() {
@@ -17,11 +17,11 @@ export function SiteFooter() {
           </p>
         </div>
         <nav aria-label="Rodapé">
-          <p className="eyebrow mb-3">Navegação</p>
+          <p className="eyebrow mb-3">Todas as edições</p>
           <ul className="flex flex-col gap-2 text-sm">
-            {navigation.map((item) => (
-              <li key={item.href}>
-                <Link href={item.href} className="text-bone-300 hover:text-gold-200">
+            {sections.map((item) => (
+              <li key={item.key}>
+                <Link href={sectionHref(item.key)} className="text-bone-300 hover:text-gold-200">
                   {item.label}
                 </Link>
               </li>

@@ -13,6 +13,27 @@
     "author": "r_dsgnd",
     "game": "Big Walk"
   },
+  "blood-typers": {
+    "file": "blood-typers.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/544917",
+    "author": "clam.buttocks",
+    "game": "Blood Typers"
+  },
+  "blue-prince": {
+    "file": "blue-prince.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/560055",
+    "author": "Tonnoni",
+    "game": "Blue Prince"
+  },
+  "clair-obscur-expedition-33": {
+    "file": "clair-obscur-expedition-33.webp",
+    "source": "Steam",
+    "sourceUrl": "https://store.steampowered.com/app/1903340",
+    "author": null,
+    "game": null
+  },
   "clive-barkers-hellraiser-revival": {
     "file": "clive-barkers-hellraiser-revival.webp",
     "source": "Steam",
@@ -20,12 +41,47 @@
     "author": null,
     "game": "Clive Barker's Hellraiser: Revival"
   },
+  "daemon-masquerade": {
+    "file": "daemon-masquerade.webp",
+    "source": "Steam",
+    "sourceUrl": "https://store.steampowered.com/app/2277090",
+    "author": null,
+    "game": null
+  },
+  "dead-letter-dept": {
+    "file": "dead-letter-dept.webp",
+    "source": "Steam",
+    "sourceUrl": "https://store.steampowered.com/app/1627350",
+    "author": null,
+    "game": null
+  },
+  "death-stranding-2": {
+    "file": "death-stranding-2.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/411697",
+    "author": "MassiveGoods",
+    "game": "Death Stranding 2: On The Beach"
+  },
   "deltarune": {
     "file": "deltarune.webp",
     "source": "SteamGridDB",
     "sourceUrl": "https://www.steamgriddb.com/grid/38731",
     "author": "lazerfox",
     "game": "Deltarune"
+  },
+  "doom-the-dark-ages": {
+    "file": "doom-the-dark-ages.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/452690",
+    "author": "BrochachoTheBro",
+    "game": "DOOM: The Dark Ages"
+  },
+  "elden-ring-nightreign": {
+    "file": "elden-ring-nightreign.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/515394",
+    "author": "Tyler Sparrow",
+    "game": "Elden Ring Nightreign"
   },
   "endacopia": {
     "file": "endacopia.webp",
@@ -41,6 +97,13 @@
     "author": "Babllo",
     "game": "Fears to Fathom - Scratch Creek"
   },
+  "final-fantasy-tactics-the-ivalice-chronicles": {
+    "file": "final-fantasy-tactics-the-ivalice-chronicles.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/580476",
+    "author": "Orion1189",
+    "game": "Final Fantasy Tactics - The Ivalice Chronicles"
+  },
   "final-sentence": {
     "file": "final-sentence.webp",
     "source": "Steam",
@@ -55,12 +118,54 @@
     "author": "mnm345",
     "game": "Grand Theft Auto VI"
   },
+  "hades-ii": {
+    "file": "hades-ii.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/289677",
+    "author": "Varimarthas",
+    "game": "Hades II"
+  },
+  "hell-is-us": {
+    "file": "hell-is-us.webp",
+    "source": "Steam",
+    "sourceUrl": "https://store.steampowered.com/app/1620730",
+    "author": null,
+    "game": null
+  },
+  "hollow-knight-silksong": {
+    "file": "hollow-knight-silksong.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/109489",
+    "author": "theEMA",
+    "game": "Hollow Knight: Silksong"
+  },
   "idols-of-ash": {
     "file": "idols-of-ash.webp",
     "source": "SteamGridDB",
     "sourceUrl": "https://www.steamgriddb.com/grid/748966",
     "author": "blee264",
     "game": "Idols of Ash"
+  },
+  "laser-tag-massacre": {
+    "file": "laser-tag-massacre.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/566558",
+    "author": "Kurikuo 青汁",
+    "game": "Laser Tag Massacre"
+  },
+  "like-a-dragon-pirate-yakuza-in-hawaii": {
+    "file": "like-a-dragon-pirate-yakuza-in-hawaii.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/488670",
+    "author": "Itsuzai",
+    "game": "Like a Dragon: Pirate Yakuza in Hawaii"
+  },
+  "look-outside": {
+    "file": "look-outside.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/563900",
+    "author": "rp16777216",
+    "game": "Look Outside"
   },
   "meccha-chameleon": {
     "file": "meccha-chameleon.webp",
@@ -97,6 +202,13 @@
     "author": null,
     "game": "Mystery of the Malign"
   },
+  "no-im-not-a-human": {
+    "file": "no-im-not-a-human.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/560519",
+    "author": "ABH20",
+    "game": "No, I'm not a Human"
+  },
   "ocarina-of-time": {
     "file": "ocarina-of-time.webp",
     "source": "SteamGridDB",
@@ -125,6 +237,13 @@
     "author": "dri77170",
     "game": "Phonopolis"
   },
+  "post-trauma": {
+    "file": "post-trauma.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/319975",
+    "author": "ABH20",
+    "game": "Post Trauma"
+  },
   "re-requiem": {
     "file": "re-requiem.webp",
     "source": "SteamGridDB",
@@ -139,6 +258,20 @@
     "author": "Viator_",
     "game": "REANIMAL"
   },
+  "repo": {
+    "file": "repo.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/543432",
+    "author": "FlamingDragon96",
+    "game": "R.E.P.O."
+  },
+  "silent-hill-f": {
+    "file": "silent-hill-f.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/383539",
+    "author": "nativecoruscant",
+    "game": "Silent Hill f"
+  },
   "silent-hill-townfall": {
     "file": "silent-hill-townfall.webp",
     "source": "SteamGridDB",
@@ -152,6 +285,13 @@
     "sourceUrl": "https://www.steamgriddb.com/grid/804137",
     "author": "wakingspiral",
     "game": "Silver Pines"
+  },
+  "split-fiction": {
+    "file": "split-fiction.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/516011",
+    "author": "Viator_",
+    "game": "Split Fiction"
   },
   "subversive-memories": {
     "file": "subversive-memories.webp",
@@ -174,12 +314,26 @@
     "author": null,
     "game": "Terminal Lucidity"
   },
+  "tetradome": {
+    "file": "tetradome.webp",
+    "source": "Steam",
+    "sourceUrl": "https://store.steampowered.com/app/3191420",
+    "author": null,
+    "game": null
+  },
   "the-blood-of-dawnwalker": {
     "file": "the-blood-of-dawnwalker.webp",
     "source": "SteamGridDB",
     "sourceUrl": "https://www.steamgriddb.com/grid/742302",
     "author": "r_dsgnd",
     "game": "The Blood of Dawnwalker"
+  },
+  "the-flayed-man": {
+    "file": "the-flayed-man.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/572475",
+    "author": "Szeryfkiller",
+    "game": "The Flayed Man"
   },
   "the-mermaid-mask": {
     "file": "the-mermaid-mask.webp",
@@ -195,6 +349,13 @@
     "author": null,
     "game": "The Message from Deep Space"
   },
+  "the-midnight-walk": {
+    "file": "the-midnight-walk.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/569700",
+    "author": "eazy100420",
+    "game": "The Midnight Walk"
+  },
   "the-rise-of-the-golden-idol-dlcs": {
     "file": "the-rise-of-the-golden-idol-dlcs.webp",
     "source": "SteamGridDB",
@@ -209,11 +370,46 @@
     "author": null,
     "game": "The Séance of Blake Manor"
   },
+  "tormented-souls-2": {
+    "file": "tormented-souls-2.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/485306",
+    "author": "fycher_",
+    "game": "Tormented Souls 2"
+  },
+  "tormenture": {
+    "file": "tormenture.webp",
+    "source": "Steam",
+    "sourceUrl": "https://store.steampowered.com/app/2545220",
+    "author": null,
+    "game": null
+  },
+  "utter-a-name": {
+    "file": "utter-a-name.webp",
+    "source": "Steam",
+    "sourceUrl": "https://store.steampowered.com/app/3213430",
+    "author": null,
+    "game": null
+  },
   "welcome-to-the-game-3": {
     "file": "welcome-to-the-game-3.webp",
     "source": "Steam",
     "sourceUrl": "https://store.steampowered.com/app/3869850",
     "author": null,
     "game": "Welcome to the Game III"
+  },
+  "white-knuckle": {
+    "file": "white-knuckle.webp",
+    "source": "Steam",
+    "sourceUrl": "https://store.steampowered.com/app/3195790",
+    "author": null,
+    "game": null
+  },
+  "wuchang-fallen-feathers": {
+    "file": "wuchang-fallen-feathers.webp",
+    "source": "Steam",
+    "sourceUrl": "https://store.steampowered.com/app/2277560",
+    "author": null,
+    "game": null
   }
 }

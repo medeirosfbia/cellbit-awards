@@ -36,20 +36,25 @@ npm run check:links -- https://seu-site.vercel.app
 
 ## Rotas
 
-| Rota                                  | Conteúdo                                                          |
-| ------------------------------------- | ----------------------------------------------------------------- |
-| `/`                                   | Edição mais recente: destaque, Jogo do Ano, categorias, vencedores, números |
-| `/categories`                         | Todas as categorias com os indicados e as identificações de vitória |
-| `/categories/[slug]`                  | Página da categoria (ex.: `/categories/terror`)                   |
-| `/games`, `/games/[slug]`             | Índice de jogos e página de cada jogo (ex.: `/games/grand-theft-auto-vi`) |
-| `/characters`, `/characters/[slug]`   | Índice de personagens e página de cada personagem                 |
-| `/results`                            | Vencedores por modalidade e estatísticas da edição                |
-| `/stats`                              | Estatísticas completas e tabela de todos os indicados             |
-| `/search?q=`                          | Pesquisa completa (também em <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>K</kbd> ou <kbd>/</kbd> em qualquer página) |
-| `/editions`, `/editions/[ano]`        | Arquivo de edições e a página de cada uma                         |
-| `/editions/[ano]/categories/[slug]`   | Categoria de qualquer edição                                      |
+O site é um arquivo geral do Cellbit Awards que pode ser filtrado por edição. Cada seção existe em duas versões: a geral, com todas as edições, e a de uma edição. O seletor de edição no topo alterna entre elas e mantém a seção em que a pessoa está.
 
-Slugs que não existem retornam 404 (`dynamicParams = false`).
+| Rota                                   | Conteúdo                                                           |
+| -------------------------------------- | ------------------------------------------------------------------ |
+| `/`                                    | Página inicial: abertura, edições (a mais recente em destaque), atalhos e recordes gerais |
+| `/categories`, `/results`, `/stats`    | Versões gerais: categorias, vencedores e estatísticas de todas as edições |
+| `/games`, `/characters`                | Índices gerais de jogos e personagens                              |
+| `/games/[slug]`, `/characters/[slug]`  | Página de cada jogo ou personagem, com as indicações de todas as edições |
+| `/editions/[ano]`                      | Página da edição: destaque, categorias, vencedores e números       |
+| `/editions/[ano]/categories`           | Categorias da edição com os indicados                              |
+| `/editions/[ano]/categories/[slug]`    | Página da categoria (ex.: `/editions/2026/categories/terror`)      |
+| `/editions/[ano]/results`              | Vencedores e estatísticas da edição                                |
+| `/editions/[ano]/games`, `/editions/[ano]/characters` | Jogos e personagens indicados na edição             |
+| `/editions/[ano]/stats`                | Estatísticas completas da edição                                   |
+| `/search?q=`                           | Pesquisa completa (também em <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>K</kbd> ou <kbd>/</kbd> em qualquer página) |
+
+Slugs e anos que não existem retornam 404 (`dynamicParams = false`). Endereços antigos são redirecionados em `next.config.ts`: `/editions` vai para `/`, e `/categories/[slug]` vai para a categoria de 2026.
+
+Nas páginas que não pertencem a uma edição (um jogo, um personagem, a pesquisa), o seletor mostra a última edição escolhida, guardada no navegador.
 
 ## Estrutura
 
@@ -107,6 +112,24 @@ Regras de interpretação:
 - Quando um mesmo indicado vence todas as modalidades, ele recebe a insígnia dourada **Chat + Cellbit**.
 - Um mesmo `id` em várias categorias (ou edições) é tratado como o mesmo jogo, e as indicações são somadas.
 - Todas as estatísticas são calculadas a partir dos dados. Nenhum número é escrito à mão.
+
+### Vídeo da cerimônia (opcional)
+
+Cada edição pode registrar o vídeo oficial e os momentos de cada categoria, para criar links com tempo marcado:
+
+```json
+"edition": {
+  "vod": { "url": "https://www.youtube.com/watch?v=…", "title": "…", "channel": "Cellbit Lives", "date": "2025-12-11" }
+},
+"categories": [{
+  "vodTimestamps": { "nominees": 251, "winners": { "chat": 430, "cellbit": 456 } }
+}]
+```
+
+- Os tempos são em **segundos** desde o início do vídeo.
+- `nominees` marca a apresentação dos indicados, e `winners` marca o anúncio de cada vencedor, por modalidade de votação.
+- `npm run validate` confere os tempos e se `edition.vod` existe.
+- Esses dados ainda não aparecem nas páginas.
 
 ### Imagens (capas dos jogos)
 
@@ -178,8 +201,9 @@ A identidade visual segue a arte do Cellbit Awards:
 
 O resultado:
 
-- A edição mais recente passa a ocupar `/`, `/categories`, `/results` e `/stats`.
-- As anteriores continuam acessíveis em `/editions/[ano]` e `/editions/[ano]/categories/[slug]`.
+- A edição ganha suas páginas em `/editions/[ano]/...` e entra no seletor de edição do topo.
+- A mais recente aparece em destaque na página inicial.
+- As versões gerais (`/categories`, `/results`, `/stats`...) passam a incluí-la.
 - As páginas de jogos e personagens juntam as indicações de todas as edições, agrupadas por ano.
 - A pesquisa, o sitemap e o arquivo de edições se atualizam sozinhos.
 

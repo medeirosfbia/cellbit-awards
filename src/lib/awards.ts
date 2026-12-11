@@ -73,14 +73,8 @@ function outcomeFor(winnerId: string | null | undefined, nomineeId: string): Met
 
 const latestYear = Math.max(...editionSources.map((s) => s.data.edition.year));
 
-function categoryHrefFor(year: number, categoryId: string): string {
-  return year === latestYear
-    ? `/categories/${categoryId}`
-    : `/editions/${year}/categories/${categoryId}`;
-}
-
 export function categoryHref(year: number, categoryId: string): string {
-  return categoryHrefFor(year, categoryId);
+  return `/editions/${year}/categories/${categoryId}`;
 }
 
 function buildEdition(source: EditionSource): Edition {
@@ -109,7 +103,7 @@ function buildEdition(source: EditionSource): Edition {
       nomineeKind,
       nominees,
       winners: Object.fromEntries(methodIds.map((m) => [m, raw.winners[m] ?? null])),
-      href: categoryHrefFor(edition.year, raw.id),
+      href: categoryHref(edition.year, raw.id),
     };
   });
 

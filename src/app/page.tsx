@@ -1,15 +1,13 @@
 import type { Metadata } from "next";
-import { EditionHome } from "@/components/views/EditionHome";
-import { getLatestEdition } from "@/lib/awards";
-
-const edition = getLatestEdition();
+import { ArchiveHome } from "@/components/views/ArchiveHome";
+import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: `${edition.name} ${edition.year} — Arquivo da premiação` },
-  description: `${edition.description} Categorias, indicados, vencedores e estatísticas da edição ${edition.year}.`,
+  title: { absolute: `${site.name} — Arquivo de todas as edições` },
+  description: site.description,
   alternates: { canonical: "/" },
 };
 
 export default function HomePage() {
-  return <EditionHome edition={edition} />;
+  return <ArchiveHome />;
 }

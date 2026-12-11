@@ -4,22 +4,25 @@ import { EditionLeaderboards, MethodBreakdown } from "@/components/awards/Editio
 import { MethodLegend } from "@/components/awards/MethodLegend";
 import { WinnerSpotlight } from "@/components/awards/WinnerSpotlight";
 import { WinnersTable } from "@/components/awards/WinnersTable";
-import { BrandMark } from "@/components/layout/BrandMark";
+import { HeroStage } from "@/components/layout/HeroStage";
 import { SearchTrigger } from "@/components/search/SearchTrigger";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { getFeaturedCategory } from "@/lib/awards";
+import { sectionHref } from "@/lib/site";
 import { computeEditionStats } from "@/lib/stats";
 import type { Edition } from "@/lib/types";
 
-/** Visão geral de uma edição (página inicial e /editions/[ano]). */
+/** Visão geral de uma edição (/editions/[ano]). */
 export function EditionHome({ edition }: { edition: Edition }) {
   const stats = computeEditionStats(edition);
   const featured = getFeaturedCategory(edition);
   const methods = edition.votingMethods;
-  const links = edition.isLatest
-    ? { categories: "/categories", results: "/results", stats: "/stats" }
-    : { categories: "#categorias", results: "#vencedores", stats: undefined };
+  const links = {
+    categories: sectionHref("categories", edition.year),
+    results: sectionHref("results", edition.year),
+    stats: sectionHref("stats", edition.year),
+  };
 
   const quickStats = [
     { value: stats.totalCategories, label: "Categorias" },
@@ -32,22 +35,13 @@ export function EditionHome({ edition }: { edition: Edition }) {
     <>
       {/* Abertura */}
       <section className="relative isolate overflow-hidden border-b border-bone-100/8 bg-[radial-gradient(ellipse_70%_80%_at_75%_20%,#2e1a0a_0%,transparent_70%)]">
-        {/* Símbolo da premiação sob um holofote (vetorial: nítido em qualquer tela) */}
-        <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
-          {/* feixe de luz vindo do alto */}
-          <div className="absolute -top-24 right-[8%] h-[140%] w-[42rem] max-w-full origin-top bg-[conic-gradient(from_180deg_at_50%_0%,transparent_150deg,color-mix(in_oklab,var(--color-gold-300)_7%,transparent)_168deg,color-mix(in_oklab,var(--color-gold-300)_12%,transparent)_180deg,color-mix(in_oklab,var(--color-gold-300)_7%,transparent)_192deg,transparent_210deg)]" />
-          {/* brilho atrás do símbolo */}
-          <div className="absolute right-[6%] top-1/2 size-[34rem] -translate-y-1/2 rounded-full bg-[radial-gradient(circle,color-mix(in_oklab,var(--color-gold-400)_38%,transparent)_0%,color-mix(in_oklab,var(--color-gold-500)_14%,transparent)_35%,transparent_65%)] max-md:right-[-30%] max-md:opacity-50" />
-          {/* palco: arco dourado na base */}
-          <div className="absolute -bottom-[60%] left-1/2 h-[80%] w-[160%] -translate-x-1/2 rounded-[50%] border-t border-gold-400/30 bg-[radial-gradient(ellipse_at_top,color-mix(in_oklab,var(--color-gold-600)_22%,transparent),transparent_60%)]" />
-          <div className="absolute inset-0 animate-fade">
-            <BrandMark className="absolute right-[12%] top-1/2 h-[min(30rem,70%)] w-auto -translate-y-1/2 max-md:right-[-18%] max-md:top-[42%] max-md:h-[45%] max-md:opacity-[0.12] lg:right-[14%]" />
-          </div>
-        </div>
+        <HeroStage />
 
         <Container className="pb-14 pt-16 sm:pb-20 sm:pt-24">
           <div className="max-w-2xl">
-            <p className="eyebrow animate-rise">Edição {edition.year} · Arquivo de resultados</p>
+            <p className="eyebrow animate-rise">
+              {edition.isLatest ? "Edição mais recente" : "Edição"} · Arquivo de resultados
+            </p>
             <h1 className="mt-5 font-display text-[clamp(4rem,13vw,9rem)] font-bold uppercase leading-[0.86] tracking-tight text-bone-50">
               {edition.name}
               <span className="mt-1 block text-gold-300">{edition.year}</span>
@@ -122,7 +116,7 @@ export function EditionHome({ edition }: { edition: Edition }) {
         <SectionHeading
           eyebrow={`${stats.totalCategories} categorias`}
           title="Categorias"
-          action={edition.isLatest ? { href: "/categories", label: "Todas as categorias com indicados" } : undefined}
+          action={{ href: links.categories, label: "Todas as categorias com indicados" }}
         />
         <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {edition.categories.map((category) => (
@@ -139,7 +133,7 @@ export function EditionHome({ edition }: { edition: Edition }) {
         <SectionHeading
           eyebrow="Quadro de vencedores"
           title="Vencedores"
-          action={edition.isLatest ? { href: "/results", label: "Resultados completos" } : undefined}
+          action={{ href: links.results, label: "Resultados completos" }}
         />
         <WinnersTable
           categories={edition.categories}
@@ -153,7 +147,7 @@ export function EditionHome({ edition }: { edition: Edition }) {
         <SectionHeading
           eyebrow="Calculado a partir dos resultados"
           title="Em números"
-          action={links.stats ? { href: links.stats, label: "Todas as estatísticas" } : undefined}
+          action={{ href: links.stats, label: "Todas as estatísticas" }}
         />
         <div className="flex flex-col gap-3">
           <MethodBreakdown stats={stats} />

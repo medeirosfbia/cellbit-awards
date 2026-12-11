@@ -142,5 +142,97 @@
     "match": "Welcome to the Game III",
     "prefer": "steam",
     "note": "Capa do SteamGridDB tinha subtítulo não confirmado; usar a arte oficial."
+  },
+  "elden-ring-nightreign": {
+    "steamAppId": 2622380
+  },
+  "repo": {
+    "steamAppId": 3241660
+  },
+  "split-fiction": {
+    "steamAppId": 2001120
+  },
+  "blood-typers": {
+    "steamAppId": 2790330
+  },
+  "white-knuckle": {
+    "steamAppId": 3195790,
+    "prefer": "steam"
+  },
+  "post-trauma": {
+    "steamAppId": 1750030
+  },
+  "look-outside": {
+    "steamAppId": 3373660
+  },
+  "dead-letter-dept": {
+    "steamAppId": 1627350,
+    "prefer": "steam"
+  },
+  "no-im-not-a-human": {
+    "steamAppId": 3180070
+  },
+  "silent-hill-f": {
+    "steamAppId": 2947440
+  },
+  "death-stranding-2": {
+    "steamAppId": 3280350
+  },
+  "hades-ii": {
+    "steamAppId": 1145350
+  },
+  "hell-is-us": {
+    "steamAppId": 1620730,
+    "prefer": "steam"
+  },
+  "tormented-souls-2": {
+    "steamAppId": 2464280
+  },
+  "blue-prince": {
+    "steamAppId": 1569580
+  },
+  "daemon-masquerade": {
+    "steamAppId": 2277090
+  },
+  "utter-a-name": {
+    "steamAppId": 3213430
+  },
+  "tormenture": {
+    "steamAppId": 2545220
+  },
+  "golden-idol-the-sins-of-new-wells": {
+    "skip": "Capa manual (data/media/manual.json): sem arte vertical na Steam nem no SteamGridDB."
+  },
+  "tetradome": {
+    "steamAppId": 3191420
+  },
+  "laser-tag-massacre": {
+    "steamAppId": 3579960
+  },
+  "the-flayed-man": {
+    "steamAppId": 3471670
+  },
+  "final-fantasy-tactics-the-ivalice-chronicles": {
+    "steamAppId": 1004640
+  },
+  "wuchang-fallen-feathers": {
+    "steamAppId": 2277560,
+    "prefer": "steam"
+  },
+  "like-a-dragon-pirate-yakuza-in-hawaii": {
+    "steamAppId": 3061810
+  },
+  "clair-obscur-expedition-33": {
+    "steamAppId": 1903340,
+    "prefer": "steam"
+  },
+  "hollow-knight-silksong": {
+    "steamAppId": 1030300
+  },
+  "the-midnight-walk": {
+    "steamAppId": 2863640
+  },
+  "doom-the-dark-ages": {
+    "steamAppId": 3017860
   }
 }
