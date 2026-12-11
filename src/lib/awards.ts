@@ -8,6 +8,7 @@
 import { editionSources } from "@data/editions";
 import coversManifest from "@data/media/covers.json";
 import manualManifest from "@data/media/manual.json";
+import { youtubeId } from "./vod";
 import type {
   Category,
   Edition,
@@ -103,6 +104,7 @@ function buildEdition(source: EditionSource): Edition {
       nomineeKind,
       nominees,
       winners: Object.fromEntries(methodIds.map((m) => [m, raw.winners[m] ?? null])),
+      vodTimestamps: raw.vodTimestamps,
       href: categoryHref(edition.year, raw.id),
     };
   });
@@ -120,6 +122,7 @@ function buildEdition(source: EditionSource): Edition {
     },
     isLatest: edition.year === latestYear,
     href: editionHref(edition.year),
+    vod: edition.vod && { ...edition.vod, youtubeId: youtubeId(edition.vod.url) },
   };
 }
 

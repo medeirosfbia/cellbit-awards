@@ -17,7 +17,14 @@
         "name": "Escolha do Cellbit",
         "description": "Vencedor escolhido pelo próprio Cellbit."
       }
-    ]
+    ],
+    "vod": {
+      "url": "https://www.youtube.com/watch?v=QHK3e3PGunc",
+      "title": "CELLBIT AWARDS 2026 + The Game Awards",
+      "channel": "Cellbit Lives",
+      "date": "2026-12-10",
+      "end": 3318
+    }
   },
   "categories": [
     {
@@ -33,6 +40,13 @@
       "winners": {
         "chat": "big-walk",
         "cellbit": "big-walk"
+      },
+      "vodTimestamps": {
+        "nominees": 946,
+        "winners": {
+          "chat": 1057,
+          "cellbit": 1071
+        }
       }
     },
     {
@@ -48,6 +62,13 @@
       "winners": {
         "chat": "re-requiem",
         "cellbit": "mole"
+      },
+      "vodTimestamps": {
+        "nominees": 1151,
+        "winners": {
+          "chat": 1255,
+          "cellbit": 1263
+        }
       }
     },
     {
@@ -63,6 +84,13 @@
       "winners": {
         "chat": "ocarina-of-time",
         "cellbit": "ocarina-of-time"
+      },
+      "vodTimestamps": {
+        "nominees": 1343,
+        "winners": {
+          "chat": 1460,
+          "cellbit": 1470
+        }
       }
     },
     {
@@ -78,6 +106,13 @@
       "winners": {
         "chat": "tenebrae-lux",
         "cellbit": "order-of-the-sinking-star"
+      },
+      "vodTimestamps": {
+        "nominees": 1531,
+        "winners": {
+          "chat": 1637,
+          "cellbit": 1647
+        }
       }
     },
     {
@@ -93,6 +128,13 @@
       "winners": {
         "chat": "lucia-caminos",
         "cellbit": "lucia-caminos"
+      },
+      "vodTimestamps": {
+        "nominees": 1737,
+        "winners": {
+          "chat": 1860,
+          "cellbit": 1870
+        }
       }
     },
     {
@@ -108,6 +150,13 @@
       "winners": {
         "chat": "the-message-from-deep-space",
         "cellbit": "the-message-from-deep-space"
+      },
+      "vodTimestamps": {
+        "nominees": 1987,
+        "winners": {
+          "chat": 2100,
+          "cellbit": 2105
+        }
       }
     },
     {
@@ -123,6 +172,13 @@
       "winners": {
         "chat": "deltarune",
         "cellbit": "grand-theft-auto-vi"
+      },
+      "vodTimestamps": {
+        "nominees": 2215,
+        "winners": {
+          "chat": 2321,
+          "cellbit": 2331
+        }
       }
     },
     {
@@ -138,6 +194,13 @@
       "winners": {
         "chat": "grand-theft-auto-vi",
         "cellbit": "grand-theft-auto-vi"
+      },
+      "vodTimestamps": {
+        "nominees": 2446,
+        "winners": {
+          "chat": 2553,
+          "cellbit": 2568
+        }
       }
     },
     {
@@ -153,6 +216,13 @@
       "winners": {
         "chat": "grand-theft-auto-vi",
         "cellbit": "the-seance-of-blake-manor"
+      },
+      "vodTimestamps": {
+        "nominees": 2653,
+        "winners": {
+          "chat": 2758,
+          "cellbit": 2768
+        }
       }
     },
     {
@@ -168,6 +238,13 @@
       "winners": {
         "chat": "grand-theft-auto-vi",
         "cellbit": "grand-theft-auto-vi"
+      },
+      "vodTimestamps": {
+        "nominees": 2896,
+        "winners": {
+          "chat": 3000,
+          "cellbit": 3024
+        }
       }
     }
   ]

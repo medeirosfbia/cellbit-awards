@@ -8,6 +8,7 @@ import { HeroStage } from "@/components/layout/HeroStage";
 import { SearchTrigger } from "@/components/search/SearchTrigger";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { VodSection } from "@/components/vod/VodSection";
 import { getFeaturedCategory } from "@/lib/awards";
 import { sectionHref } from "@/lib/site";
 import { computeEditionStats } from "@/lib/stats";
@@ -97,6 +98,13 @@ export function EditionHome({ edition }: { edition: Edition }) {
             action={{ href: featured.href, label: "Ver indicados" }}
           />
           <WinnerSpotlight category={featured} methods={methods} />
+        </Container>
+      )}
+
+      {/* Vídeo da cerimônia */}
+      {edition.vod && (
+        <Container as="section" className="pt-20">
+          <VodSection edition={edition} />
         </Container>
       )}
 

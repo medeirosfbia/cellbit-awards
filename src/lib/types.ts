@@ -50,6 +50,16 @@ export interface RawVod {
   channel?: string;
   /** Data da transmissão (AAAA-MM-DD). */
   date?: string;
+  /**
+   * Fim da premiação no vídeo, em segundos — útil quando o vídeo continua
+   * com outro conteúdo (ex.: o The Game Awards logo em seguida).
+   */
+  end?: number;
+}
+
+/** Vídeo da edição já normalizado (com o id do YouTube, quando houver). */
+export interface Vod extends RawVod {
+  youtubeId?: string;
 }
 
 export interface RawEdition {
@@ -119,6 +129,7 @@ export interface Category {
   nomineeKind: EntityKind;
   nominees: Nominee[];
   winners: Record<string, string | null>;
+  vodTimestamps?: RawCategory["vodTimestamps"];
   href: string;
 }
 
@@ -135,6 +146,7 @@ export interface Edition {
   };
   isLatest: boolean;
   href: string;
+  vod?: Vod;
 }
 
 export interface Nomination {

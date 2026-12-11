@@ -5,6 +5,7 @@ import { MethodLegend } from "@/components/awards/MethodLegend";
 import { NomineeList } from "@/components/awards/NomineeList";
 import { Breadcrumbs, type Crumb } from "@/components/ui/Breadcrumbs";
 import { Container } from "@/components/ui/Container";
+import { VodMoments } from "@/components/vod/VodMoments";
 import { EntityName } from "@/components/ui/EntityName";
 import { getWinner, KIND_LABEL } from "@/lib/awards";
 import { padNumber, plural } from "@/lib/format";
@@ -99,6 +100,8 @@ export function CategoryView({ edition, category }: { edition: Edition; category
           </div>
         )}
       </section>
+
+      <VodMoments category={category} edition={edition} />
 
       {/* Indicados */}
       <section aria-labelledby="indicados" className="mt-12">

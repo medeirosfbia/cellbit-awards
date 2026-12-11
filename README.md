@@ -129,7 +129,8 @@ Cada edição pode registrar o vídeo oficial e os momentos de cada categoria, p
 - Os tempos são em **segundos** desde o início do vídeo.
 - `nominees` marca a apresentação dos indicados, e `winners` marca o anúncio de cada vencedor, por modalidade de votação.
 - `npm run validate` confere os tempos e se `edition.vod` existe.
-- Esses dados ainda não aparecem nas páginas.
+- `end` (opcional, em segundos) marca onde a premiação termina, quando o vídeo continua com outro conteúdo. O player incorporado para nesse ponto.
+- **Onde aparece:** a página da edição mostra o vídeo (o player do YouTube só carrega ao clicar na miniatura) e a lista de momentos, que pula o player para cada um. Cada página de categoria tem links "Na cerimônia" que abrem o YouTube no momento certo.
 
 ### Imagens (capas dos jogos)
 

@@ -37,3 +37,8 @@ export function initials(name: string): string {
   const letters = words.slice(0, 2).map((w) => w[0]!.toUpperCase());
   return letters.join("") || base.slice(0, 2).toUpperCase();
 }
+
+/** "2026-12-10" → "10 de dezembro de 2026". */
+export function formatDate(isoDate: string): string {
+  return new Intl.DateTimeFormat("pt-BR", { dateStyle: "long", timeZone: "UTC" }).format(new Date(`${isoDate}T00:00:00Z`));
+}
