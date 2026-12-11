@@ -14,6 +14,7 @@ import { plural } from "@/lib/format";
 import { sectionHref, sections, type SectionKey } from "@/lib/site";
 import { computeAllTimeStats, computeEditionStats } from "@/lib/stats";
 import type { Edition } from "@/lib/types";
+import { editionGaps } from "@data/editions";
 
 const SECTION_ICON: Record<SectionKey, LucideIcon> = {
   categories: LayoutGrid,
@@ -110,6 +111,31 @@ export function ArchiveHome() {
             {older.map((e) => (
               <li key={e.year}>
                 <EditionCard edition={e} />
+              </li>
+            ))}
+          </ul>
+        )}
+        {editionGaps.length > 0 && (
+          <ul className="mt-3 grid gap-3">
+            {editionGaps.map((g) => (
+              <li
+                key={g.year}
+                className="rounded-xl border border-dashed border-bone-100/10 px-5 py-4 text-sm text-bone-400"
+              >
+                <span className="mr-2 font-display text-lg text-bone-300">{g.year}</span>
+                <span className="eyebrow mr-3">Sem edição</span>
+                <p className="mt-1">
+                  {g.reason}{" "}
+                  <a
+                    href={g.source.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-0.5 text-gold-300 underline-offset-2 hover:underline"
+                  >
+                    Fonte: {g.source.label}
+                    <ArrowUpRight className="size-3.5" aria-hidden />
+                  </a>
+                </p>
               </li>
             ))}
           </ul>

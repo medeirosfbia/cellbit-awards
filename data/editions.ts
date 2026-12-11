@@ -25,3 +25,19 @@ export const editionSources: EditionSource[] = [
     characterCategoryIds: ["melhor-personagem"],
   },
 ];
+
+/** Anos em que não houve Cellbit Awards, com o motivo e a fonte. */
+export interface EditionGap {
+  year: number;
+  reason: string;
+  source: { label: string; url: string };
+}
+
+export const editionGaps: EditionGap[] = [
+  {
+    year: 2024,
+    reason:
+      "Não houve Cellbit Awards em 2024. Por causa do desenvolvimento e do lançamento de Enigma do Medo, Cellbit jogou pouco naquele ano, o que tornou a premiação inviável.",
+    source: { label: "Cellbit Updates no X", url: "https://x.com/CellbitUPD/status/1866272520036622513" },
+  },
+];
