@@ -6,7 +6,8 @@
  * Verifica:
  * - campos obrigatórios e ids únicos;
  * - quantidade de categorias e de indicados declarada na edição;
- * - modalidades de votação presentes em `winners`;
+ * - modalidades de votação presentes em `winners` (todas, ou as de `methods`
+ *   quando a categoria não teve todas as modalidades);
  * - vencedores (não nulos) existentes entre os indicados da categoria;
  * - o mesmo id sempre com o mesmo nome dentro da edição;
  * - tempos do vídeo (vodTimestamps): segundos válidos, modalidades declaradas
@@ -85,12 +86,24 @@ for (const file of files) {
       else namesById.set(n.id, n.name);
     }
 
+    let held = methods;
+    if (c.methods !== undefined) {
+      if (!Array.isArray(c.methods) || c.methods.length === 0)
+        errors.push(at("methods deve ser uma lista não vazia de modalidades"));
+      else {
+        for (const m of c.methods)
+          if (!methods.includes(m)) errors.push(at(`methods: "${m}" não é uma modalidade declarada`));
+        held = methods.filter((m) => c.methods.includes(m));
+      }
+    }
+
     const winners = c.winners ?? {};
-    for (const m of methods) {
+    for (const m of held) {
       if (!(m in winners)) errors.push(at(`winners.${m} ausente (use null se não registrado)`));
     }
     for (const [m, winner] of Object.entries(winners)) {
       if (!methods.includes(m)) errors.push(at(`winners.${m} não é uma modalidade declarada`));
+      else if (!held.includes(m)) errors.push(at(`winners.${m}, mas a modalidade não está em methods`));
       if (winner !== null && !ids.has(winner))
         errors.push(at(`winners.${m} = "${winner}" não está entre os indicados`));
     }
@@ -102,8 +115,9 @@ for (const file of files) {
     const at = (msg) => where(`categoria "${c.id}": vodTimestamps ${msg}`);
     if (!edition.vod) errors.push(at("definido, mas edition.vod está ausente"));
     if (t.nominees !== undefined && !isSec(t.nominees)) errors.push(at("nominees não é um número de segundos"));
+    const held = c.methods ? methods.filter((m) => c.methods.includes(m)) : methods;
     for (const [m, v] of Object.entries(t.winners ?? {})) {
-      if (!methods.includes(m)) errors.push(at(`winners.${m} não é uma modalidade declarada`));
+      if (!held.includes(m)) errors.push(at(`winners.${m} não é uma modalidade desta categoria`));
       if (!isSec(v)) errors.push(at(`winners.${m} não é um número de segundos`));
     }
   }

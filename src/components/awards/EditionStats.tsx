@@ -23,7 +23,7 @@ export function StatsSummary({ stats }: { stats: EditionStats }) {
 export function MethodBreakdown({ stats }: { stats: EditionStats }) {
   return (
     <div className="grid gap-3 sm:grid-cols-2">
-      {stats.methods.map(({ method, registered, pending }) => {
+      {stats.methods.map(({ method, registered, pending, notHeld }) => {
         const meta = methodMeta(method);
         const total = registered + pending;
         return (
@@ -39,6 +39,7 @@ export function MethodBreakdown({ stats }: { stats: EditionStats }) {
             <p className="mt-2 text-xs text-bone-400">
               {plural(registered, "vitória registrada", "vitórias registradas")}
               {pending > 0 && ` · ${plural(pending, "resultado não registrado", "resultados não registrados")}`}
+              {notHeld > 0 && ` · ${plural(notHeld, "categoria sem esta modalidade", "categorias sem esta modalidade")}`}
             </p>
             <div className="mt-4 flex h-1.5 gap-0.5 overflow-hidden rounded-full" aria-hidden>
               {Array.from({ length: total }, (_, i) => (

@@ -28,10 +28,18 @@ export interface RawCategory {
   name: string;
   nominees: RawNominee[];
   /**
+   * Modalidades que aconteceram nesta categoria (ids de `edition.votingMethods`).
+   * Ausente = todas. Ex.: `["cellbit"]` quando não houve votação do chat.
+   */
+  methods?: string[];
+  /**
    * Vencedor por modalidade de votação (chave = id da modalidade).
    * `null` significa resultado ainda não registrado — e não ausência de premiação.
+   * Só inclui as modalidades de `methods`.
    */
   winners: Record<string, string | null>;
+  /** Observação editorial exibida na página da categoria. */
+  note?: string;
   /**
    * Momentos da categoria no vídeo da edição (`edition.vod`), em segundos:
    * `nominees` = apresentação dos indicados; `winners` = anúncio de cada
@@ -55,6 +63,8 @@ export interface RawVod {
    * com outro conteúdo (ex.: o The Game Awards logo em seguida).
    */
   end?: number;
+  /** Observação sobre o vídeo (ex.: áudio e imagem fora de sincronia). */
+  note?: string;
 }
 
 /** Vídeo da edição já normalizado (com o id do YouTube, quando houver). */
@@ -104,9 +114,10 @@ export interface ImageCredit {
  * Resultado de um indicado em uma modalidade:
  * - `won`: é o vencedor registrado;
  * - `not-won`: há vencedor registrado e é outro indicado;
- * - `pending`: o resultado da modalidade ainda não foi registrado (null no JSON).
+ * - `pending`: o resultado da modalidade ainda não foi registrado (null no JSON);
+ * - `not-held`: a modalidade não aconteceu nesta categoria (ver `RawCategory.methods`).
  */
-export type MethodOutcome = "won" | "not-won" | "pending";
+export type MethodOutcome = "won" | "not-won" | "pending" | "not-held";
 
 export type VotingMethod = RawVotingMethod;
 
@@ -128,7 +139,11 @@ export interface Category {
   editionYear: number;
   nomineeKind: EntityKind;
   nominees: Nominee[];
+  /** Ids das modalidades que aconteceram nesta categoria, na ordem da edição. */
+  methods: string[];
+  /** Vencedores apenas das modalidades em `methods`. */
   winners: Record<string, string | null>;
+  note?: string;
   vodTimestamps?: RawCategory["vodTimestamps"];
   href: string;
 }

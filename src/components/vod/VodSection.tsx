@@ -62,6 +62,7 @@ export function VodSection({ edition }: { edition: Edition }) {
             {vod.end && (
               <span className="text-xs text-bone-500">A premiação vai até {formatTimestamp(vod.end)}.</span>
             )}
+            {vod.note && <p className="basis-full text-pretty text-xs text-bone-400">{vod.note}</p>}
           </>
         }
       >

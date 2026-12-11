@@ -1,13 +1,13 @@
 import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { MethodBadge, PendingBadge, SweepBadge } from "@/components/awards/Badges";
+import { MethodBadge, NotHeldBadge, PendingBadge, SweepBadge } from "@/components/awards/Badges";
 import { MethodLegend } from "@/components/awards/MethodLegend";
 import { NomineeList } from "@/components/awards/NomineeList";
 import { Breadcrumbs, type Crumb } from "@/components/ui/Breadcrumbs";
 import { Container } from "@/components/ui/Container";
 import { VodMoments } from "@/components/vod/VodMoments";
 import { EntityName } from "@/components/ui/EntityName";
-import { getWinner, KIND_LABEL } from "@/lib/awards";
+import { getWinner, heldMethods, KIND_LABEL } from "@/lib/awards";
 import { padNumber, plural } from "@/lib/format";
 import { sectionHref } from "@/lib/site";
 import type { Category, Edition } from "@/lib/types";
@@ -15,9 +15,11 @@ import type { Category, Edition } from "@/lib/types";
 /** Página individual de categoria. */
 export function CategoryView({ edition, category }: { edition: Edition; category: Category }) {
   const methods = edition.votingMethods;
-  const winners = methods.map((m) => ({ method: m, nominee: getWinner(category, m.id) }));
+  const held = heldMethods(category, methods);
+  const notHeld = methods.filter((m) => !held.includes(m));
+  const winners = held.map((m) => ({ method: m, nominee: getWinner(category, m.id) }));
   const isSweep =
-    methods.length > 1 &&
+    held.length > 1 &&
     winners.every((w) => w.nominee) &&
     new Set(winners.map((w) => w.nominee!.id)).size === 1;
 
@@ -68,10 +70,10 @@ export function CategoryView({ edition, category }: { edition: Edition; category
                 <EntityName name={winners[0].nominee!.name} />
               </Link>
               <p className="mt-1 text-sm text-bone-300">
-                Venceu em {methods.map((m) => m.name).join(" e ")}.
+                Venceu em {held.map((m) => m.name).join(" e ")}.
               </p>
             </div>
-            <SweepBadge methods={methods} size="md" />
+            <SweepBadge methods={held} size="md" />
           </div>
         ) : (
           <div className="grid gap-3 md:grid-cols-2">
@@ -97,7 +99,19 @@ export function CategoryView({ edition, category }: { edition: Edition; category
                 )}
               </div>
             ))}
+            {notHeld.map((method) => (
+              <div key={method.id} className="flex flex-col gap-3 rounded-xl border border-dashed border-bone-100/10 p-6">
+                <NotHeldBadge method={method} size="md" />
+                <p className="text-sm text-bone-400">
+                  Esta modalidade não aconteceu nesta categoria. O prêmio foi decidido apenas
+                  por: {held.map((m) => m.name).join(" e ")}.
+                </p>
+              </div>
+            ))}
           </div>
+        )}
+        {category.note && (
+          <p className="mt-4 max-w-2xl text-pretty text-sm text-bone-300">{category.note}</p>
         )}
       </section>
 

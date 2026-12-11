@@ -1,10 +1,10 @@
 /** Textos de descrição (SEO) gerados a partir dos dados. */
-import { getWinner } from "./awards";
+import { getWinner, heldMethods } from "./awards";
 import { tallyNominations } from "./stats";
 import type { Category, Edition, Entity, VotingMethod } from "./types";
 
 export function categoryDescription(edition: Edition, category: Category): string {
-  const parts = edition.votingMethods.map((m) => {
+  const parts = heldMethods(category, edition.votingMethods).map((m) => {
     const w = getWinner(category, m.id);
     return `${m.name}: ${w ? w.name : "não registrado"}`;
   });

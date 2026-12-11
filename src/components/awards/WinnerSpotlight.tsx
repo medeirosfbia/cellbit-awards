@@ -1,18 +1,19 @@
 import Link from "next/link";
 import { Cover } from "@/components/ui/Cover";
 import { EntityName } from "@/components/ui/EntityName";
-import { getWinner } from "@/lib/awards";
+import { getWinner, heldMethods } from "@/lib/awards";
 import type { Category, Nominee, VotingMethod } from "@/lib/types";
 import { MethodBadge, PendingBadge, SweepBadge } from "./Badges";
 
 /** Destaque do vencedor de uma categoria (usado para o Jogo do Ano). */
 export function WinnerSpotlight({
   category,
-  methods,
+  methods: editionMethods,
 }: {
   category: Category;
   methods: VotingMethod[];
 }) {
+  const methods = heldMethods(category, editionMethods);
   const winners = methods.map((m) => ({ method: m, nominee: getWinner(category, m.id) }));
   const registered = winners.filter((w): w is { method: VotingMethod; nominee: Nominee } =>
     Boolean(w.nominee),

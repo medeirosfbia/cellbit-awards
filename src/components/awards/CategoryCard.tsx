@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { getWinner } from "@/lib/awards";
+import { getWinner, isHeld } from "@/lib/awards";
 import { padNumber } from "@/lib/format";
 import type { Category, VotingMethod } from "@/lib/types";
 import { PendingBadge } from "./Badges";
@@ -32,6 +32,7 @@ export function CategoryCard({
       <h3 className="font-display text-2xl leading-tight text-bone-50">{category.name}</h3>
       <dl className="mt-auto flex flex-col gap-2 border-t border-bone-100/8 pt-4 text-sm">
         {methods.map((m) => {
+          const held = isHeld(category, m.id);
           const winner = getWinner(category, m.id);
           const meta = methodMeta(m);
           return (
@@ -45,7 +46,7 @@ export function CategoryCard({
                 <span aria-hidden>{meta.short}</span>
               </dt>
               <dd className={winner ? "truncate text-bone-100" : "italic text-bone-500"}>
-                {winner ? winner.name : "não registrado"}
+                {winner ? winner.name : held ? "não registrado" : "sem votação"}
               </dd>
             </div>
           );

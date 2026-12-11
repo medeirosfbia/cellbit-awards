@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { EntityName } from "@/components/ui/EntityName";
-import { getWinner } from "@/lib/awards";
+import { getWinner, isHeld } from "@/lib/awards";
 import { padNumber } from "@/lib/format";
 import type { Category, VotingMethod } from "@/lib/types";
 import { methodMeta, TONE_ICON } from "./method-meta";
@@ -75,8 +75,10 @@ export function WinnersTable({
                         >
                           <EntityName name={winner.name} />
                         </Link>
-                      ) : (
+                      ) : isHeld(category, m.id) ? (
                         <span className="italic text-bone-500">Não registrado</span>
+                      ) : (
+                        <span className="text-bone-500">Sem votação</span>
                       )}
                     </td>
                   );

@@ -9,7 +9,7 @@ import { Container } from "@/components/ui/Container";
 import { Cover } from "@/components/ui/Cover";
 import { EntityName } from "@/components/ui/EntityName";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { getEditions, getFeaturedCategory, getWinner } from "@/lib/awards";
+import { getEditions, getFeaturedCategory, getWinner, heldMethods } from "@/lib/awards";
 import { plural } from "@/lib/format";
 import { sectionHref, sections, type SectionKey } from "@/lib/site";
 import { computeAllTimeStats, computeEditionStats } from "@/lib/stats";
@@ -244,7 +244,7 @@ function LatestEditionCard({ edition }: { edition: Edition }) {
               </Link>
             </p>
             <ul className="grid gap-3 sm:grid-cols-2">
-              {edition.votingMethods.map((m) => {
+              {heldMethods(featured, edition.votingMethods).map((m) => {
                 const winner = getWinner(featured, m.id);
                 const meta = methodMeta(m);
                 return (
@@ -292,7 +292,7 @@ function EditionCard({ edition }: { edition: Edition }) {
       <p className="text-sm text-bone-400">{editionFacts(edition)}</p>
       {featured && (
         <dl className="mt-auto flex flex-col gap-1 border-t border-bone-100/8 pt-4 text-sm">
-          {edition.votingMethods.map((m) => {
+          {heldMethods(featured, edition.votingMethods).map((m) => {
             const w = getWinner(featured, m.id);
             const meta = methodMeta(m);
             return (

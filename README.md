@@ -113,6 +113,21 @@ Regras de interpretação:
 - Um mesmo `id` em várias categorias (ou edições) é tratado como o mesmo jogo, e as indicações são somadas.
 - Todas as estatísticas são calculadas a partir dos dados. Nenhum número é escrito à mão.
 
+Campos opcionais da categoria:
+
+```json
+{
+  "id": "design-de-som",
+  "methods": ["cellbit"],
+  "winners": { "cellbit": "amnesia-the-bunker" },
+  "note": "Texto exibido na página da categoria."
+}
+```
+
+- `methods` lista as modalidades que **aconteceram** na categoria. Sem o campo, valem todas as de `edition.votingMethods`. Use quando uma modalidade não existiu (ex.: em 2023, algumas categorias não tiveram votação do chat). Nesse caso, `winners` só tem as modalidades de `methods`.
+- A diferença para `null`: `null` é um resultado que existiu e ainda não foi registrado. Uma modalidade fora de `methods` simplesmente não aconteceu. O site mostra "sem votação", não conta como pendente e não entra em vitórias duplas nem decisões divididas.
+- `note` é uma observação editorial (curiosidades, contexto) mostrada abaixo dos vencedores.
+
 ### Vídeo da cerimônia (opcional)
 
 Cada edição pode registrar o vídeo oficial e os momentos de cada categoria, para criar links com tempo marcado:
@@ -130,6 +145,7 @@ Cada edição pode registrar o vídeo oficial e os momentos de cada categoria, p
 - `nominees` marca a apresentação dos indicados, e `winners` marca o anúncio de cada vencedor, por modalidade de votação.
 - `npm run validate` confere os tempos e se `edition.vod` existe.
 - `end` (opcional, em segundos) marca onde a premiação termina, quando o vídeo continua com outro conteúdo. O player incorporado para nesse ponto.
+- `note` (opcional) é um aviso sobre o vídeo, mostrado junto do player e dos links "Na cerimônia". Ex.: em 2023 o áudio está ~1 min adiantado em relação à imagem, e os tempos seguem a imagem.
 - **Onde aparece:** a página da edição mostra o vídeo (o player do YouTube só carrega ao clicar na miniatura) e a lista de momentos, que pula o player para cada um. Cada página de categoria tem links "Na cerimônia" que abrem o YouTube no momento certo.
 
 ### Imagens (capas dos jogos)

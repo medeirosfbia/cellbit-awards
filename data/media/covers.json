@@ -6,12 +6,68 @@
     "author": null,
     "game": "The Posthumous Investigation"
   },
+  "alan-wake-2": {
+    "file": "alan-wake-2.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/316276",
+    "author": "ABH20",
+    "game": "Alan Wake 2"
+  },
+  "amnesia-the-bunker": {
+    "file": "amnesia-the-bunker.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/329118",
+    "author": "khalidvawda",
+    "game": "Amnesia: The Bunker"
+  },
+  "anglerfish": {
+    "file": "anglerfish.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/271178",
+    "author": "Kurikuo 青汁",
+    "game": "Anglerfish"
+  },
+  "backpack-battles": {
+    "file": "backpack-battles.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/431820",
+    "author": "Ghristopher",
+    "game": "Backpack Battles"
+  },
+  "baldurs-gate-3": {
+    "file": "baldurs-gate-3.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/101977",
+    "author": "Maxine",
+    "game": "Baldur's Gate III"
+  },
+  "bem-feito": {
+    "file": "bem-feito.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/147506",
+    "author": "joyrider3774",
+    "game": "Bem Feito"
+  },
+  "beton-brutal": {
+    "file": "beton-brutal.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/322493",
+    "author": "Nixty",
+    "game": "BETON BRUTAL"
+  },
   "big-walk": {
     "file": "big-walk.webp",
     "source": "SteamGridDB",
     "sourceUrl": "https://www.steamgriddb.com/grid/655596",
     "author": "r_dsgnd",
     "game": "Big Walk"
+  },
+  "blasphemous-2": {
+    "file": "blasphemous-2.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/326759",
+    "author": "ABH20",
+    "game": "Blasphemous II"
   },
   "blood-typers": {
     "file": "blood-typers.webp",
@@ -27,6 +83,34 @@
     "author": "Tonnoni",
     "game": "Blue Prince"
   },
+  "bomb-rush-cyberfunk": {
+    "file": "bomb-rush-cyberfunk.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/199429",
+    "author": "sodasoba",
+    "game": "Bomb Rush Cyberfunk"
+  },
+  "bramble-the-mountain-king": {
+    "file": "bramble-the-mountain-king.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/335419",
+    "author": "Rodion",
+    "game": "Bramble: The Mountain King"
+  },
+  "bread-and-fred": {
+    "file": "bread-and-fred.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/367824",
+    "author": "McGrathA",
+    "game": "Bread & Fred"
+  },
+  "chants-of-sennaar": {
+    "file": "chants-of-sennaar.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/369782",
+    "author": "WingedAsarath",
+    "game": "Chants of Sennaar"
+  },
   "clair-obscur-expedition-33": {
     "file": "clair-obscur-expedition-33.webp",
     "source": "Steam",
@@ -40,6 +124,20 @@
     "sourceUrl": "https://store.steampowered.com/app/1551980",
     "author": null,
     "game": "Clive Barker's Hellraiser: Revival"
+  },
+  "cocoon": {
+    "file": "cocoon.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/368118",
+    "author": "bonsaibreaker",
+    "game": "COCOON"
+  },
+  "cyberpunk-2077-phantom-liberty": {
+    "file": "cyberpunk-2077-phantom-liberty.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/337879",
+    "author": "carl6005",
+    "game": "Cyberpunk 2077: Phantom Liberty"
   },
   "daemon-masquerade": {
     "file": "daemon-masquerade.webp",
@@ -55,12 +153,26 @@
     "author": null,
     "game": null
   },
+  "dead-space-remake": {
+    "file": "dead-space-remake.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/153139",
+    "author": "WesleyTRV",
+    "game": "Dead Space"
+  },
   "death-stranding-2": {
     "file": "death-stranding-2.webp",
     "source": "SteamGridDB",
     "sourceUrl": "https://www.steamgriddb.com/grid/411697",
     "author": "MassiveGoods",
     "game": "Death Stranding 2: On The Beach"
+  },
+  "decarnation": {
+    "file": "decarnation.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/326624",
+    "author": "Kurikuo 青汁",
+    "game": "Decarnation"
   },
   "deltarune": {
     "file": "deltarune.webp",
@@ -132,12 +244,26 @@
     "author": null,
     "game": null
   },
+  "hi-fi-rush": {
+    "file": "hi-fi-rush.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/294975",
+    "author": "malcom77",
+    "game": "Hi-Fi RUSH"
+  },
   "hollow-knight-silksong": {
     "file": "hollow-knight-silksong.webp",
     "source": "SteamGridDB",
     "sourceUrl": "https://www.steamgriddb.com/grid/109489",
     "author": "theEMA",
     "game": "Hollow Knight: Silksong"
+  },
+  "i-did-not-buy-this-ticket": {
+    "file": "i-did-not-buy-this-ticket.webp",
+    "source": "Steam",
+    "sourceUrl": "https://store.steampowered.com/app/2158650",
+    "author": null,
+    "game": "I Did Not Buy This Ticket"
   },
   "idols-of-ash": {
     "file": "idols-of-ash.webp",
@@ -153,6 +279,20 @@
     "author": "Kurikuo 青汁",
     "game": "Laser Tag Massacre"
   },
+  "lethal-company": {
+    "file": "lethal-company.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/385367",
+    "author": "spenc4r",
+    "game": "Lethal Company"
+  },
+  "lies-of-p": {
+    "file": "lies-of-p.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/336906",
+    "author": "Winchester7314",
+    "game": "Lies of P"
+  },
   "like-a-dragon-pirate-yakuza-in-hawaii": {
     "file": "like-a-dragon-pirate-yakuza-in-hawaii.webp",
     "source": "SteamGridDB",
@@ -160,12 +300,26 @@
     "author": "Itsuzai",
     "game": "Like a Dragon: Pirate Yakuza in Hawaii"
   },
+  "little-goody-two-shoes": {
+    "file": "little-goody-two-shoes.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/379782",
+    "author": "lilolualel",
+    "game": "Little Goody Two Shoes"
+  },
   "look-outside": {
     "file": "look-outside.webp",
     "source": "SteamGridDB",
     "sourceUrl": "https://www.steamgriddb.com/grid/563900",
     "author": "rp16777216",
     "game": "Look Outside"
+  },
+  "love-love-school-days": {
+    "file": "love-love-school-days.webp",
+    "source": "Steam",
+    "sourceUrl": "https://store.steampowered.com/app/1305300",
+    "author": null,
+    "game": "Love Love School Days"
   },
   "meccha-chameleon": {
     "file": "meccha-chameleon.webp",
@@ -209,6 +363,13 @@
     "author": "ABH20",
     "game": "No, I'm not a Human"
   },
+  "observo": {
+    "file": "observo.webp",
+    "source": "Steam",
+    "sourceUrl": "https://store.steampowered.com/app/2105130",
+    "author": null,
+    "game": "Observo"
+  },
   "ocarina-of-time": {
     "file": "ocarina-of-time.webp",
     "source": "SteamGridDB",
@@ -230,6 +391,13 @@
     "author": null,
     "game": "Order of the Sinking Star"
   },
+  "party-animals": {
+    "file": "party-animals.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/360049",
+    "author": "Winchester7314",
+    "game": "Party Animals"
+  },
   "phonopolis": {
     "file": "phonopolis.webp",
     "source": "SteamGridDB",
@@ -237,12 +405,33 @@
     "author": "dri77170",
     "game": "Phonopolis"
   },
+  "pineapple-on-pizza": {
+    "file": "pineapple-on-pizza.webp",
+    "source": "Steam",
+    "sourceUrl": "https://store.steampowered.com/app/2263010",
+    "author": null,
+    "game": "Pineapple on pizza"
+  },
+  "pizza-tower": {
+    "file": "pizza-tower.webp",
+    "source": "Steam",
+    "sourceUrl": "https://store.steampowered.com/app/2231450",
+    "author": null,
+    "game": "Pizza Tower"
+  },
   "post-trauma": {
     "file": "post-trauma.webp",
     "source": "SteamGridDB",
     "sourceUrl": "https://www.steamgriddb.com/grid/319975",
     "author": "ABH20",
     "game": "Post Trauma"
+  },
+  "rain-world-downpour": {
+    "file": "rain-world-downpour.webp",
+    "source": "Steam",
+    "sourceUrl": "https://store.steampowered.com/app/1933390",
+    "author": null,
+    "game": "Rain World: Downpour"
   },
   "re-requiem": {
     "file": "re-requiem.webp",
@@ -265,6 +454,34 @@
     "author": "FlamingDragon96",
     "game": "R.E.P.O."
   },
+  "resident-evil-4-remake": {
+    "file": "resident-evil-4-remake.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/209685",
+    "author": "TheRedDragon",
+    "game": "Resident Evil 4"
+  },
+  "scene-investigators": {
+    "file": "scene-investigators.webp",
+    "source": "Steam",
+    "sourceUrl": "https://store.steampowered.com/app/1159830",
+    "author": null,
+    "game": "Scene Investigators"
+  },
+  "sea-of-stars": {
+    "file": "sea-of-stars.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/298610",
+    "author": "Square",
+    "game": "Sea of Stars"
+  },
+  "shadows-of-doubt": {
+    "file": "shadows-of-doubt.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/328648",
+    "author": "Xirvet",
+    "game": "Shadows of Doubt"
+  },
   "silent-hill-f": {
     "file": "silent-hill-f.webp",
     "source": "SteamGridDB",
@@ -286,12 +503,26 @@
     "author": "wakingspiral",
     "game": "Silver Pines"
   },
+  "sons-of-the-forest": {
+    "file": "sons-of-the-forest.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/291951",
+    "author": "BigHungryChicken",
+    "game": "Sons of the Forest"
+  },
   "split-fiction": {
     "file": "split-fiction.webp",
     "source": "SteamGridDB",
     "sourceUrl": "https://www.steamgriddb.com/grid/516011",
     "author": "Viator_",
     "game": "Split Fiction"
+  },
+  "storyteller": {
+    "file": "storyteller.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/325501",
+    "author": "Secr3t",
+    "game": "Storyteller"
   },
   "subversive-memories": {
     "file": "subversive-memories.webp",
@@ -300,12 +531,40 @@
     "author": null,
     "game": "Subversive Memories"
   },
+  "super-mario-bros-wonder": {
+    "file": "super-mario-bros-wonder.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/465859",
+    "author": "StarDontMiss",
+    "game": "Super Mario Bros. Wonder"
+  },
+  "tchia": {
+    "file": "tchia.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/315400",
+    "author": "phealy",
+    "game": "Tchia"
+  },
+  "teleforum": {
+    "file": "teleforum.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/390080",
+    "author": "duhnuhnuh_duhnuhnuh",
+    "game": "TELEFORUM"
+  },
   "tenebris-somnia": {
     "file": "tenebris-somnia.webp",
     "source": "SteamGridDB",
     "sourceUrl": "https://www.steamgriddb.com/grid/496998",
     "author": "ABH20",
     "game": "Tenebris Somnia"
+  },
+  "terminal-81": {
+    "file": "terminal-81.webp",
+    "source": "Steam",
+    "sourceUrl": "https://store.steampowered.com/app/2444470",
+    "author": null,
+    "game": "Terminal 81"
   },
   "terminal-lucidity": {
     "file": "terminal-lucidity.webp",
@@ -328,12 +587,33 @@
     "author": "r_dsgnd",
     "game": "The Blood of Dawnwalker"
   },
+  "the-bookwalker": {
+    "file": "the-bookwalker.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/282454",
+    "author": "Qwestrien",
+    "game": "The Bookwalker: Thief of Tales"
+  },
+  "the-case-of-the-golden-idol-dlcs": {
+    "file": "the-case-of-the-golden-idol-dlcs.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/331700",
+    "author": "andre_azevdo",
+    "game": "The Case of the Golden Idol"
+  },
   "the-flayed-man": {
     "file": "the-flayed-man.webp",
     "source": "SteamGridDB",
     "sourceUrl": "https://www.steamgriddb.com/grid/572475",
     "author": "Szeryfkiller",
     "game": "The Flayed Man"
+  },
+  "the-legend-of-zelda-tears-of-the-kingdom": {
+    "file": "the-legend-of-zelda-tears-of-the-kingdom.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/325579",
+    "author": "ABH20",
+    "game": "The Legend of Zelda: Tears of the Kingdom"
   },
   "the-mermaid-mask": {
     "file": "the-mermaid-mask.webp",
@@ -356,6 +636,13 @@
     "author": "eazy100420",
     "game": "The Midnight Walk"
   },
+  "the-outlast-trials": {
+    "file": "the-outlast-trials.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/402687",
+    "author": "minje7523",
+    "game": "The Outlast Trials"
+  },
   "the-rise-of-the-golden-idol-dlcs": {
     "file": "the-rise-of-the-golden-idol-dlcs.webp",
     "source": "SteamGridDB",
@@ -369,6 +656,20 @@
     "sourceUrl": "https://store.steampowered.com/app/1395520",
     "author": null,
     "game": "The Séance of Blake Manor"
+  },
+  "the-talos-principle-2": {
+    "file": "the-talos-principle-2.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/394903",
+    "author": "Alex22",
+    "game": "The Talos Principle 2"
+  },
+  "the-windows-are-gone": {
+    "file": "the-windows-are-gone.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/742848",
+    "author": "kazuocm",
+    "game": "The Windows Are Gone"
   },
   "tormented-souls-2": {
     "file": "tormented-souls-2.webp",
@@ -391,6 +692,27 @@
     "author": null,
     "game": null
   },
+  "viewfinder": {
+    "file": "viewfinder.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/350241",
+    "author": "BigHungryChicken",
+    "game": "Viewfinder"
+  },
+  "void-stranger": {
+    "file": "void-stranger.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/393138",
+    "author": "gooeyPhantasm",
+    "game": "Void Stranger"
+  },
+  "we-were-here-expeditions-the-friendship": {
+    "file": "we-were-here-expeditions-the-friendship.webp",
+    "source": "SteamGridDB",
+    "sourceUrl": "https://www.steamgriddb.com/grid/369225",
+    "author": "CrAzYpEnGuIn",
+    "game": "We Were Here Expeditions: The FriendShip"
+  },
   "welcome-to-the-game-3": {
     "file": "welcome-to-the-game-3.webp",
     "source": "Steam",
@@ -411,5 +733,19 @@
     "sourceUrl": "https://store.steampowered.com/app/2277560",
     "author": null,
     "game": null
+  },
+  "xxx-cyberrat-xxx": {
+    "file": "xxx-cyberrat-xxx.webp",
+    "source": "Steam",
+    "sourceUrl": "https://store.steampowered.com/app/2132430",
+    "author": null,
+    "game": "XXX_CYBERRAT_XXX"
+  },
+  "yeah-you-want-those-games-right": {
+    "file": "yeah-you-want-those-games-right.webp",
+    "source": "Steam",
+    "sourceUrl": "https://store.steampowered.com/app/2348100",
+    "author": null,
+    "game": "YEAH! YOU WANT \"THOSE GAMES,\" RIGHT? SO HERE YOU GO! NOW, LET'S SEE YOU CLEAR THEM!"
   }
 }

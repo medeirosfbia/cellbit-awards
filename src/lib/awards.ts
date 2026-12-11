@@ -85,6 +85,7 @@ function buildEdition(source: EditionSource): Edition {
 
   const normalized: Category[] = categories.map((raw, index) => {
     const nomineeKind: EntityKind = characterIds.has(raw.id) ? "character" : "game";
+    const held = raw.methods ? methodIds.filter((m) => raw.methods!.includes(m)) : methodIds;
     const nominees: Nominee[] = raw.nominees.map((n) => ({
       id: n.id,
       name: n.name,
@@ -92,7 +93,10 @@ function buildEdition(source: EditionSource): Edition {
       kind: nomineeKind,
       href: entityHref(nomineeKind, n.id),
       outcomes: Object.fromEntries(
-        methodIds.map((m) => [m, outcomeFor(raw.winners[m], n.id)]),
+        methodIds.map((m) => [
+          m,
+          held.includes(m) ? outcomeFor(raw.winners[m], n.id) : ("not-held" as const),
+        ]),
       ),
     }));
 
@@ -103,7 +107,9 @@ function buildEdition(source: EditionSource): Edition {
       editionYear: edition.year,
       nomineeKind,
       nominees,
-      winners: Object.fromEntries(methodIds.map((m) => [m, raw.winners[m] ?? null])),
+      methods: held,
+      winners: Object.fromEntries(held.map((m) => [m, raw.winners[m] ?? null])),
+      note: raw.note,
       vodTimestamps: raw.vodTimestamps,
       href: categoryHref(edition.year, raw.id),
     };
@@ -202,7 +208,20 @@ export function getFeaturedCategory(edition: Edition): Category | undefined {
     : undefined;
 }
 
-/** Vencedor de uma modalidade, ou `null` se o resultado não foi registrado. */
+/** A modalidade aconteceu nesta categoria? (Ex.: sem votação do chat → false.) */
+export function isHeld(category: Category, methodId: string): boolean {
+  return category.methods.includes(methodId);
+}
+
+/** Modalidades (da lista dada) que aconteceram nesta categoria. */
+export function heldMethods<M extends { id: string }>(category: Category, methods: M[]): M[] {
+  return methods.filter((m) => isHeld(category, m.id));
+}
+
+/**
+ * Vencedor de uma modalidade, ou `null` se o resultado não foi registrado
+ * ou se a modalidade não aconteceu na categoria (ver `isHeld`).
+ */
 export function getWinner(category: Category, methodId: string): Nominee | null {
   const winnerId = category.winners[methodId];
   if (!winnerId) return null;

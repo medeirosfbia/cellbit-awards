@@ -12,6 +12,7 @@ import type { Entity, MethodOutcome, VotingMethod } from "@/lib/types";
 
 function OutcomeText({ outcome }: { outcome: MethodOutcome }) {
   if (outcome === "won") return <span className="font-medium text-gold-200">Venceu</span>;
+  if (outcome === "not-held") return <span className="text-bone-500">Sem votação</span>;
   if (outcome === "pending")
     return (
       <span className="inline-flex items-center gap-1 italic text-bone-500">

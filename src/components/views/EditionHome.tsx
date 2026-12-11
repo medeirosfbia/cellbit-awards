@@ -52,6 +52,10 @@ export function EditionHome({ edition }: { edition: Edition }) {
               <p className="mt-3 text-pretty text-bone-300">
                 {stats.totalCategories} categorias, cada uma com seus indicados e dois
                 reconhecimentos independentes: {methods.map((m) => m.name).join(" e ")}.
+                {stats.methods
+                  .filter((m) => m.notHeld > 0)
+                  .map((m) => ` Em ${m.notHeld} delas não houve ${m.method.name}.`)
+                  .join("")}
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link

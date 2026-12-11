@@ -2,18 +2,25 @@
   "$comment": "Imagens adicionadas manualmente (não são tocadas por `npm run covers`). Caminhos relativos a /public. Formato recomendado: WebP 600×900 (2:3).",
   "games": {
     "tenebrae-lux": "/images/games/tenebrae-lux.webp",
-    "golden-idol-the-sins-of-new-wells": "/images/games/golden-idol-the-sins-of-new-wells.webp"
+    "golden-idol-the-sins-of-new-wells": "/images/games/golden-idol-the-sins-of-new-wells.webp",
+    "arg-do-qsmp": "/images/games/arg-do-qsmp.webp"
   },
   "characters": {
     "bras-cubas": "/images/characters/bras-cubas.webp",
     "declan-ward": "/images/characters/declan-ward.webp",
+    "egliette": "/images/characters/egliette.webp",
+    "etienne-quist": "/images/characters/etienne-quist.webp",
     "hornet": "/images/characters/hornet.webp",
     "johannes-zuch": "/images/characters/johannes-zuch.webp",
+    "kafka": "/images/characters/kafka.webp",
+    "lilith": "/images/characters/lilith.webp",
     "lucia-caminos": "/images/characters/lucia-caminos.webp",
     "mt-holly": "/images/characters/mt-holly.webp",
     "o-visitante": "/images/characters/o-visitante.webp",
+    "red-bomb-rush-cyberfunk": "/images/characters/red-bomb-rush-cyberfunk.webp",
     "simetria": "/images/characters/simetria.webp",
     "susie": "/images/characters/susie.webp",
+    "two-sea-of-stars": "/images/characters/two-sea-of-stars.webp",
     "verso": "/images/characters/verso.webp"
   }
 }

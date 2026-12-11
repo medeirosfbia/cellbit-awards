@@ -2,7 +2,7 @@
  * Estatísticas calculadas automaticamente a partir dos dados.
  * Nenhum número exibido no site é digitado manualmente.
  */
-import { getEditions, getEntities, getEntitiesForEdition, getWinner } from "./awards";
+import { getEditions, getEntities, getEntitiesForEdition, getWinner, isHeld } from "./awards";
 import type { Category, Edition, Entity, Nomination, Nominee, VotingMethod } from "./types";
 
 export interface EntityTally {
@@ -76,10 +76,14 @@ export interface EditionStats {
   uniqueGames: number;
   uniqueCharacters: number;
   uniqueNominees: number;
-  methods: { method: VotingMethod; registered: number; pending: number }[];
+  /**
+   * Por modalidade: resultados registrados e pendentes (entre as categorias em
+   * que ela aconteceu) e categorias em que ela não aconteceu.
+   */
+  methods: { method: VotingMethod; registered: number; pending: number; notHeld: number }[];
   totalRegisteredResults: number;
   totalPendingResults: number;
-  /** Categorias em que o mesmo indicado venceu todas as modalidades. */
+  /** Categorias (com todas as modalidades) em que o mesmo indicado venceu todas. */
   sweeps: CategoryWinner[];
   /** Categorias com todas as modalidades registradas e vencedores diferentes. */
   splitDecisions: Category[];
@@ -127,8 +131,14 @@ function computeStats(
   }));
 
   const methods = votingMethods.map((method) => {
-    const registered = categories.filter((c) => c.winners[method.id] !== null).length;
-    return { method, registered, pending: categories.length - registered };
+    const held = categories.filter((c) => isHeld(c, method.id));
+    const registered = held.filter((c) => c.winners[method.id] !== null).length;
+    return {
+      method,
+      registered,
+      pending: held.length - registered,
+      notHeld: categories.length - held.length,
+    };
   });
 
   const sweeps: CategoryWinner[] = [];
@@ -138,8 +148,9 @@ function computeStats(
   for (const category of categories) {
     const winners = votingMethods.map((m) => getWinner(category, m.id));
     votingMethods.forEach((m, i) => {
-      if (!winners[i]) pendingResults.push({ category, method: m });
+      if (!winners[i] && isHeld(category, m.id)) pendingResults.push({ category, method: m });
     });
+    // Vitória dupla / decisão dividida só faz sentido com todas as modalidades.
     if (votingMethods.length < 2 || winners.some((w) => w === null)) continue;
     const ids = new Set(winners.map((w) => w!.id));
     if (ids.size === 1) sweeps.push({ category, nominee: winners[0]! });

@@ -234,5 +234,210 @@
   },
   "doom-the-dark-ages": {
     "steamAppId": 3017860
+  },
+  "alan-wake-2": {
+    "search": "Alan Wake 2",
+    "note": "Fora da Steam (exclusivo da Epic)."
+  },
+  "amnesia-the-bunker": {
+    "steamAppId": 1944430,
+    "match": "Amnesia: The Bunker"
+  },
+  "anglerfish": {
+    "steamAppId": 1613670,
+    "match": "Anglerfish"
+  },
+  "arg-do-qsmp": {
+    "skip": "ARG da comunidade do QSMP, não é um jogo publicado. Usa o logo do QSMP em manual.json."
+  },
+  "backpack-battles": {
+    "steamAppId": 2427700,
+    "match": "Backpack Battles"
+  },
+  "baldurs-gate-3": {
+    "steamAppId": 1086940,
+    "match": "Baldur's Gate 3"
+  },
+  "bem-feito": {
+    "steamAppId": 2368190,
+    "match": "Bem Feito"
+  },
+  "beton-brutal": {
+    "steamAppId": 2330500,
+    "match": "BETON BRUTAL"
+  },
+  "blasphemous-2": {
+    "steamAppId": 2114740,
+    "match": "Blasphemous 2"
+  },
+  "bomb-rush-cyberfunk": {
+    "steamAppId": 1353230,
+    "match": "Bomb Rush Cyberfunk"
+  },
+  "bramble-the-mountain-king": {
+    "steamAppId": 1623940,
+    "match": "Bramble: The Mountain King"
+  },
+  "bread-and-fred": {
+    "steamAppId": 1607680,
+    "match": "Bread & Fred"
+  },
+  "chants-of-sennaar": {
+    "steamAppId": 1931770,
+    "match": "Chants of Sennaar"
+  },
+  "cocoon": {
+    "steamAppId": 1497440,
+    "match": "COCOON"
+  },
+  "cyberpunk-2077-phantom-liberty": {
+    "steamAppId": 2138330,
+    "match": "Cyberpunk 2077: Phantom Liberty"
+  },
+  "dead-space-remake": {
+    "steamAppId": 1693980,
+    "match": "Dead Space"
+  },
+  "decarnation": {
+    "steamAppId": 1672310,
+    "match": "Decarnation"
+  },
+  "hi-fi-rush": {
+    "steamAppId": 1817230,
+    "match": "Hi-Fi RUSH"
+  },
+  "i-did-not-buy-this-ticket": {
+    "steamAppId": 2158650,
+    "match": "I Did Not Buy This Ticket"
+  },
+  "lethal-company": {
+    "steamAppId": 1966720,
+    "match": "Lethal Company"
+  },
+  "lies-of-p": {
+    "steamAppId": 1627720,
+    "match": "Lies of P"
+  },
+  "little-goody-two-shoes": {
+    "steamAppId": 1812370,
+    "match": "Little Goody Two Shoes"
+  },
+  "love-love-school-days": {
+    "steamAppId": 1305300,
+    "match": "Love Love School Days"
+  },
+  "observo": {
+    "steamAppId": 2105130,
+    "match": "Observo"
+  },
+  "party-animals": {
+    "steamAppId": 1260320,
+    "match": "Party Animals"
+  },
+  "pineapple-on-pizza": {
+    "steamAppId": 2263010,
+    "match": "Pineapple on pizza",
+    "prefer": "steam",
+    "note": "Capa do SteamGridDB era uma montagem com a moldura da Steam."
+  },
+  "pizza-tower": {
+    "steamAppId": 2231450,
+    "match": "Pizza Tower",
+    "prefer": "steam",
+    "note": "Capa mais votada do SteamGridDB era a da demo de 2019."
+  },
+  "rain-world-downpour": {
+    "steamAppId": 1933390,
+    "match": "Rain World: Downpour"
+  },
+  "resident-evil-4-remake": {
+    "steamAppId": 2050650,
+    "match": "Resident Evil 4"
+  },
+  "scene-investigators": {
+    "steamAppId": 1159830,
+    "match": "Scene Investigators"
+  },
+  "sea-of-stars": {
+    "steamAppId": 1244090,
+    "match": "Sea of Stars"
+  },
+  "shadows-of-doubt": {
+    "steamAppId": 986130,
+    "match": "Shadows of Doubt"
+  },
+  "sons-of-the-forest": {
+    "steamAppId": 1326470,
+    "match": "Sons Of The Forest"
+  },
+  "storyteller": {
+    "steamAppId": 1624540,
+    "match": "Storyteller"
+  },
+  "super-mario-bros-wonder": {
+    "search": "Super Mario Bros. Wonder",
+    "gridId": 465859,
+    "note": "Exclusivo do Nintendo Switch. A capa mais votada foi removida por DMCA; usar a arte da caixa."
+  },
+  "tchia": {
+    "steamAppId": 1496590,
+    "match": "Tchia"
+  },
+  "teleforum": {
+    "steamAppId": 2186570,
+    "match": "TELEFORUM"
+  },
+  "terminal-81": {
+    "steamAppId": 2444470,
+    "match": "Terminal 81"
+  },
+  "the-bookwalker": {
+    "steamAppId": 1432100,
+    "match": "The Bookwalker: Thief of Tales"
+  },
+  "the-case-of-the-golden-idol-dlcs": {
+    "steamAppId": 1677770,
+    "match": "The Case of the Golden Idol",
+    "note": "Indicado agrupa as DLCs The Spider of Lanka e The Lemurian Vampire; usa a capa do jogo base."
+  },
+  "the-legend-of-zelda-tears-of-the-kingdom": {
+    "search": "The Legend of Zelda: Tears of the Kingdom",
+    "note": "Exclusivo do Nintendo Switch."
+  },
+  "the-outlast-trials": {
+    "steamAppId": 1304930,
+    "match": "The Outlast Trials",
+    "gridId": 402687,
+    "note": "A capa mais votada era uma arte de fim de ano, e a da Steam é de uma atualização (Project Cerberus); usar a arte de lançamento."
+  },
+  "the-talos-principle-2": {
+    "steamAppId": 835960,
+    "match": "The Talos Principle 2"
+  },
+  "the-windows-are-gone": {
+    "steamAppId": 2590250,
+    "match": "The Windows Are Gone"
+  },
+  "viewfinder": {
+    "steamAppId": 1382070,
+    "match": "Viewfinder"
+  },
+  "void-stranger": {
+    "steamAppId": 2121980,
+    "match": "Void Stranger"
+  },
+  "we-were-here-expeditions-the-friendship": {
+    "steamAppId": 2296990,
+    "match": "We Were Here Expeditions: The FriendShip"
+  },
+  "xxx-cyberrat-xxx": {
+    "steamAppId": 2132430,
+    "match": "XXX_CYBERRAT_XXX"
+  },
+  "yeah-you-want-those-games-right": {
+    "steamAppId": 2348100,
+    "match": "YEAH! YOU WANT \"THOSE GAMES,\" RIGHT? SO HERE YOU GO! NOW, LET'S SEE YOU CLEAR THEM!",
+    "prefer": "steam",
+    "note": "Capa do SteamGridDB era uma montagem com o Steam Deck."
   }
 }

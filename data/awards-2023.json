@@ -1,0 +1,659 @@
+{
+  "edition": {
+    "name": "Cellbit Awards",
+    "year": 2023,
+    "description": "Premiação de jogos apresentada por Cellbit.",
+    "totalCategories": 15,
+    "nomineesPerCategory": 6,
+    "votingMethods": [
+      {
+        "id": "chat",
+        "name": "Votação do Chat",
+        "description": "Vencedor escolhido pelo público."
+      },
+      {
+        "id": "cellbit",
+        "name": "Escolha do Cellbit",
+        "description": "Vencedor escolhido pelo próprio Cellbit."
+      }
+    ],
+    "vod": {
+      "url": "https://www.youtube.com/watch?v=7GbFWrTVrZY",
+      "title": "CELLBIT AWARDS 2023 [COMPLETO]",
+      "channel": "Cellbit Lives",
+      "date": "2023-12-07",
+      "note": "Neste vídeo, o áudio está cerca de 1 minuto adiantado em relação à imagem. Os tempos do site seguem a imagem (os cartões de indicados e de vencedores), então, ao abrir um momento, a fala que você ouve é de cerca de 1 minuto depois."
+    }
+  },
+  "categories": [
+    {
+      "id": "direcao-de-arte",
+      "name": "Direção de Arte",
+      "nominees": [
+        {
+          "id": "alan-wake-2",
+          "name": "Alan Wake 2"
+        },
+        {
+          "id": "blasphemous-2",
+          "name": "Blasphemous 2"
+        },
+        {
+          "id": "dead-space-remake",
+          "name": "Dead Space Remake"
+        },
+        {
+          "id": "hi-fi-rush",
+          "name": "Hi-Fi Rush"
+        },
+        {
+          "id": "sea-of-stars",
+          "name": "Sea of Stars"
+        },
+        {
+          "id": "the-talos-principle-2",
+          "name": "The Talos Principle 2"
+        }
+      ],
+      "winners": {
+        "chat": "alan-wake-2",
+        "cellbit": "alan-wake-2"
+      },
+      "vodTimestamps": {
+        "nominees": 267,
+        "winners": {
+          "chat": 454,
+          "cellbit": 507
+        }
+      }
+    },
+    {
+      "id": "design-de-personagem",
+      "name": "Design de Personagem",
+      "nominees": [
+        {
+          "id": "egliette",
+          "name": "Egliette (Pocket Mirror ~ GoldenerTraum)"
+        },
+        {
+          "id": "etienne-quist",
+          "name": "Etienne Quist (The Bookwalker: Thief of Tales)"
+        },
+        {
+          "id": "lilith",
+          "name": "Lilith (Diablo IV)"
+        },
+        {
+          "id": "red-bomb-rush-cyberfunk",
+          "name": "Red (Bomb Rush Cyberfunk)"
+        },
+        {
+          "id": "two-sea-of-stars",
+          "name": "Two (Sea of Stars)"
+        },
+        {
+          "id": "kafka",
+          "name": "Kafka (Honkai: Star Rail)"
+        }
+      ],
+      "methods": [
+        "cellbit"
+      ],
+      "winners": {
+        "cellbit": "etienne-quist"
+      },
+      "vodTimestamps": {
+        "nominees": 765,
+        "winners": {
+          "cellbit": 791
+        }
+      },
+      "note": "Categoria nova em 2023, a primeira vez que o Cellbit Awards premiou personagens."
+    },
+    {
+      "id": "terror",
+      "name": "Terror",
+      "nominees": [
+        {
+          "id": "alan-wake-2",
+          "name": "Alan Wake 2"
+        },
+        {
+          "id": "amnesia-the-bunker",
+          "name": "Amnesia: The Bunker"
+        },
+        {
+          "id": "bramble-the-mountain-king",
+          "name": "Bramble: The Mountain King"
+        },
+        {
+          "id": "dead-space-remake",
+          "name": "Dead Space Remake"
+        },
+        {
+          "id": "resident-evil-4-remake",
+          "name": "Resident Evil 4 Remake"
+        },
+        {
+          "id": "the-outlast-trials",
+          "name": "The Outlast Trials"
+        }
+      ],
+      "winners": {
+        "chat": "the-outlast-trials",
+        "cellbit": "amnesia-the-bunker"
+      },
+      "vodTimestamps": {
+        "nominees": 885,
+        "winners": {
+          "chat": 1064,
+          "cellbit": 1083
+        }
+      }
+    },
+    {
+      "id": "dificil",
+      "name": "Difícil",
+      "nominees": [
+        {
+          "id": "amnesia-the-bunker",
+          "name": "Amnesia: The Bunker"
+        },
+        {
+          "id": "arg-do-qsmp",
+          "name": "ARG do QSMP"
+        },
+        {
+          "id": "beton-brutal",
+          "name": "Beton Brutal"
+        },
+        {
+          "id": "rain-world-downpour",
+          "name": "Rain World: Downpour (DLC)"
+        },
+        {
+          "id": "void-stranger",
+          "name": "Void Stranger"
+        },
+        {
+          "id": "xxx-cyberrat-xxx",
+          "name": "XXX_CYBERRAT_XXX"
+        }
+      ],
+      "methods": [
+        "cellbit"
+      ],
+      "winners": {
+        "cellbit": "beton-brutal"
+      },
+      "vodTimestamps": {
+        "nominees": 1184,
+        "winners": {
+          "cellbit": 1225
+        }
+      },
+      "note": "Em 2023, DLCs e remakes também podiam concorrer, desde que fossem bons o bastante para a categoria."
+    },
+    {
+      "id": "narrativa",
+      "name": "Narrativa",
+      "nominees": [
+        {
+          "id": "alan-wake-2",
+          "name": "Alan Wake 2"
+        },
+        {
+          "id": "amnesia-the-bunker",
+          "name": "Amnesia: The Bunker"
+        },
+        {
+          "id": "decarnation",
+          "name": "Decarnation"
+        },
+        {
+          "id": "the-case-of-the-golden-idol-dlcs",
+          "name": "DLCs de The Case of the Golden Idol"
+        },
+        {
+          "id": "the-bookwalker",
+          "name": "The Bookwalker: Thief of Tales"
+        },
+        {
+          "id": "the-talos-principle-2",
+          "name": "The Talos Principle 2"
+        }
+      ],
+      "winners": {
+        "chat": "alan-wake-2",
+        "cellbit": "alan-wake-2"
+      },
+      "vodTimestamps": {
+        "nominees": 1294,
+        "winners": {
+          "chat": 1475,
+          "cellbit": 1519
+        }
+      },
+      "note": "As duas DLCs de The Case of the Golden Idol (The Spider of Lanka e The Lemurian Vampire) concorreram juntas, como um único indicado."
+    },
+    {
+      "id": "engracado",
+      "name": "Engraçado",
+      "nominees": [
+        {
+          "id": "anglerfish",
+          "name": "Anglerfish"
+        },
+        {
+          "id": "love-love-school-days",
+          "name": "Love Love School Days"
+        },
+        {
+          "id": "pineapple-on-pizza",
+          "name": "Pineapple on Pizza"
+        },
+        {
+          "id": "pizza-tower",
+          "name": "Pizza Tower"
+        },
+        {
+          "id": "terminal-81",
+          "name": "Terminal 81"
+        },
+        {
+          "id": "yeah-you-want-those-games-right",
+          "name": "Yeah! You Want \"Those Games,\" Right? So Here You Go! Now, Let's See You Clear Them!"
+        }
+      ],
+      "methods": [
+        "cellbit"
+      ],
+      "winners": {
+        "cellbit": "anglerfish"
+      },
+      "vodTimestamps": {
+        "nominees": 1695,
+        "winners": {
+          "cellbit": 1713
+        }
+      },
+      "note": "Segundo Cellbit, a categoria não é sobre os jogos que mais fazem rir com amigos, e sim sobre jogos escritos para serem engraçados."
+    },
+    {
+      "id": "enigma",
+      "name": "Enigma",
+      "nominees": [
+        {
+          "id": "chants-of-sennaar",
+          "name": "Chants of Sennaar"
+        },
+        {
+          "id": "cocoon",
+          "name": "Cocoon"
+        },
+        {
+          "id": "the-case-of-the-golden-idol-dlcs",
+          "name": "DLCs de The Case of the Golden Idol"
+        },
+        {
+          "id": "scene-investigators",
+          "name": "Scene Investigators"
+        },
+        {
+          "id": "storyteller",
+          "name": "Storyteller"
+        },
+        {
+          "id": "the-talos-principle-2",
+          "name": "The Talos Principle 2"
+        }
+      ],
+      "winners": {
+        "chat": "chants-of-sennaar",
+        "cellbit": "the-talos-principle-2"
+      },
+      "vodTimestamps": {
+        "nominees": 1767,
+        "winners": {
+          "chat": 1954,
+          "cellbit": 1995
+        }
+      },
+      "note": "As duas DLCs de The Case of the Golden Idol (The Spider of Lanka e The Lemurian Vampire) concorreram juntas, como um único indicado."
+    },
+    {
+      "id": "jogabilidade",
+      "name": "Jogabilidade",
+      "nominees": [
+        {
+          "id": "backpack-battles",
+          "name": "Backpack Battles"
+        },
+        {
+          "id": "beton-brutal",
+          "name": "Beton Brutal"
+        },
+        {
+          "id": "cocoon",
+          "name": "Cocoon"
+        },
+        {
+          "id": "hi-fi-rush",
+          "name": "Hi-Fi Rush"
+        },
+        {
+          "id": "tchia",
+          "name": "Tchia"
+        },
+        {
+          "id": "the-legend-of-zelda-tears-of-the-kingdom",
+          "name": "The Legend of Zelda: Tears of the Kingdom"
+        }
+      ],
+      "methods": [
+        "cellbit"
+      ],
+      "winners": {
+        "cellbit": "hi-fi-rush"
+      },
+      "vodTimestamps": {
+        "nominees": 2238,
+        "winners": {
+          "cellbit": 2272
+        }
+      }
+    },
+    {
+      "id": "multiplayer",
+      "name": "Multiplayer",
+      "nominees": [
+        {
+          "id": "bread-and-fred",
+          "name": "Bread & Fred"
+        },
+        {
+          "id": "lethal-company",
+          "name": "Lethal Company"
+        },
+        {
+          "id": "the-outlast-trials",
+          "name": "The Outlast Trials"
+        },
+        {
+          "id": "party-animals",
+          "name": "Party Animals"
+        },
+        {
+          "id": "sons-of-the-forest",
+          "name": "Sons of the Forest"
+        },
+        {
+          "id": "we-were-here-expeditions-the-friendship",
+          "name": "We Were Here Expeditions: The FriendShip"
+        }
+      ],
+      "winners": {
+        "chat": "lethal-company",
+        "cellbit": "the-outlast-trials"
+      },
+      "vodTimestamps": {
+        "nominees": 2311,
+        "winners": {
+          "chat": 2453,
+          "cellbit": 2485
+        }
+      }
+    },
+    {
+      "id": "trilha-sonora",
+      "name": "Trilha Sonora",
+      "nominees": [
+        {
+          "id": "alan-wake-2",
+          "name": "Alan Wake 2"
+        },
+        {
+          "id": "bomb-rush-cyberfunk",
+          "name": "Bomb Rush Cyberfunk"
+        },
+        {
+          "id": "bramble-the-mountain-king",
+          "name": "Bramble: The Mountain King"
+        },
+        {
+          "id": "hi-fi-rush",
+          "name": "Hi-Fi Rush"
+        },
+        {
+          "id": "lies-of-p",
+          "name": "Lies of P"
+        },
+        {
+          "id": "the-talos-principle-2",
+          "name": "The Talos Principle 2"
+        }
+      ],
+      "winners": {
+        "chat": "hi-fi-rush",
+        "cellbit": "bramble-the-mountain-king"
+      },
+      "vodTimestamps": {
+        "nominees": 2743,
+        "winners": {
+          "chat": 2890,
+          "cellbit": 2958
+        }
+      }
+    },
+    {
+      "id": "design-de-som",
+      "name": "Design de Som",
+      "nominees": [
+        {
+          "id": "alan-wake-2",
+          "name": "Alan Wake 2"
+        },
+        {
+          "id": "amnesia-the-bunker",
+          "name": "Amnesia: The Bunker"
+        },
+        {
+          "id": "bramble-the-mountain-king",
+          "name": "Bramble: The Mountain King"
+        },
+        {
+          "id": "dead-space-remake",
+          "name": "Dead Space Remake"
+        },
+        {
+          "id": "hi-fi-rush",
+          "name": "Hi-Fi Rush"
+        },
+        {
+          "id": "the-outlast-trials",
+          "name": "The Outlast Trials"
+        }
+      ],
+      "methods": [
+        "cellbit"
+      ],
+      "winners": {
+        "cellbit": "amnesia-the-bunker"
+      },
+      "vodTimestamps": {
+        "nominees": 3040,
+        "winners": {
+          "cellbit": 3064
+        }
+      }
+    },
+    {
+      "id": "brasileiro",
+      "name": "Brasileiro",
+      "nominees": [
+        {
+          "id": "bem-feito",
+          "name": "Bem Feito"
+        },
+        {
+          "id": "i-did-not-buy-this-ticket",
+          "name": "I Did Not Buy This Ticket"
+        },
+        {
+          "id": "observo",
+          "name": "Observo"
+        },
+        {
+          "id": "teleforum",
+          "name": "Teleforum"
+        },
+        {
+          "id": "terminal-81",
+          "name": "Terminal 81"
+        },
+        {
+          "id": "the-windows-are-gone",
+          "name": "The Windows Are Gone"
+        }
+      ],
+      "winners": {
+        "chat": "terminal-81",
+        "cellbit": "observo"
+      },
+      "vodTimestamps": {
+        "nominees": 3286,
+        "winners": {
+          "chat": 3456,
+          "cellbit": 3496
+        }
+      },
+      "note": "Terminal 81, escolhido pelo chat, é de um desenvolvedor argentino que mora no Brasil, e o jogo se passa no Brasil."
+    },
+    {
+      "id": "inovacao",
+      "name": "Inovação",
+      "nominees": [
+        {
+          "id": "chants-of-sennaar",
+          "name": "Chants of Sennaar"
+        },
+        {
+          "id": "hi-fi-rush",
+          "name": "Hi-Fi Rush"
+        },
+        {
+          "id": "shadows-of-doubt",
+          "name": "Shadows of Doubt"
+        },
+        {
+          "id": "storyteller",
+          "name": "Storyteller"
+        },
+        {
+          "id": "viewfinder",
+          "name": "Viewfinder"
+        },
+        {
+          "id": "the-legend-of-zelda-tears-of-the-kingdom",
+          "name": "The Legend of Zelda: Tears of the Kingdom"
+        }
+      ],
+      "winners": {
+        "chat": "viewfinder",
+        "cellbit": "viewfinder"
+      },
+      "vodTimestamps": {
+        "nominees": 3625,
+        "winners": {
+          "chat": 3793,
+          "cellbit": 3817
+        }
+      }
+    },
+    {
+      "id": "melhor-jogo-que-eu-nao-joguei",
+      "name": "Melhor Jogo que Eu Não Joguei",
+      "nominees": [
+        {
+          "id": "baldurs-gate-3",
+          "name": "Baldur's Gate 3"
+        },
+        {
+          "id": "cyberpunk-2077-phantom-liberty",
+          "name": "Cyberpunk 2077: Phantom Liberty (DLC)"
+        },
+        {
+          "id": "little-goody-two-shoes",
+          "name": "Little Goody Two Shoes"
+        },
+        {
+          "id": "sea-of-stars",
+          "name": "Sea of Stars"
+        },
+        {
+          "id": "super-mario-bros-wonder",
+          "name": "Super Mario Bros. Wonder"
+        },
+        {
+          "id": "void-stranger",
+          "name": "Void Stranger"
+        }
+      ],
+      "methods": [
+        "cellbit"
+      ],
+      "winners": {
+        "cellbit": "baldurs-gate-3"
+      },
+      "vodTimestamps": {
+        "nominees": 3916,
+        "winners": {
+          "cellbit": 3948
+        }
+      },
+      "note": "Categoria nova em 2023. Cellbit chegou a jogar um pouco de alguns indicados (cerca de 40 minutos de Baldur's Gate 3 e 4 horas de Void Stranger), mas não o bastante para considerá-los jogados."
+    },
+    {
+      "id": "jogo-do-ano",
+      "name": "Jogo do Ano",
+      "nominees": [
+        {
+          "id": "alan-wake-2",
+          "name": "Alan Wake 2"
+        },
+        {
+          "id": "cocoon",
+          "name": "Cocoon"
+        },
+        {
+          "id": "hi-fi-rush",
+          "name": "Hi-Fi Rush"
+        },
+        {
+          "id": "resident-evil-4-remake",
+          "name": "Resident Evil 4 Remake"
+        },
+        {
+          "id": "storyteller",
+          "name": "Storyteller"
+        },
+        {
+          "id": "the-talos-principle-2",
+          "name": "The Talos Principle 2"
+        }
+      ],
+      "winners": {
+        "chat": "alan-wake-2",
+        "cellbit": "alan-wake-2"
+      },
+      "vodTimestamps": {
+        "nominees": 4164,
+        "winners": {
+          "chat": 4320,
+          "cellbit": 4349
+        }
+      },
+      "note": "Segundo Cellbit, foi a primeira vez que um jogo AAA venceu Jogo do Ano no Cellbit Awards."
+    }
+  ]
+}

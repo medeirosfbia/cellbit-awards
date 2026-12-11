@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { EntityName } from "@/components/ui/EntityName";
-import { getWinner } from "@/lib/awards";
+import { getWinner, isHeld } from "@/lib/awards";
 import { padNumber, plural } from "@/lib/format";
 import type { Category, VotingMethod } from "@/lib/types";
 import { methodMeta, TONE_ICON } from "./method-meta";
@@ -16,7 +16,9 @@ export function MethodWinnersList({
   allMethods: VotingMethod[];
 }) {
   const meta = methodMeta(method);
-  const registered = categories.filter((c) => c.winners[method.id] !== null).length;
+  const held = categories.filter((c) => isHeld(c, method.id));
+  const registered = held.filter((c) => c.winners[method.id] !== null).length;
+  const notHeld = categories.length - held.length;
   return (
     <section aria-labelledby={`m-${method.id}`} className="surface p-5 sm:p-6">
       <header className="mb-5 border-b border-bone-100/8 pb-5">
@@ -26,7 +28,8 @@ export function MethodWinnersList({
         </h2>
         <p className="mt-2 text-sm text-bone-400">
           {method.description} {plural(registered, "resultado registrado", "resultados registrados")} de{" "}
-          {categories.length}.
+          {held.length}.
+          {notHeld > 0 && ` ${plural(notHeld, "categoria não teve", "categorias não tiveram")} esta modalidade.`}
         </p>
       </header>
       <ol className="flex flex-col">
@@ -50,8 +53,10 @@ export function MethodWinnersList({
                     <Link href={winner.href} className="text-bone-50 hover:text-gold-200">
                       <EntityName name={winner.name} />
                     </Link>
-                  ) : (
+                  ) : isHeld(category, method.id) ? (
                     <span className="italic text-bone-500">Resultado não registrado</span>
+                  ) : (
+                    <span className="text-bone-500">Não houve nesta categoria</span>
                   )}
                   {sweep && (
                     <span className="text-[0.6875rem] text-gold-300">

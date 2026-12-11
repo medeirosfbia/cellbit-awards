@@ -25,6 +25,7 @@ import {
   getEntitiesForEdition,
   getFeaturedCategory,
   getWinner,
+  isHeld,
   KIND_LABEL,
 } from "@/lib/awards";
 import { plural } from "@/lib/format";
@@ -254,6 +255,8 @@ function EditionsTable({ editions }: { editions: Edition[] }) {
                         <Link href={w.href} className="hover:text-gold-200">
                           <EntityName name={w.name} />
                         </Link>
+                      ) : featured && !isHeld(featured, m.id) ? (
+                        <span className="text-bone-500">sem votação</span>
                       ) : (
                         <span className="text-bone-500">não registrado</span>
                       )}

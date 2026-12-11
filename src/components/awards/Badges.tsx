@@ -1,4 +1,4 @@
-import { CircleDashed } from "lucide-react";
+import { CircleDashed, Minus } from "lucide-react";
 import type { MethodOutcome, VotingMethod } from "@/lib/types";
 import { methodMeta, type MethodTone } from "./method-meta";
 
@@ -52,6 +52,16 @@ export function PendingBadge({ method, size = "sm" }: { method: VotingMethod; si
     <span className={`${base} ${SIZE[size]} border-dashed border-bone-500/60 text-bone-400`}>
       <CircleDashed aria-hidden className="size-3.5 shrink-0" />
       {method.name}: não registrado
+    </span>
+  );
+}
+
+/** A modalidade não aconteceu na categoria (ex.: sem votação do chat). */
+export function NotHeldBadge({ method, size = "sm" }: { method: VotingMethod; size?: Size }) {
+  return (
+    <span className={`${base} ${SIZE[size]} border-bone-500/30 text-bone-500`}>
+      <Minus aria-hidden className="size-3.5 shrink-0" />
+      {method.name}: não houve
     </span>
   );
 }
