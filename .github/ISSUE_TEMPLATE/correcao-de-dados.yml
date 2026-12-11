@@ -1,0 +1,45 @@
+name: Correção de dados
+description: Indicado, vencedor, categoria ou informação errada ou faltando.
+title: "[Dados] "
+labels: ["dados"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigada por ajudar a manter o arquivo correto! Quanto mais detalhes, mais rápido dá pra corrigir.
+  - type: dropdown
+    id: edicao
+    attributes:
+      label: Edição
+      options:
+        - "2026"
+        - "2025"
+        - Outra / geral
+    validations:
+      required: true
+  - type: input
+    id: onde
+    attributes:
+      label: Onde está o erro?
+      description: Categoria, jogo ou link da página.
+      placeholder: "Ex.: Melhor Personagem, ou https://..."
+    validations:
+      required: true
+  - type: textarea
+    id: errado
+    attributes:
+      label: O que está errado ou faltando?
+    validations:
+      required: true
+  - type: textarea
+    id: correto
+    attributes:
+      label: Qual seria a informação correta?
+    validations:
+      required: true
+  - type: input
+    id: fonte
+    attributes:
+      label: Fonte
+      description: Link do VOD (com minutagem, se possível), post ou outra referência.
+      placeholder: "https://..."

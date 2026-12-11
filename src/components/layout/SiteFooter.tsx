@@ -16,7 +16,28 @@ export function SiteFooter() {
             categorias, indicados e vencedores de cada edição.
           </p>
           <p className="mt-3 text-xs text-bone-500">
-            Projeto de fã feito por Beatriz Faria. Não é oficial nem afiliado ao Cellbit.
+            Projeto de fã feito por{" "}
+            <a
+              href="https://github.com/medeirosfbia"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-bone-300 underline decoration-bone-100/20 underline-offset-2 hover:text-gold-200"
+            >
+              Beatriz Faria
+            </a>
+            . Não é oficial nem afiliado ao Cellbit.
+          </p>
+          <p className="mt-3 text-xs text-bone-500">
+            Encontrou um erro?{" "}
+            <a
+              href="https://github.com/medeirosfbia/cellbit-awards/issues/new/choose"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-bone-300 underline decoration-bone-100/20 underline-offset-2 hover:text-gold-200"
+            >
+              Abra uma issue
+            </a>
+            .
           </p>
         </div>
         <nav aria-label="Rodapé">

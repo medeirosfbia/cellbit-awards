@@ -1,0 +1,25 @@
+name: Problema no site
+description: Algo quebrado, link que não funciona, imagem faltando ou erro de exibição.
+title: "[Site] "
+labels: ["bug"]
+body:
+  - type: input
+    id: pagina
+    attributes:
+      label: Página
+      description: Link da página onde aconteceu.
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que aconteceu?
+      description: Se puder, inclua um print.
+    validations:
+      required: true
+  - type: input
+    id: dispositivo
+    attributes:
+      label: Dispositivo e navegador
+      placeholder: "Ex.: celular Android, Chrome"
