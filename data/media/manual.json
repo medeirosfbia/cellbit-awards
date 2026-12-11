@@ -1,0 +1,13 @@
+{
+  "$comment": "Imagens adicionadas manualmente (não são tocadas por `npm run covers`). Caminhos relativos a /public. Formato recomendado: WebP 600×900 (2:3).",
+  "games": {
+    "tenebrae-lux": "/images/games/tenebrae-lux.webp"
+  },
+  "characters": {
+    "bras-cubas": "/images/characters/bras-cubas.webp",
+    "declan-ward": "/images/characters/declan-ward.webp",
+    "johannes-zuch": "/images/characters/johannes-zuch.webp",
+    "lucia-caminos": "/images/characters/lucia-caminos.webp",
+    "simetria": "/images/characters/simetria.webp"
+  }
+}

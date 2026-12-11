@@ -1,0 +1,137 @@
+/**
+ * Tipos do Cellbit Awards.
+ *
+ * Os tipos `Raw*` descrevem exatamente o formato dos arquivos JSON em `/data`.
+ * Os demais tipos são o modelo normalizado usado pelas páginas, derivado
+ * automaticamente dos dados brutos em `src/lib/awards.ts`.
+ */
+
+/* ------------------------------------------------------------------ */
+/* Dados brutos (formato dos arquivos JSON)                            */
+/* ------------------------------------------------------------------ */
+
+export interface RawVotingMethod {
+  id: string;
+  name: string;
+  description: string;
+}
+
+export interface RawNominee {
+  id: string;
+  name: string;
+  /** Caminho opcional de imagem (ex.: "/images/games/big-walk.jpg"). */
+  image?: string;
+}
+
+export interface RawCategory {
+  id: string;
+  name: string;
+  nominees: RawNominee[];
+  /**
+   * Vencedor por modalidade de votação (chave = id da modalidade).
+   * `null` significa resultado ainda não registrado — e não ausência de premiação.
+   */
+  winners: Record<string, string | null>;
+}
+
+export interface RawEdition {
+  edition: {
+    name: string;
+    year: number;
+    description: string;
+    totalCategories?: number;
+    nomineesPerCategory?: number;
+    votingMethods: RawVotingMethod[];
+  };
+  categories: RawCategory[];
+}
+
+/**
+ * Registro de uma edição: o JSON oficial + metadados editoriais que não
+ * fazem parte do arquivo de dados (ex.: qual categoria é a principal).
+ */
+export interface EditionSource {
+  data: RawEdition;
+  /** Categoria em destaque na página inicial (ex.: "jogo-do-ano"). */
+  featuredCategoryId?: string;
+  /** Categorias cujos indicados são personagens, e não jogos. */
+  characterCategoryIds?: string[];
+}
+
+/* ------------------------------------------------------------------ */
+/* Modelo normalizado                                                  */
+/* ------------------------------------------------------------------ */
+
+export type EntityKind = "game" | "character";
+
+/** Origem de uma capa (registrada em data/media/covers.json). */
+export interface ImageCredit {
+  source: string;
+  sourceUrl: string;
+  author: string | null;
+}
+
+/**
+ * Resultado de um indicado em uma modalidade:
+ * - `won`: é o vencedor registrado;
+ * - `not-won`: há vencedor registrado e é outro indicado;
+ * - `pending`: o resultado da modalidade ainda não foi registrado (null no JSON).
+ */
+export type MethodOutcome = "won" | "not-won" | "pending";
+
+export type VotingMethod = RawVotingMethod;
+
+export interface Nominee {
+  id: string;
+  name: string;
+  image?: string;
+  imageCredit?: ImageCredit;
+  kind: EntityKind;
+  href: string;
+  outcomes: Record<string, MethodOutcome>;
+}
+
+export interface Category {
+  id: string;
+  name: string;
+  /** Posição (1-based) na ordem do JSON. */
+  position: number;
+  editionYear: number;
+  nomineeKind: EntityKind;
+  nominees: Nominee[];
+  winners: Record<string, string | null>;
+  href: string;
+}
+
+export interface Edition {
+  year: number;
+  name: string;
+  description: string;
+  votingMethods: VotingMethod[];
+  categories: Category[];
+  featuredCategoryId?: string;
+  declared: {
+    totalCategories?: number;
+    nomineesPerCategory?: number;
+  };
+  isLatest: boolean;
+  href: string;
+}
+
+export interface Nomination {
+  editionYear: number;
+  categoryId: string;
+  categoryName: string;
+  categoryHref: string;
+  outcomes: Record<string, MethodOutcome>;
+}
+
+export interface Entity {
+  id: string;
+  kind: EntityKind;
+  name: string;
+  image?: string;
+  imageCredit?: ImageCredit;
+  href: string;
+  nominations: Nomination[];
+}

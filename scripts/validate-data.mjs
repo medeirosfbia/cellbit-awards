@@ -1,0 +1,100 @@
+#!/usr/bin/env node
+/**
+ * Valida a consistência dos arquivos de edição em /data (awards-AAAA.json).
+ * Executado automaticamente antes de `npm run build`.
+ *
+ * Verifica:
+ * - campos obrigatórios e ids únicos;
+ * - quantidade de categorias e de indicados declarada na edição;
+ * - modalidades de votação presentes em `winners`;
+ * - vencedores (não nulos) existentes entre os indicados da categoria;
+ * - o mesmo id sempre com o mesmo nome dentro da edição.
+ */
+import { readdirSync, readFileSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const dataDir = join(dirname(fileURLToPath(import.meta.url)), "..", "data");
+const files = readdirSync(dataDir).filter((f) => /^awards-\d{4}\.json$/.test(f));
+
+const errors = [];
+const warnings = [];
+const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+if (files.length === 0) errors.push("Nenhum arquivo data/awards-AAAA.json encontrado.");
+
+for (const file of files) {
+  const where = (msg) => `${file}: ${msg}`;
+  let data;
+  try {
+    data = JSON.parse(readFileSync(join(dataDir, file), "utf8"));
+  } catch (e) {
+    errors.push(where(`JSON inválido (${e.message})`));
+    continue;
+  }
+
+  const { edition, categories } = data;
+  if (!edition || !Array.isArray(categories)) {
+    errors.push(where("esperado { edition, categories[] }"));
+    continue;
+  }
+  if (`awards-${edition.year}.json` !== file)
+    errors.push(where(`edition.year (${edition.year}) não corresponde ao nome do arquivo`));
+
+  const methods = (edition.votingMethods ?? []).map((m) => m.id);
+  if (methods.length === 0) errors.push(where("edition.votingMethods está vazio"));
+
+  if (edition.totalCategories !== undefined && edition.totalCategories !== categories.length)
+    errors.push(
+      where(`totalCategories = ${edition.totalCategories}, mas há ${categories.length} categorias`),
+    );
+
+  const categoryIds = new Set();
+  const namesById = new Map();
+
+  for (const c of categories) {
+    const at = (msg) => where(`categoria "${c.id}": ${msg}`);
+    if (!c.id || !slug.test(c.id)) errors.push(at("id ausente ou fora do formato slug"));
+    if (categoryIds.has(c.id)) errors.push(at("id de categoria duplicado"));
+    categoryIds.add(c.id);
+    if (!c.name) errors.push(at("nome ausente"));
+
+    const nominees = c.nominees ?? [];
+    if (
+      edition.nomineesPerCategory !== undefined &&
+      nominees.length !== edition.nomineesPerCategory
+    )
+      errors.push(at(`${nominees.length} indicados (esperado ${edition.nomineesPerCategory})`));
+
+    const ids = new Set();
+    for (const n of nominees) {
+      if (!n.id || !slug.test(n.id)) errors.push(at(`indicado com id inválido: ${JSON.stringify(n)}`));
+      if (!n.name) errors.push(at(`indicado "${n.id}" sem nome`));
+      if (ids.has(n.id)) errors.push(at(`indicado "${n.id}" duplicado`));
+      ids.add(n.id);
+      const known = namesById.get(n.id);
+      if (known && known !== n.name)
+        warnings.push(at(`id "${n.id}" aparece com nomes diferentes: "${known}" / "${n.name}"`));
+      else namesById.set(n.id, n.name);
+    }
+
+    const winners = c.winners ?? {};
+    for (const m of methods) {
+      if (!(m in winners)) errors.push(at(`winners.${m} ausente (use null se não registrado)`));
+    }
+    for (const [m, winner] of Object.entries(winners)) {
+      if (!methods.includes(m)) errors.push(at(`winners.${m} não é uma modalidade declarada`));
+      if (winner !== null && !ids.has(winner))
+        errors.push(at(`winners.${m} = "${winner}" não está entre os indicados`));
+    }
+  }
+
+  console.log(`✓ ${file}: ${categories.length} categorias verificadas`);
+}
+
+for (const w of warnings) console.warn(`⚠ ${w}`);
+if (errors.length) {
+  for (const e of errors) console.error(`✗ ${e}`);
+  process.exit(1);
+}
+console.log("Dados válidos.");

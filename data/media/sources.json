@@ -1,0 +1,146 @@
+{
+  "a-investigacao-postuma": {
+    "steamAppId": 2466900,
+    "match": "The Posthumous Investigation",
+    "note": "Título em inglês na Steam: The Posthumous Investigation."
+  },
+  "big-walk": {
+    "steamAppId": 1478500,
+    "match": "Big Walk"
+  },
+  "clive-barkers-hellraiser-revival": {
+    "steamAppId": 1551980,
+    "match": "Clive Barker's Hellraiser: Revival",
+    "prefer": "steam",
+    "note": "Capa do SteamGridDB era da Deluxe Edition; usar a arte oficial."
+  },
+  "deltarune": {
+    "steamAppId": 1671210,
+    "match": "DELTARUNE"
+  },
+  "endacopia": {
+    "steamAppId": 2684630,
+    "match": "Endacopia"
+  },
+  "fears-to-fathom": {
+    "steamAppId": 4121170,
+    "match": "Fears to Fathom® - Scratch Creek",
+    "note": "O JSON diz apenas \"Fears to Fathom\" (série com vários episódios); usado o episódio Scratch Creek (2026). Confirmar."
+  },
+  "final-sentence": {
+    "steamAppId": 2413950,
+    "match": "Final Sentence"
+  },
+  "grand-theft-auto-vi": {
+    "search": "Grand Theft Auto VI",
+    "match": "Grand Theft Auto VI"
+  },
+  "idols-of-ash": {
+    "steamAppId": 4450800,
+    "match": "Idols of Ash"
+  },
+  "meccha-chameleon": {
+    "steamAppId": 4704690,
+    "match": "MECCHA CHAMELEON",
+    "prefer": "steam",
+    "note": "Capa do SteamGridDB tinha logo da Steam sobreposto; usar a arte oficial."
+  },
+  "moldrise": {
+    "steamAppId": 4519130,
+    "match": "MOLDRISE"
+  },
+  "mole": {
+    "steamAppId": 4064510,
+    "match": "MOLE"
+  },
+  "monomoon": {
+    "steamAppId": 3285880,
+    "match": "MONOMOON"
+  },
+  "mystery-of-the-malign": {
+    "steamAppId": 3521490,
+    "match": "Mystery of the Malign"
+  },
+  "ocarina-of-time": {
+    "sgdbGameId": 5532594,
+    "match": "The Legend of Zelda: Ocarina of Time (remake, Switch 2, 2026)",
+    "note": "Remake de 2026 para Nintendo Switch 2 (confirmado). Capa escolhida manualmente (logo em inglês).",
+    "gridId": 837970
+  },
+  "offering-app": {
+    "steamAppId": 1860560,
+    "match": "OFFERING APP"
+  },
+  "order-of-the-sinking-star": {
+    "steamAppId": 499170,
+    "match": "Order of the Sinking Star"
+  },
+  "phonopolis": {
+    "steamAppId": 1206070,
+    "match": "Phonopolis"
+  },
+  "re-requiem": {
+    "steamAppId": 3764200,
+    "match": "Resident Evil Requiem",
+    "note": "\"Re: Requiem\" interpretado como Resident Evil Requiem (Capcom, 2026). Confirmar."
+  },
+  "reanimal": {
+    "steamAppId": 2129530,
+    "match": "REANIMAL"
+  },
+  "silent-hill-townfall": {
+    "steamAppId": 1636440,
+    "match": "SILENT HILL: Townfall"
+  },
+  "silver-pines": {
+    "steamAppId": 2333000,
+    "match": "Silver Pines"
+  },
+  "subversive-memories": {
+    "steamAppId": 2821110,
+    "match": "Subversive Memories",
+    "prefer": "steam"
+  },
+  "tenebrae-lux": {
+    "skip": "Minijogo dentro de GTA VI, sem capa em bases públicas. Capa manual em data/media/manual.json."
+  },
+  "tenebris-somnia": {
+    "steamAppId": 2121510,
+    "match": "Tenebris Somnia"
+  },
+  "terminal-lucidity": {
+    "steamAppId": 4154810,
+    "match": "Terminal Lucidity"
+  },
+  "the-blood-of-dawnwalker": {
+    "steamAppId": 3751260,
+    "match": "The Blood of Dawnwalker"
+  },
+  "the-mermaid-mask": {
+    "steamAppId": 1696770,
+    "match": "The Mermaid Mask",
+    "prefer": "steam",
+    "note": "Capa do SteamGridDB trazia outro título (The Mermaid's Tongue); usar a arte oficial da Steam."
+  },
+  "the-message-from-deep-space": {
+    "steamAppId": 4080030,
+    "match": "The Message from Deep Space"
+  },
+  "the-rise-of-the-golden-idol-dlcs": {
+    "steamAppId": 2716400,
+    "match": "The Rise of the Golden Idol",
+    "note": "Indicação às DLCs; usada a capa do jogo base."
+  },
+  "the-seance-of-blake-manor": {
+    "steamAppId": 1395520,
+    "match": "The Séance of Blake Manor",
+    "prefer": "steam",
+    "note": "Capa do SteamGridDB tinha moldura de card da Steam; usar a arte oficial."
+  },
+  "welcome-to-the-game-3": {
+    "steamAppId": 3869850,
+    "match": "Welcome to the Game III",
+    "prefer": "steam",
+    "note": "Capa do SteamGridDB tinha subtítulo não confirmado; usar a arte oficial."
+  }
+}

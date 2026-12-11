@@ -1,0 +1,174 @@
+
+{
+  "edition": {
+    "name": "Cellbit Awards",
+    "year": 2026,
+    "description": "Premiação de jogos apresentada por Cellbit.",
+    "totalCategories": 10,
+    "nomineesPerCategory": 5,
+    "votingMethods": [
+      {
+        "id": "chat",
+        "name": "Votação do Chat",
+        "description": "Vencedor escolhido pelo público."
+      },
+      {
+        "id": "cellbit",
+        "name": "Escolha do Cellbit",
+        "description": "Vencedor escolhido pelo próprio Cellbit."
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "multiplayer",
+      "name": "Multiplayer",
+      "nominees": [
+        { "id": "big-walk", "name": "Big Walk" },
+        { "id": "fears-to-fathom", "name": "Fears to Fathom" },
+        { "id": "final-sentence", "name": "Final Sentence" },
+        { "id": "meccha-chameleon", "name": "Meccha Chameleon" },
+        { "id": "reanimal", "name": "Reanimal" }
+      ],
+      "winners": {
+        "chat": "big-walk",
+        "cellbit": "big-walk"
+      }
+    },
+    {
+      "id": "terror",
+      "name": "Terror",
+      "nominees": [
+        { "id": "idols-of-ash", "name": "Idols of Ash" },
+        { "id": "mole", "name": "Mole" },
+        { "id": "re-requiem", "name": "Resident Evil: Requiem" },
+        { "id": "silent-hill-townfall", "name": "Silent Hill: Townfall" },
+        { "id": "welcome-to-the-game-3", "name": "Welcome to The Game 3" }
+      ],
+      "winners": {
+        "chat": "re-requiem",
+        "cellbit": "mole"
+      }
+    },
+    {
+      "id": "melhor-jogo-que-eu-nao-joguei",
+      "name": "Melhor Jogo que Eu Não Joguei",
+      "nominees": [
+        { "id": "endacopia", "name": "Endacopia" },
+        { "id": "monomoon", "name": "Monomoon" },
+        { "id": "tenebris-somnia", "name": "Tenebris Somnia" },
+        { "id": "the-blood-of-dawnwalker", "name": "The Blood of DawnWalker" },
+        { "id": "ocarina-of-time", "name": "Ocarina of Time" }
+      ],
+      "winners": {
+        "chat": "ocarina-of-time",
+        "cellbit": "ocarina-of-time"
+      }
+    },
+    {
+      "id": "enigma",
+      "name": "Enigma",
+      "nominees": [
+        { "id": "order-of-the-sinking-star", "name": "Order of The Sinking Star" },
+        { "id": "tenebrae-lux", "name": "Tenebrae Lux (Grand Theft Auto VI)" },
+        { "id": "the-message-from-deep-space", "name": "The Message From Deep Space" },
+        { "id": "the-rise-of-the-golden-idol-dlcs", "name": "The Rise of The Golden Idol (DLCs)" },
+        { "id": "the-seance-of-blake-manor", "name": "The Seance of Blake Manor" }
+      ],
+      "winners": {
+        "chat": "tenebrae-lux",
+        "cellbit": "order-of-the-sinking-star"
+      }
+    },
+    {
+      "id": "melhor-personagem",
+      "name": "Melhor Personagem",
+      "nominees": [
+        { "id": "bras-cubas", "name": "Brás Cubas (A Investigação Póstuma)" },
+        { "id": "declan-ward", "name": "Declan Ward (Blake Manor)" },
+        { "id": "johannes-zuch", "name": "Johannes Zuch (Tenebrae Lux - Grand Theft Auto VI)" },
+        { "id": "lucia-caminos", "name": "Lucia Caminos (Grand Theft Auto VI)" },
+        { "id": "simetria", "name": "Simetria (The Mermaid Mask)" }
+      ],
+      "winners": {
+        "chat": "lucia-caminos",
+        "cellbit": "lucia-caminos"
+      }
+    },
+    {
+      "id": "diamante-escondido",
+      "name": "Diamante Escondido",
+      "nominees": [
+        { "id": "moldrise", "name": "Moldrise" },
+        { "id": "mystery-of-the-malign", "name": "Mystery of The Malign" },
+        { "id": "subversive-memories", "name": "Subversive Memories" },
+        { "id": "terminal-lucidity", "name": "Terminal Lucidity" },
+        { "id": "the-message-from-deep-space", "name": "The Message From Deep Space" }
+      ],
+      "winners": {
+        "chat": "the-message-from-deep-space",
+        "cellbit": "the-message-from-deep-space"
+      }
+    },
+    {
+      "id": "trilha-sonora",
+      "name": "Trilha Sonora",
+      "nominees": [
+        { "id": "deltarune", "name": "Deltarune" },
+        { "id": "grand-theft-auto-vi", "name": "Grand Theft Auto VI" },
+        { "id": "silent-hill-townfall", "name": "Silent Hill: Townfall" },
+        { "id": "the-rise-of-the-golden-idol-dlcs", "name": "The Rise of The Golden Idol (DLCs)" },
+        { "id": "the-seance-of-blake-manor", "name": "The Seance of Blake Manor" }
+      ],
+      "winners": {
+        "chat": "deltarune",
+        "cellbit": "grand-theft-auto-vi"
+      }
+    },
+    {
+      "id": "direcao-de-arte",
+      "name": "Direção de Arte",
+      "nominees": [
+        { "id": "clive-barkers-hellraiser-revival", "name": "Clive Barker's Hellraiser: Revival" },
+        { "id": "grand-theft-auto-vi", "name": "Grand Theft Auto VI" },
+        { "id": "offering-app", "name": "Offering App" },
+        { "id": "phonopolis", "name": "Phonopolis" },
+        { "id": "silver-pines", "name": "Silver Pines" }
+      ],
+      "winners": {
+        "chat": "grand-theft-auto-vi",
+        "cellbit": "grand-theft-auto-vi"
+      }
+    },
+    {
+      "id": "narrativa",
+      "name": "Narrativa",
+      "nominees": [
+        { "id": "a-investigacao-postuma", "name": "A Investigação Póstuma" },
+        { "id": "grand-theft-auto-vi", "name": "Grand Theft Auto VI" },
+        { "id": "the-mermaid-mask", "name": "The Mermaid Mask" },
+        { "id": "the-seance-of-blake-manor", "name": "The Seance of Blake Manor" },
+        { "id": "the-rise-of-the-golden-idol-dlcs", "name": "The Rise of The Golden Idol (DLCs)" }
+      ],
+      "winners": {
+        "chat": "grand-theft-auto-vi",
+        "cellbit": "the-seance-of-blake-manor"
+      }
+    },
+    {
+      "id": "jogo-do-ano",
+      "name": "Jogo do Ano",
+      "nominees": [
+        { "id": "big-walk", "name": "Big Walk" },
+        { "id": "grand-theft-auto-vi", "name": "Grand Theft Auto VI" },
+        { "id": "order-of-the-sinking-star", "name": "Order of The Sinking Star" },
+        { "id": "the-message-from-deep-space", "name": "The Message From Deep Space" },
+        { "id": "the-seance-of-blake-manor", "name": "The Seance of Blake Manor" }
+      ],
+      "winners": {
+        "chat": "grand-theft-auto-vi",
+        "cellbit": "grand-theft-auto-vi"
+      }
+    }
+  ]
+}
