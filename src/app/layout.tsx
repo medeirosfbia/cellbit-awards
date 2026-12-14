@@ -32,6 +32,9 @@ export const metadata: Metadata = {
     description: site.description,
   },
   twitter: { card: "summary", title: site.name, description: site.description },
+  verification: {
+    google: site.googleVerification,
+  }
 };
 
 export const viewport: Viewport = {
