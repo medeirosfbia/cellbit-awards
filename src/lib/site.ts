@@ -15,7 +15,6 @@ export const site = {
     "Arquivo e enciclopédia do Cellbit Awards: categorias, indicados, vencedores e estatísticas de cada edição.",
   url: resolveSiteUrl(),
   locale: "pt_BR",
-  googleVerification: "google191355800eb3ee9c",
 };
 
 /**
