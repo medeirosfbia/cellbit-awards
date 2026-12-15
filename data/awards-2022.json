@@ -1,0 +1,593 @@
+{
+  "edition": {
+    "name": "Cellbit Awards",
+    "year": 2022,
+    "description": "Premiação de jogos apresentada por Cellbit.",
+    "totalCategories": 15,
+    "nomineesPerCategory": 5,
+    "votingMethods": [
+      {
+        "id": "chat",
+        "name": "Votação do Chat",
+        "description": "Vencedor escolhido pelo público."
+      },
+      {
+        "id": "cellbit",
+        "name": "Escolha do Cellbit",
+        "description": "Vencedor escolhido pelo próprio Cellbit."
+      }
+    ],
+    "vod": {
+      "url": "https://www.youtube.com/watch?v=wLBBVC3xKHE",
+      "title": "Cellbit Awards 2022 [EVENTO COMPLETO]",
+      "channel": "Lives do Cellbit",
+      "date": "2022-12-08"
+    }
+  },
+  "categories": [
+    {
+      "id": "direcao-de-arte",
+      "name": "Direção de Arte",
+      "nominees": [
+        {
+          "id": "a-plague-tale-requiem",
+          "name": "A Plague Tale: Requiem"
+        },
+        {
+          "id": "elden-ring",
+          "name": "Elden Ring"
+        },
+        {
+          "id": "scorn",
+          "name": "Scorn"
+        },
+        {
+          "id": "stray",
+          "name": "Stray"
+        },
+        {
+          "id": "the-callisto-protocol",
+          "name": "The Callisto Protocol"
+        }
+      ],
+      "winners": {
+        "chat": "stray",
+        "cellbit": "scorn"
+      },
+      "vodTimestamps": {
+        "nominees": 230,
+        "winners": {
+          "chat": 460,
+          "cellbit": 527
+        }
+      }
+    },
+    {
+      "id": "narrativa",
+      "name": "Narrativa",
+      "nominees": [
+        {
+          "id": "god-of-war-ragnarok",
+          "name": "God of War Ragnarök"
+        },
+        {
+          "id": "immortality",
+          "name": "Immortality"
+        },
+        {
+          "id": "the-case-of-the-golden-idol",
+          "name": "The Case of the Golden Idol"
+        },
+        {
+          "id": "the-quarry",
+          "name": "The Quarry"
+        },
+        {
+          "id": "whos-lila",
+          "name": "Who's Lila?"
+        }
+      ],
+      "winners": {
+        "chat": "immortality",
+        "cellbit": "immortality"
+      },
+      "vodTimestamps": {
+        "nominees": 874,
+        "winners": {
+          "chat": 1023,
+          "cellbit": 1062
+        }
+      }
+    },
+    {
+      "id": "engracado",
+      "name": "Engraçado",
+      "nominees": [
+        {
+          "id": "fps-chess",
+          "name": "FPS Chess"
+        },
+        {
+          "id": "hooked-on-you",
+          "name": "Hooked on You: A Dead by Daylight Dating Sim"
+        },
+        {
+          "id": "lost-in-play",
+          "name": "Lost in Play"
+        },
+        {
+          "id": "peepo-island",
+          "name": "Peepo Island"
+        },
+        {
+          "id": "the-looker",
+          "name": "The Looker"
+        }
+      ],
+      "winners": {
+        "chat": "peepo-island",
+        "cellbit": "the-looker"
+      },
+      "vodTimestamps": {
+        "nominees": 1358,
+        "winners": {
+          "chat": 1526,
+          "cellbit": 1556
+        }
+      },
+      "note": "Segundo Cellbit, a categoria premia jogos feitos de propósito para serem engraçados, e não os que são engraçados por bugs. The Looker é uma paródia de The Witness."
+    },
+    {
+      "id": "decepcao-do-ano",
+      "name": "Decepção do Ano",
+      "nominees": [
+        {
+          "id": "simulacra-3",
+          "name": "Simulacra 3"
+        },
+        {
+          "id": "somerville",
+          "name": "Somerville"
+        },
+        {
+          "id": "the-callisto-protocol",
+          "name": "The Callisto Protocol"
+        },
+        {
+          "id": "the-devil-in-me",
+          "name": "The Dark Pictures Anthology: The Devil in Me"
+        },
+        {
+          "id": "the-fridge-is-red",
+          "name": "The Fridge is Red"
+        }
+      ],
+      "winners": {
+        "chat": "the-callisto-protocol",
+        "cellbit": "the-callisto-protocol"
+      },
+      "vodTimestamps": {
+        "nominees": 1803,
+        "winners": {
+          "chat": 2006,
+          "cellbit": 2037
+        }
+      },
+      "note": "Segundo Cellbit, o prêmio não quer dizer que o jogo é ruim, e sim que ele esperava muito mais dele."
+    },
+    {
+      "id": "melhor-personagem",
+      "name": "Melhor Personagem",
+      "nominees": [
+        {
+          "id": "gato-stray",
+          "name": "Gato (Stray)"
+        },
+        {
+          "id": "irmaos-florence",
+          "name": "Irmãos Florence (Lost in Play)"
+        },
+        {
+          "id": "kratos",
+          "name": "Kratos (God of War Ragnarök)"
+        },
+        {
+          "id": "marissa-marcel",
+          "name": "Marissa Marcel (Immortality)"
+        },
+        {
+          "id": "potfriend",
+          "name": "Potfriend (Elden Ring)"
+        }
+      ],
+      "winners": {
+        "chat": "potfriend",
+        "cellbit": "kratos"
+      },
+      "vodTimestamps": {
+        "nominees": 2488,
+        "winners": {
+          "chat": 2665,
+          "cellbit": 2737
+        }
+      },
+      "note": "Cellbit contou que não jogou God of War Ragnarök, mas assistiu à história inteira."
+    },
+    {
+      "id": "terror",
+      "name": "Terror",
+      "nominees": [
+        {
+          "id": "faith-the-unholy-trinity",
+          "name": "Faith: The Unholy Trinity"
+        },
+        {
+          "id": "fobia-st-dinfna-hotel",
+          "name": "Fobia – St. Dinfna Hotel"
+        },
+        {
+          "id": "inside-the-backrooms",
+          "name": "Inside the Backrooms"
+        },
+        {
+          "id": "madison",
+          "name": "Madison"
+        },
+        {
+          "id": "the-mortuary-assistant",
+          "name": "The Mortuary Assistant"
+        }
+      ],
+      "winners": {
+        "chat": "the-mortuary-assistant",
+        "cellbit": "the-mortuary-assistant"
+      },
+      "vodTimestamps": {
+        "nominees": 2970,
+        "winners": {
+          "chat": 3128,
+          "cellbit": 3189
+        }
+      }
+    },
+    {
+      "id": "dificil",
+      "name": "Difícil",
+      "nominees": [
+        {
+          "id": "elden-ring",
+          "name": "Elden Ring"
+        },
+        {
+          "id": "escape-the-backrooms",
+          "name": "Escape the Backrooms"
+        },
+        {
+          "id": "peepo-island",
+          "name": "Peepo Island"
+        },
+        {
+          "id": "taiji",
+          "name": "Taiji"
+        },
+        {
+          "id": "vampire-survivors",
+          "name": "Vampire Survivors"
+        }
+      ],
+      "winners": {
+        "chat": "elden-ring",
+        "cellbit": "taiji"
+      },
+      "vodTimestamps": {
+        "nominees": 3444,
+        "winners": {
+          "chat": 3615,
+          "cellbit": 3646
+        }
+      },
+      "note": "O prêmio do Cellbit foi para o final branco (White Ending) de Taiji, ou seja, zerar o jogo 100%. Segundo ele, a categoria é para jogos feitos para o público geral, mas difíceis de terminar, e não para jogos feitos para serem quase impossíveis."
+    },
+    {
+      "id": "enigma",
+      "name": "Enigma",
+      "nominees": [
+        {
+          "id": "taiji",
+          "name": "Taiji"
+        },
+        {
+          "id": "the-case-of-the-golden-idol",
+          "name": "The Case of the Golden Idol"
+        },
+        {
+          "id": "the-past-within",
+          "name": "The Past Within"
+        },
+        {
+          "id": "tunic",
+          "name": "Tunic"
+        },
+        {
+          "id": "whos-lila",
+          "name": "Who's Lila?"
+        }
+      ],
+      "winners": {
+        "chat": "tunic",
+        "cellbit": "tunic"
+      },
+      "vodTimestamps": {
+        "nominees": 3842,
+        "winners": {
+          "chat": 3981,
+          "cellbit": 4015
+        }
+      }
+    },
+    {
+      "id": "jogabilidade",
+      "name": "Jogabilidade",
+      "nominees": [
+        {
+          "id": "metal-hellsinger",
+          "name": "Metal: Hellsinger"
+        },
+        {
+          "id": "neon-white",
+          "name": "Neon White"
+        },
+        {
+          "id": "omega-strikers",
+          "name": "Omega Strikers"
+        },
+        {
+          "id": "there-is-no-light",
+          "name": "There Is No Light"
+        },
+        {
+          "id": "vampire-survivors",
+          "name": "Vampire Survivors"
+        }
+      ],
+      "winners": {
+        "chat": "vampire-survivors",
+        "cellbit": "neon-white"
+      },
+      "vodTimestamps": {
+        "nominees": 4280,
+        "winners": {
+          "chat": 4426,
+          "cellbit": 4457
+        }
+      },
+      "note": "Categoria nova em 2022, para jogos que dá vontade de jogar sem parar."
+    },
+    {
+      "id": "multiplayer",
+      "name": "Multiplayer",
+      "nominees": [
+        {
+          "id": "inside-the-backrooms",
+          "name": "Inside the Backrooms"
+        },
+        {
+          "id": "omega-strikers",
+          "name": "Omega Strikers"
+        },
+        {
+          "id": "tmnt-shredders-revenge",
+          "name": "Teenage Mutant Ninja Turtles: Shredder's Revenge"
+        },
+        {
+          "id": "the-past-within",
+          "name": "The Past Within"
+        },
+        {
+          "id": "we-were-here-forever",
+          "name": "We Were Here Forever"
+        }
+      ],
+      "winners": {
+        "chat": "we-were-here-forever",
+        "cellbit": "we-were-here-forever"
+      },
+      "vodTimestamps": {
+        "nominees": 4557,
+        "winners": {
+          "chat": 4723,
+          "cellbit": 4755
+        }
+      }
+    },
+    {
+      "id": "brasileiro",
+      "name": "Brasileiro",
+      "nominees": [
+        {
+          "id": "falta",
+          "name": "Falta"
+        },
+        {
+          "id": "fobia-st-dinfna-hotel",
+          "name": "Fobia – St. Dinfna Hotel"
+        },
+        {
+          "id": "lunar-axe",
+          "name": "Lunar Axe"
+        },
+        {
+          "id": "immortal-mantis",
+          "name": "Immortal Mantis"
+        },
+        {
+          "id": "punhos-de-repudio",
+          "name": "Punhos de Repúdio"
+        }
+      ],
+      "winners": {
+        "chat": "fobia-st-dinfna-hotel",
+        "cellbit": "fobia-st-dinfna-hotel"
+      },
+      "vodTimestamps": {
+        "nominees": 4896,
+        "winners": {
+          "chat": 5047,
+          "cellbit": 5081
+        }
+      },
+      "note": "Cellbit contou que apoiou Fobia no financiamento coletivo, quando o jogo ainda estava no começo."
+    },
+    {
+      "id": "inovacao",
+      "name": "Inovação",
+      "nominees": [
+        {
+          "id": "card-shark",
+          "name": "Card Shark"
+        },
+        {
+          "id": "immortality",
+          "name": "Immortality"
+        },
+        {
+          "id": "tunic",
+          "name": "Tunic"
+        },
+        {
+          "id": "vampire-survivors",
+          "name": "Vampire Survivors"
+        },
+        {
+          "id": "whos-lila",
+          "name": "Who's Lila?"
+        }
+      ],
+      "winners": {
+        "chat": "immortality",
+        "cellbit": "tunic"
+      },
+      "vodTimestamps": {
+        "nominees": 5210,
+        "winners": {
+          "chat": 5363,
+          "cellbit": 5395
+        }
+      },
+      "note": "Cellbit disse que Immortality quase levou também o prêmio dele, mas escolheu Tunic por ser algo completamente novo, enquanto Immortality segue a ideia dos jogos anteriores de Sam Barlow."
+    },
+    {
+      "id": "trilha-sonora",
+      "name": "Trilha Sonora",
+      "nominees": [
+        {
+          "id": "a-plague-tale-requiem",
+          "name": "A Plague Tale: Requiem"
+        },
+        {
+          "id": "elden-ring",
+          "name": "Elden Ring"
+        },
+        {
+          "id": "metal-hellsinger",
+          "name": "Metal: Hellsinger"
+        },
+        {
+          "id": "neon-white",
+          "name": "Neon White"
+        },
+        {
+          "id": "tunic",
+          "name": "Tunic"
+        }
+      ],
+      "winners": {
+        "chat": "metal-hellsinger",
+        "cellbit": "metal-hellsinger"
+      },
+      "vodTimestamps": {
+        "nominees": 5520,
+        "winners": {
+          "chat": 5643,
+          "cellbit": 5684
+        }
+      }
+    },
+    {
+      "id": "mais-aguardado-2023",
+      "name": "Mais Aguardado 2023",
+      "nominees": [
+        {
+          "id": "enigma-do-medo",
+          "name": "Enigma do Medo"
+        },
+        {
+          "id": "hollow-knight-silksong",
+          "name": "Hollow Knight: Silksong"
+        },
+        {
+          "id": "resident-evil-4-remake",
+          "name": "Resident Evil 4 Remake"
+        },
+        {
+          "id": "the-last-case-of-benedict-fox",
+          "name": "The Last Case of Benedict Fox"
+        },
+        {
+          "id": "the-wolf-among-us-2",
+          "name": "The Wolf Among Us 2"
+        }
+      ],
+      "winners": {
+        "chat": "enigma-do-medo",
+        "cellbit": "enigma-do-medo"
+      },
+      "vodTimestamps": {
+        "nominees": 5806,
+        "winners": {
+          "chat": 5955,
+          "cellbit": 5986
+        }
+      },
+      "note": "Enigma do Medo é o jogo do próprio Cellbit. Ele recebeu o prêmio do chat brincando que estava se dando um troféu."
+    },
+    {
+      "id": "jogo-do-ano",
+      "name": "Jogo do Ano",
+      "nominees": [
+        {
+          "id": "elden-ring",
+          "name": "Elden Ring"
+        },
+        {
+          "id": "immortality",
+          "name": "Immortality"
+        },
+        {
+          "id": "stray",
+          "name": "Stray"
+        },
+        {
+          "id": "the-case-of-the-golden-idol",
+          "name": "The Case of the Golden Idol"
+        },
+        {
+          "id": "tunic",
+          "name": "Tunic"
+        }
+      ],
+      "winners": {
+        "chat": "elden-ring",
+        "cellbit": "tunic"
+      },
+      "vodTimestamps": {
+        "nominees": 6118,
+        "winners": {
+          "chat": 6272,
+          "cellbit": 6353
+        }
+      },
+      "note": "Cellbit disse que Tunic é o jogo que ele gostaria de esquecer só para poder jogar de novo pela primeira vez."
+    }
+  ]
+}

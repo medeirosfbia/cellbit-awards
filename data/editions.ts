@@ -10,6 +10,7 @@
  * personagens) ficam aqui, fora do JSON.
  */
 import type { EditionSource, RawEdition } from "@/lib/types";
+import awards2022 from "./awards-2022.json";
 import awards2023 from "./awards-2023.json";
 import awards2025 from "./awards-2025.json";
 import awards2026 from "./awards-2026.json";
@@ -30,6 +31,11 @@ export const editionSources: EditionSource[] = [
     featuredCategoryId: "jogo-do-ano",
     characterCategoryIds: ["design-de-personagem"],
   },
+  {
+    data: awards2022 as RawEdition,
+    featuredCategoryId: "jogo-do-ano",
+    characterCategoryIds: ["melhor-personagem"],
+  },
 ];
 
 /** Anos em que não houve Cellbit Awards, com o motivo e a fonte. */
@@ -45,5 +51,11 @@ export const editionGaps: EditionGap[] = [
     reason:
       "Não houve Cellbit Awards em 2024. Por causa do desenvolvimento e do lançamento de Enigma do Medo, Cellbit jogou pouco naquele ano, o que tornou a premiação inviável.",
     source: { label: "Cellbit Updates no X", url: "https://x.com/CellbitUPD/status/1866272520036622513" },
+  },
+  {
+    year: 2021,
+    reason:
+      "Não houve Cellbit Awards em 2021. Na abertura da edição de 2022, Cellbit diz que a premiação voltou “depois de dois anos”: a edição anterior tinha sido a de 2020.",
+    source: { label: "Cellbit Awards 2022, abertura (1:34)", url: "https://www.youtube.com/watch?v=wLBBVC3xKHE&t=94s" },
   },
 ];

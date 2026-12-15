@@ -439,5 +439,186 @@
     "match": "YEAH! YOU WANT \"THOSE GAMES,\" RIGHT? SO HERE YOU GO! NOW, LET'S SEE YOU CLEAR THEM!",
     "prefer": "steam",
     "note": "Capa do SteamGridDB era uma montagem com o Steam Deck."
+  },
+  "a-plague-tale-requiem": {
+    "steamAppId": 1182900,
+    "match": "A Plague Tale: Requiem"
+  },
+  "elden-ring": {
+    "steamAppId": 1245620,
+    "match": "ELDEN RING"
+  },
+  "scorn": {
+    "steamAppId": 698670,
+    "match": "Scorn"
+  },
+  "stray": {
+    "steamAppId": 1332010,
+    "match": "Stray"
+  },
+  "the-callisto-protocol": {
+    "steamAppId": 1544020,
+    "match": "The Callisto Protocol"
+  },
+  "god-of-war-ragnarok": {
+    "steamAppId": 2322010,
+    "match": "God of War Ragnarök"
+  },
+  "immortality": {
+    "steamAppId": 1350200,
+    "match": "IMMORTALITY"
+  },
+  "the-case-of-the-golden-idol": {
+    "steamAppId": 1677770,
+    "match": "The Case of the Golden Idol"
+  },
+  "the-quarry": {
+    "steamAppId": 1577120,
+    "match": "The Quarry",
+    "prefer": "steam",
+    "note": "Capa do SteamGridDB era a da Deluxe Edition."
+  },
+  "whos-lila": {
+    "steamAppId": 1697700,
+    "match": "Who's Lila?"
+  },
+  "fps-chess": {
+    "steamAppId": 2021910,
+    "match": "FPS Chess"
+  },
+  "hooked-on-you": {
+    "steamAppId": 1866180,
+    "match": "Hooked on You: A Dead by Daylight Dating Sim"
+  },
+  "lost-in-play": {
+    "steamAppId": 1328840,
+    "match": "Lost in Play"
+  },
+  "peepo-island": {
+    "steamAppId": 2069990,
+    "match": "Peepo Island"
+  },
+  "the-looker": {
+    "steamAppId": 1985690,
+    "match": "The Looker"
+  },
+  "simulacra-3": {
+    "steamAppId": 1925970,
+    "match": "SIMULACRA 3"
+  },
+  "somerville": {
+    "steamAppId": 1671410,
+    "match": "Somerville",
+    "prefer": "steam",
+    "note": "Capa do SteamGridDB tinha a faixa do Game Pass."
+  },
+  "the-devil-in-me": {
+    "steamAppId": 1567020,
+    "match": "The Dark Pictures Anthology: The Devil in Me"
+  },
+  "the-fridge-is-red": {
+    "steamAppId": 1532460,
+    "match": "The Fridge is Red"
+  },
+  "faith-the-unholy-trinity": {
+    "steamAppId": 1179080,
+    "match": "FAITH: The Unholy Trinity"
+  },
+  "fobia-st-dinfna-hotel": {
+    "steamAppId": 1298140,
+    "match": "Fobia - St. Dinfna Hotel"
+  },
+  "inside-the-backrooms": {
+    "steamAppId": 1987080,
+    "match": "Inside the Backrooms"
+  },
+  "madison": {
+    "steamAppId": 1670870,
+    "match": "MADiSON"
+  },
+  "the-mortuary-assistant": {
+    "steamAppId": 1295920,
+    "match": "The Mortuary Assistant"
+  },
+  "escape-the-backrooms": {
+    "steamAppId": 1943950,
+    "match": "Escape the Backrooms"
+  },
+  "taiji": {
+    "steamAppId": 1141580,
+    "match": "Taiji"
+  },
+  "vampire-survivors": {
+    "steamAppId": 1794680,
+    "match": "Vampire Survivors"
+  },
+  "the-past-within": {
+    "steamAppId": 1515210,
+    "match": "The Past Within",
+    "prefer": "steam",
+    "note": "Capa do SteamGridDB era só o logo."
+  },
+  "tunic": {
+    "steamAppId": 553420,
+    "match": "TUNIC"
+  },
+  "metal-hellsinger": {
+    "steamAppId": 1061910,
+    "match": "Metal: Hellsinger"
+  },
+  "neon-white": {
+    "steamAppId": 1533420,
+    "match": "Neon White"
+  },
+  "omega-strikers": {
+    "steamAppId": 1869590,
+    "match": "Omega Strikers"
+  },
+  "there-is-no-light": {
+    "steamAppId": 1132980,
+    "match": "There Is No Light"
+  },
+  "tmnt-shredders-revenge": {
+    "steamAppId": 1361510,
+    "match": "Teenage Mutant Ninja Turtles: Shredder's Revenge"
+  },
+  "we-were-here-forever": {
+    "steamAppId": 1341290,
+    "match": "We Were Here Forever"
+  },
+  "falta": {
+    "steamAppId": 1699960,
+    "match": "Falta"
+  },
+  "lunar-axe": {
+    "steamAppId": 1305820,
+    "match": "Lunar Axe"
+  },
+  "immortal-mantis": {
+    "steamAppId": 1878570,
+    "match": "Immortal Mantis"
+  },
+  "card-shark": {
+    "steamAppId": 1371720,
+    "match": "Card Shark"
+  },
+  "enigma-do-medo": {
+    "steamAppId": 1507580,
+    "match": "Enigma of Fear",
+    "note": "Na Steam, o título em inglês é Enigma of Fear. A capa do SteamGridDB era uma montagem em formato de carta.",
+    "prefer": "steam"
+  },
+  "the-last-case-of-benedict-fox": {
+    "steamAppId": 2023360,
+    "match": "The Last Case of Benedict Fox"
+  },
+  "the-wolf-among-us-2": {
+    "steamAppId": 1884870,
+    "match": "The Wolf Among Us 2"
+  },
+  "punhos-de-repudio": {
+    "steamAppId": 1425760,
+    "match": "Punhos de Repúdio",
+    "note": "Só aparece na busca da Steam com a loja do Brasil."
   }
 }
