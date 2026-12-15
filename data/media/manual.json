@@ -6,9 +6,12 @@
     "arg-do-qsmp": "/images/games/arg-do-qsmp.webp"
   },
   "characters": {
+    "abby": "/images/characters/abby.webp",
     "bras-cubas": "/images/characters/bras-cubas.webp",
     "declan-ward": "/images/characters/declan-ward.webp",
+    "ednaldo-pereira": "/images/characters/ednaldo-pereira.webp",
     "egliette": "/images/characters/egliette.webp",
+    "ellie": "/images/characters/ellie.webp",
     "etienne-quist": "/images/characters/etienne-quist.webp",
     "gato-stray": "/images/characters/gato-stray.webp",
     "hornet": "/images/characters/hornet.webp",
@@ -24,8 +27,10 @@
     "potfriend": "/images/characters/potfriend.webp",
     "red-bomb-rush-cyberfunk": "/images/characters/red-bomb-rush-cyberfunk.webp",
     "simetria": "/images/characters/simetria.webp",
+    "sombrinha": "/images/characters/sombrinha.webp",
     "susie": "/images/characters/susie.webp",
     "two-sea-of-stars": "/images/characters/two-sea-of-stars.webp",
-    "verso": "/images/characters/verso.webp"
+    "verso": "/images/characters/verso.webp",
+    "zagreus": "/images/characters/zagreus.webp"
   }
 }

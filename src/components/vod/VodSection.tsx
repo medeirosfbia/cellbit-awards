@@ -4,7 +4,7 @@ import { formatDate } from "@/lib/format";
 import type { Edition } from "@/lib/types";
 import { formatTimestamp, vodLink } from "@/lib/vod";
 import { VodLayout } from "./VodLayout";
-import { VodPlayer, VodSeekButton } from "./VodPlayer";
+import { VodPlayer, VodSeekButton, type VodSource } from "./VodPlayer";
 
 /** Vídeo da cerimônia na página da edição, com os momentos de cada categoria. */
 export function VodSection({ edition }: { edition: Edition }) {
@@ -13,6 +13,15 @@ export function VodSection({ edition }: { edition: Edition }) {
   const title = vod.title ?? `${edition.name} ${edition.year}`;
   const timed = edition.categories.filter((c) => c.vodTimestamps);
   const methodName = Object.fromEntries(edition.votingMethods.map((m) => [m.id, m.name]));
+  const source: VodSource | null = vod.youtubeId
+    ? { kind: "youtube", id: vod.youtubeId }
+    : vod.twitchId
+      ? { kind: "twitch", id: vod.twitchId }
+      : null;
+  const where = source?.kind === "youtube" ? "no YouTube" : source?.kind === "twitch" ? "na Twitch" : null;
+  const subscribersNotice = vod.subscribersOnly
+    ? `VOD exclusivo para inscritos${where ? ` ${where}` : ""}. Se o vídeo não carregar aqui, abra o link${where ? ` ${where}` : ""}.`
+    : undefined;
 
   return (
     <>
@@ -56,17 +65,20 @@ export function VodSection({ edition }: { edition: Edition }) {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1 text-sm text-gold-300 underline-offset-2 hover:underline"
             >
-              {vod.youtubeId ? "Abrir no YouTube" : title}
+              {where ? `Abrir ${where}` : title}
               <ArrowUpRight aria-hidden className="size-3.5" />
             </a>
             {vod.end && (
               <span className="text-xs text-bone-500">A premiação vai até {formatTimestamp(vod.end)}.</span>
             )}
+            {subscribersNotice && (
+              <p className="basis-full text-pretty text-xs text-bone-400">{subscribersNotice}</p>
+            )}
             {vod.note && <p className="basis-full text-pretty text-xs text-bone-400">{vod.note}</p>}
           </>
         }
       >
-        {vod.youtubeId ? <VodPlayer youtubeId={vod.youtubeId} title={title} end={vod.end} /> : null}
+        {source ? <VodPlayer source={source} title={title} end={vod.end} notice={subscribersNotice} /> : null}
       </VodLayout>
     </>
   );

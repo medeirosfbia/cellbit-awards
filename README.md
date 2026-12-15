@@ -145,6 +145,8 @@ Cada edição pode registrar o vídeo oficial e os momentos de cada categoria, p
 - `nominees` marca a apresentação dos indicados, e `winners` marca o anúncio de cada vencedor, por modalidade de votação.
 - `npm run validate` confere os tempos e se `edition.vod` existe.
 - `end` (opcional, em segundos) marca onde a premiação termina, quando o vídeo continua com outro conteúdo. O player incorporado para nesse ponto.
+- O `url` pode ser do YouTube ou de um VOD da Twitch (`https://www.twitch.tv/videos/…`). Nos dois casos o player embutido só carrega ao clicar, e os momentos abrem no tempo certo.
+- `subscribersOnly: true` (opcional) marca um VOD exclusivo para inscritos, como o de 2020 na Twitch. O site mostra um aviso no player, no rodapé e nos links "Na cerimônia". Quem não é inscrito, ou usa um navegador que bloqueia cookies de terceiros, pode não conseguir assistir pelo player embutido, só pelo link.
 - `note` (opcional) é um aviso sobre o vídeo, mostrado junto do player e dos links "Na cerimônia". Ex.: em 2023 o áudio está ~1 min adiantado em relação à imagem, e os tempos seguem a imagem.
 - **Onde aparece:** a página da edição mostra o vídeo (o player do YouTube só carrega ao clicar na miniatura) e a lista de momentos, que pula o player para cada um. Cada página de categoria tem links "Na cerimônia" que abrem o YouTube no momento certo.
 

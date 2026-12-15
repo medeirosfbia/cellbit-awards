@@ -47,6 +47,8 @@ for (const file of files) {
   const methods = (edition.votingMethods ?? []).map((m) => m.id);
   if (edition.vod !== undefined && !/^https:\/\/(www\.)?(youtube\.com|youtu\.be|twitch\.tv)\//.test(edition.vod.url ?? ""))
     errors.push(where("edition.vod.url deve ser um link do YouTube ou da Twitch"));
+  if (edition.vod?.subscribersOnly !== undefined && typeof edition.vod.subscribersOnly !== "boolean")
+    errors.push(where("edition.vod.subscribersOnly deve ser true ou false"));
   if (edition.vod?.end !== undefined && !(Number.isInteger(edition.vod.end) && edition.vod.end > 0))
     errors.push(where("edition.vod.end deve ser um número de segundos"));
   const isSec = (v) => Number.isInteger(v) && v >= 0;

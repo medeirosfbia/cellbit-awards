@@ -65,11 +65,14 @@ export interface RawVod {
   end?: number;
   /** Observação sobre o vídeo (ex.: áudio e imagem fora de sincronia). */
   note?: string;
+  /** VOD exclusivo para inscritos (ex.: na Twitch); o site mostra um aviso. */
+  subscribersOnly?: boolean;
 }
 
 /** Vídeo da edição já normalizado (com o id do YouTube, quando houver). */
 export interface Vod extends RawVod {
   youtubeId?: string;
+  twitchId?: string;
 }
 
 export interface RawEdition {

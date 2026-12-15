@@ -620,5 +620,111 @@
     "steamAppId": 1425760,
     "match": "Punhos de Repúdio",
     "note": "Só aparece na busca da Steam com a loja do Brasil."
+  },
+  "cloudpunk": {
+    "steamAppId": 746850,
+    "match": "Cloudpunk"
+  },
+  "inmost": {
+    "steamAppId": 938560,
+    "match": "INMOST"
+  },
+  "manifold-garden": {
+    "steamAppId": 473950,
+    "match": "Manifold Garden"
+  },
+  "ori-and-the-will-of-the-wisps": {
+    "steamAppId": 1057090,
+    "match": "Ori and the Will of the Wisps"
+  },
+  "hades": {
+    "steamAppId": 1145360,
+    "match": "Hades"
+  },
+  "little-hope": {
+    "steamAppId": 1194630,
+    "match": "The Dark Pictures Anthology: Little Hope"
+  },
+  "the-suicide-of-rachel-foster": {
+    "steamAppId": 1057750,
+    "match": "The Suicide of Rachel Foster"
+  },
+  "the-henry-stickmin-collection": {
+    "steamAppId": 1089980,
+    "match": "The Henry Stickmin Collection"
+  },
+  "lair-of-the-clockwork-god": {
+    "steamAppId": 1060600,
+    "match": "Lair of the Clockwork God"
+  },
+  "there-is-no-game-wrong-dimension": {
+    "steamAppId": 1240210,
+    "match": "There Is No Game: Wrong Dimension"
+  },
+  "house-of-da-vinci-2": {
+    "steamAppId": 1259840,
+    "match": "The House of Da Vinci 2"
+  },
+  "necrobarista": {
+    "steamAppId": 725270,
+    "match": "Necrobarista"
+  },
+  "resident-evil-3": {
+    "steamAppId": 952060,
+    "match": "Resident Evil 3"
+  },
+  "simulacra-2": {
+    "steamAppId": 1011190,
+    "match": "SIMULACRA 2"
+  },
+  "carrion": {
+    "steamAppId": 953490,
+    "match": "CARRION"
+  },
+  "phasmophobia": {
+    "steamAppId": 739630,
+    "match": "Phasmophobia"
+  },
+  "scrutinized": {
+    "steamAppId": 1384770,
+    "match": "Scrutinized"
+  },
+  "filament": {
+    "steamAppId": 1137350,
+    "match": "Filament"
+  },
+  "the-longing": {
+    "steamAppId": 893850,
+    "match": "THE LONGING"
+  },
+  "the-white-door": {
+    "steamAppId": 1145960,
+    "match": "The White Door"
+  },
+  "teardown": {
+    "steamAppId": 1167630,
+    "match": "Teardown"
+  },
+  "doom-eternal": {
+    "steamAppId": 782330,
+    "match": "DOOM Eternal"
+  },
+  "the-last-of-us-part-ii": {
+    "search": "The Last of Us Part II",
+    "note": "Na Steam só existe a versão Remastered; usar a capa do jogo original."
+  },
+  "demons-souls": {
+    "sgdbGameId": 5270663,
+    "note": "Remake de 2020 (PS5), fora da Steam. A busca por nome encontra o jogo de 2009."
+  },
+  "ednaldo-pereira-mescladasso": {
+    "steamAppId": 2879870,
+    "match": "Ednaldo Pereira: MESCLADASSO DX",
+    "note": "Na Steam só existe a versão DX, posterior à indicação de 2020."
+  },
+  "sucker-for-love": {
+    "steamAppId": 1380390,
+    "match": "Dread X Collection 2",
+    "note": "Sucker for Love fazia parte do Dread X Collection 2; usa a capa da coletânea."
   }
 }

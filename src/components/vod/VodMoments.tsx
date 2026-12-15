@@ -35,6 +35,11 @@ export function VodMoments({ category, edition }: { category: Category; edition:
           </li>
         ))}
       </ul>
+      {vod.subscribersOnly && (
+        <p className="mt-3 max-w-2xl text-pretty text-xs text-bone-400">
+          VOD exclusivo para inscritos{vod.twitchId ? " na Twitch" : ""}.
+        </p>
+      )}
       {vod.note && <p className="mt-3 max-w-2xl text-pretty text-xs text-bone-400">{vod.note}</p>}
     </section>
   );

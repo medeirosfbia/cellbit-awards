@@ -1,0 +1,439 @@
+{
+  "edition": {
+    "name": "Cellbit Awards",
+    "year": 2020,
+    "description": "Premiação de jogos apresentada por Cellbit.",
+    "totalCategories": 11,
+    "nomineesPerCategory": 5,
+    "votingMethods": [
+      {
+        "id": "chat",
+        "name": "Votação do Chat",
+        "description": "Vencedor escolhido pelo público."
+      },
+      {
+        "id": "cellbit",
+        "name": "Escolha do Cellbit",
+        "description": "Vencedor escolhido pelo próprio Cellbit."
+      }
+    ],
+    "vod": {
+      "url": "https://www.twitch.tv/videos/832734816",
+      "title": "CELLBIT AWARDS 2020 - Assistindo TGA às 21:00",
+      "channel": "Cellbit (Twitch)",
+      "date": "2020-12-10",
+      "end": 6030,
+      "subscribersOnly": true
+    }
+  },
+  "categories": [
+    {
+      "id": "direcao-de-arte",
+      "name": "Direção de Arte",
+      "nominees": [
+        {
+          "id": "cloudpunk",
+          "name": "Cloudpunk"
+        },
+        {
+          "id": "inmost",
+          "name": "Inmost"
+        },
+        {
+          "id": "manifold-garden",
+          "name": "Manifold Garden"
+        },
+        {
+          "id": "ori-and-the-will-of-the-wisps",
+          "name": "Ori and the Will of the Wisps"
+        },
+        {
+          "id": "the-last-of-us-part-ii",
+          "name": "The Last of Us Part II"
+        }
+      ],
+      "winners": {
+        "chat": "ori-and-the-will-of-the-wisps",
+        "cellbit": "manifold-garden"
+      },
+      "vodTimestamps": {
+        "nominees": 1272,
+        "winners": {
+          "chat": 1438,
+          "cellbit": 1476
+        }
+      }
+    },
+    {
+      "id": "narrativa",
+      "name": "Narrativa",
+      "nominees": [
+        {
+          "id": "hades",
+          "name": "Hades"
+        },
+        {
+          "id": "inmost",
+          "name": "Inmost"
+        },
+        {
+          "id": "little-hope",
+          "name": "The Dark Pictures Anthology: Little Hope"
+        },
+        {
+          "id": "the-last-of-us-part-ii",
+          "name": "The Last of Us Part II"
+        },
+        {
+          "id": "the-suicide-of-rachel-foster",
+          "name": "The Suicide of Rachel Foster"
+        }
+      ],
+      "winners": {
+        "chat": "the-last-of-us-part-ii",
+        "cellbit": "the-last-of-us-part-ii"
+      },
+      "vodTimestamps": {
+        "nominees": 1754,
+        "winners": {
+          "chat": 1938,
+          "cellbit": 1963
+        }
+      }
+    },
+    {
+      "id": "engracado",
+      "name": "Engraçado",
+      "nominees": [
+        {
+          "id": "ednaldo-pereira-mescladasso",
+          "name": "Ednaldo Pereira Mescladasso"
+        },
+        {
+          "id": "the-henry-stickmin-collection",
+          "name": "The Henry Stickmin Collection"
+        },
+        {
+          "id": "lair-of-the-clockwork-god",
+          "name": "Lair of the Clockwork God"
+        },
+        {
+          "id": "sucker-for-love",
+          "name": "Sucker for Love (Dread X Collection 2)"
+        },
+        {
+          "id": "there-is-no-game-wrong-dimension",
+          "name": "There Is No Game: Wrong Dimension"
+        }
+      ],
+      "winners": {
+        "chat": "there-is-no-game-wrong-dimension",
+        "cellbit": "ednaldo-pereira-mescladasso"
+      },
+      "vodTimestamps": {
+        "nominees": 2268,
+        "winners": {
+          "chat": 2440,
+          "cellbit": 2470
+        }
+      }
+    },
+    {
+      "id": "decepcao-do-ano",
+      "name": "Decepção do Ano",
+      "nominees": [
+        {
+          "id": "cloudpunk",
+          "name": "Cloudpunk"
+        },
+        {
+          "id": "house-of-da-vinci-2",
+          "name": "The House of Da Vinci 2"
+        },
+        {
+          "id": "necrobarista",
+          "name": "Necrobarista"
+        },
+        {
+          "id": "resident-evil-3",
+          "name": "Resident Evil 3"
+        },
+        {
+          "id": "simulacra-2",
+          "name": "Simulacra 2"
+        }
+      ],
+      "winners": {
+        "chat": "resident-evil-3",
+        "cellbit": "resident-evil-3"
+      },
+      "vodTimestamps": {
+        "nominees": 2770,
+        "winners": {
+          "chat": 2940,
+          "cellbit": 2977
+        }
+      }
+    },
+    {
+      "id": "melhor-personagem",
+      "name": "Melhor Personagem",
+      "nominees": [
+        {
+          "id": "abby",
+          "name": "Abby (The Last of Us Part II)"
+        },
+        {
+          "id": "ednaldo-pereira",
+          "name": "Ednaldo Pereira (Ednaldo Pereira Mescladasso)"
+        },
+        {
+          "id": "ellie",
+          "name": "Ellie (The Last of Us Part II)"
+        },
+        {
+          "id": "sombrinha",
+          "name": "Sombrinha (The Longing)"
+        },
+        {
+          "id": "zagreus",
+          "name": "Zagreus (Hades)"
+        }
+      ],
+      "winners": {
+        "chat": "ellie",
+        "cellbit": "ellie"
+      },
+      "vodTimestamps": {
+        "nominees": 3230,
+        "winners": {
+          "chat": 3400,
+          "cellbit": 3437
+        }
+      }
+    },
+    {
+      "id": "terror",
+      "name": "Terror",
+      "nominees": [
+        {
+          "id": "carrion",
+          "name": "Carrion"
+        },
+        {
+          "id": "fobia-st-dinfna-hotel",
+          "name": "Fobia – St. Dinfna Hotel (demo)"
+        },
+        {
+          "id": "little-hope",
+          "name": "The Dark Pictures Anthology: Little Hope"
+        },
+        {
+          "id": "phasmophobia",
+          "name": "Phasmophobia"
+        },
+        {
+          "id": "scrutinized",
+          "name": "Scrutinized"
+        }
+      ],
+      "winners": {
+        "chat": "fobia-st-dinfna-hotel",
+        "cellbit": "scrutinized"
+      },
+      "vodTimestamps": {
+        "nominees": 3778,
+        "winners": {
+          "chat": 3920,
+          "cellbit": 3950
+        }
+      },
+      "note": "Fobia concorreu com a demo; o jogo completo saiu em 2022 e venceu Brasileiro naquele ano."
+    },
+    {
+      "id": "enigma",
+      "name": "Enigma",
+      "nominees": [
+        {
+          "id": "filament",
+          "name": "Filament"
+        },
+        {
+          "id": "manifold-garden",
+          "name": "Manifold Garden"
+        },
+        {
+          "id": "scrutinized",
+          "name": "Scrutinized"
+        },
+        {
+          "id": "the-longing",
+          "name": "The Longing"
+        },
+        {
+          "id": "the-white-door",
+          "name": "The White Door (+ ARG)"
+        }
+      ],
+      "winners": {
+        "chat": "the-white-door",
+        "cellbit": "manifold-garden"
+      },
+      "vodTimestamps": {
+        "nominees": 4084,
+        "winners": {
+          "chat": 4220,
+          "cellbit": 4270
+        }
+      }
+    },
+    {
+      "id": "dificil",
+      "name": "Difícil",
+      "nominees": [
+        {
+          "id": "demons-souls",
+          "name": "Demon's Souls"
+        },
+        {
+          "id": "filament",
+          "name": "Filament"
+        },
+        {
+          "id": "scrutinized",
+          "name": "Scrutinized"
+        },
+        {
+          "id": "teardown",
+          "name": "Teardown"
+        },
+        {
+          "id": "the-longing",
+          "name": "The Longing"
+        }
+      ],
+      "winners": {
+        "chat": "scrutinized",
+        "cellbit": "scrutinized"
+      },
+      "vodTimestamps": {
+        "nominees": 4538,
+        "winners": {
+          "chat": 4680,
+          "cellbit": 4710
+        }
+      }
+    },
+    {
+      "id": "inovacao",
+      "name": "Inovação",
+      "nominees": [
+        {
+          "id": "manifold-garden",
+          "name": "Manifold Garden"
+        },
+        {
+          "id": "phasmophobia",
+          "name": "Phasmophobia"
+        },
+        {
+          "id": "scrutinized",
+          "name": "Scrutinized"
+        },
+        {
+          "id": "teardown",
+          "name": "Teardown"
+        },
+        {
+          "id": "the-longing",
+          "name": "The Longing"
+        }
+      ],
+      "winners": {
+        "chat": "the-longing",
+        "cellbit": "the-longing"
+      },
+      "vodTimestamps": {
+        "nominees": 4908,
+        "winners": {
+          "chat": 5100,
+          "cellbit": 5157
+        }
+      }
+    },
+    {
+      "id": "trilha-sonora",
+      "name": "Trilha Sonora",
+      "nominees": [
+        {
+          "id": "doom-eternal",
+          "name": "Doom Eternal"
+        },
+        {
+          "id": "hades",
+          "name": "Hades"
+        },
+        {
+          "id": "ori-and-the-will-of-the-wisps",
+          "name": "Ori and the Will of the Wisps"
+        },
+        {
+          "id": "the-last-of-us-part-ii",
+          "name": "The Last of Us Part II"
+        },
+        {
+          "id": "the-longing",
+          "name": "The Longing"
+        }
+      ],
+      "winners": {
+        "chat": "doom-eternal",
+        "cellbit": "doom-eternal"
+      },
+      "vodTimestamps": {
+        "nominees": 5318,
+        "winners": {
+          "chat": 5460,
+          "cellbit": 5490
+        }
+      }
+    },
+    {
+      "id": "jogo-do-ano",
+      "name": "Jogo do Ano",
+      "nominees": [
+        {
+          "id": "doom-eternal",
+          "name": "Doom Eternal"
+        },
+        {
+          "id": "hades",
+          "name": "Hades"
+        },
+        {
+          "id": "manifold-garden",
+          "name": "Manifold Garden"
+        },
+        {
+          "id": "ori-and-the-will-of-the-wisps",
+          "name": "Ori and the Will of the Wisps"
+        },
+        {
+          "id": "the-last-of-us-part-ii",
+          "name": "The Last of Us Part II"
+        }
+      ],
+      "winners": {
+        "chat": "the-last-of-us-part-ii",
+        "cellbit": "the-last-of-us-part-ii"
+      },
+      "vodTimestamps": {
+        "nominees": 5644,
+        "winners": {
+          "chat": 5820,
+          "cellbit": 5857
+        }
+      }
+    }
+  ]
+}
