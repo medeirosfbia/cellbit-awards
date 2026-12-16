@@ -63,7 +63,7 @@ export function CategoryView({ edition, category }: { edition: Edition; category
           Vencedores
         </h2>
         {isSweep ? (
-          <div className="surface flex flex-col gap-4 border-gold-500/30 bg-gold-900/20 p-6 sm:flex-row sm:items-center sm:justify-between">
+          <div className="surface flex flex-col gap-4 border-gold-500/30 bg-gold-900 p-6 sm:flex-row sm:items-center sm:justify-between">
             <div>
               <Link
                 href={winners[0].nominee!.href}
@@ -71,7 +71,7 @@ export function CategoryView({ edition, category }: { edition: Edition; category
               >
                 <EntityName name={winners[0].nominee!.name} />
               </Link>
-              <p className="mt-1 text-sm text-bone-300">
+              <p className="mt-1 text-sm text-bone-200">
                 Venceu em {held.map((m) => m.name).join(" e ")}.
               </p>
             </div>

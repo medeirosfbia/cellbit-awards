@@ -85,7 +85,7 @@ export function EntityView({ entity }: { entity: Entity }) {
           </h1>
           <div className="mt-5 flex flex-wrap gap-2">
             {tally.sweeps > 0 && (
-              <span className="rounded-full border border-gold-400/50 bg-gold-900/50 px-3 py-1 text-xs text-gold-200">
+              <span className="rounded-full border border-gold-400/50 bg-gold-900 px-3 py-1 text-xs text-gold-200">
                 {tally.sweeps} {tally.sweeps === 1 ? "vitória dupla" : "vitórias duplas"} (Chat e Cellbit)
               </span>
             )}

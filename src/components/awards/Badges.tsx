@@ -11,7 +11,7 @@ const SIZE: Record<Size, string> = {
 
 const TONE: Record<MethodTone, string> = {
   silver: "border-silver-300/45 bg-silver-300/10 text-silver-200",
-  gold: "border-gold-400/60 bg-gold-900/70 text-gold-200",
+  gold: "border-gold-400/60 bg-gold-900 text-gold-200",
 };
 
 const base = "inline-flex items-center whitespace-nowrap rounded-full border font-medium";

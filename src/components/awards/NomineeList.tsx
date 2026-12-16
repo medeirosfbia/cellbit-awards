@@ -22,7 +22,7 @@ export function NomineeList({
                 size === "sm" ? "px-2.5 py-2" : "p-3 sm:gap-4"
               } ${
                 isWinner
-                  ? "border-gold-500/35 bg-gold-900/30 hover:border-gold-400/60"
+                  ? "border-gold-500/35 bg-gold-900 hover:border-gold-400/60"
                   : nominee.textOnly
                     ? "border-transparent"
                     : "border-transparent hover:border-bone-100/10 hover:bg-ink-800"
