@@ -36,8 +36,15 @@ export function SiteFooter() {
               className="text-bone-300 underline decoration-bone-100/20 underline-offset-2 hover:text-gold-200"
             >
               Abra uma issue
-            </a>
-            .
+            </a>{" "}
+            ou fale comigo:{" "}
+            <a
+              href="mailto:cellbitawards.arquivo@gmail.com"
+              className="text-bone-300 underline decoration-bone-100/20 underline-offset-2 hover:text-gold-200"
+            >
+              cellbitawards.arquivo@gmail.com
+            </a>{" "}
+            ou <span className="text-bone-300">medeirosfbia</span> em todas as redes.
           </p>
         </div>
         <nav aria-label="Rodapé">
