@@ -4,6 +4,7 @@ import { EntityName } from "@/components/ui/EntityName";
 import { plural } from "@/lib/format";
 import { tallyNominations } from "@/lib/stats";
 import type { Entity, VotingMethod } from "@/lib/types";
+import { GenreFilter } from "./GenreFilter";
 import { methodMeta, TONE_ICON } from "./method-meta";
 
 /** Grade de jogos ou personagens com contagem de indicações e vitórias. */
@@ -11,22 +12,25 @@ export function EntityGrid({
   entities,
   methods,
   year,
+  genresOf,
 }: {
   entities: Entity[];
   methods: VotingMethod[];
   /** Conta só as indicações desta edição. Sem ano: todas as edições. */
   year?: number;
+  /** Com esta função, a grade ganha um filtro por gênero. */
+  genresOf?: (id: string) => string[];
 }) {
-  return (
-    <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-      {entities.map((entity) => {
+  const cards = entities.map((entity) => {
         const nominations = year
           ? entity.nominations.filter((n) => n.editionYear === year)
           : entity.nominations;
         const tally = tallyNominations(nominations, methods);
         const years = [...new Set(entity.nominations.map((n) => n.editionYear))];
-        return (
-          <li key={entity.id}>
+        return {
+          id: entity.id,
+          genres: genresOf?.(entity.id) ?? [],
+          card: (
             <Link href={entity.href} className="surface surface-interactive group flex h-full items-center gap-4 p-3">
               <Cover name={entity.name} image={entity.image} kind={entity.kind} size="sm" className="aspect-[2/3] w-12 shrink-0" />
               <div className="min-w-0">
@@ -51,9 +55,15 @@ export function EntityGrid({
                 </p>
               </div>
             </Link>
-          </li>
-        );
-      })}
+          ),
+        };
+      });
+  if (genresOf) return <GenreFilter items={cards} />;
+  return (
+    <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      {cards.map((c) => (
+        <li key={c.id}>{c.card}</li>
+      ))}
     </ul>
   );
 }

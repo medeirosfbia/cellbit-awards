@@ -1,0 +1,3266 @@
+{
+  "$comment": "Informações extras dos jogos: resumo próprio (escrito a partir da descrição oficial da primeira loja), lojas onde comprar e comentários do Cellbit nos VODs. Fora dos JSONs das edições, que são a fonte oficial dos resultados.",
+  "games": {
+    "a-investigacao-postuma": {
+      "synopsis": "Investigação em loop temporal: você tem um dia para resolver um crime aprendendo as rotinas de 14 personagens, e o dia sempre recomeça.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2466900/"
+        }
+      ],
+      "genres": [
+        "investigacao",
+        "narrativa"
+      ]
+    },
+    "a-plague-tale-innocence": {
+      "synopsis": "Aventura na França medieval: a jovem Amicia protege o irmão caçula, Hugo, enquanto os dois fogem da Inquisição e de uma praga de ratos.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/752590/"
+        }
+      ],
+      "genres": [
+        "narrativa"
+      ]
+    },
+    "a-plague-tale-requiem": {
+      "synopsis": "Continuação de A Plague Tale: depois de perderem o lar, Amicia e Hugo viajam para o sul tentando começar uma vida nova, em meio a ameaças sobrenaturais.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1182900/"
+        }
+      ],
+      "genres": [
+        "acao"
+      ]
+    },
+    "alan-wake-2": {
+      "synopsis": "Terror de sobrevivência: a agente Saga Anderson investiga assassinatos ritualísticos numa cidade pequena, enquanto Alan Wake escreve uma história sombria que molda a realidade.",
+      "stores": [
+        {
+          "store": "epic",
+          "url": "https://store.epicgames.com/pt-BR/p/alan-wake-2"
+        }
+      ],
+      "cellbit": [
+        {
+          "year": 2023,
+          "text": "Levou Direção de Arte nas duas votações. Cellbit disse que é muito raro um AAA ganhar essa categoria, já que ele costuma premiar os jogos mais únicos, normalmente indies, mas Alan Wake 2 foi o jogo mais bonito do ano para ele.",
+          "vodTimestamp": 507
+        },
+        {
+          "year": 2023,
+          "text": "Levou Narrativa nas duas votações. Cellbit disse que é uma história super meta, sobre um escritor e sobre si mesma, complexa, muito bem escrita e apresentada de um jeito muito diferente.",
+          "vodTimestamp": 1519
+        },
+        {
+          "year": 2023,
+          "text": "Levou Jogo do Ano nas duas votações, a primeira vez que um AAA venceu Jogo do Ano no Cellbit Awards. Segundo ele, é um AAA que não parece AAA, com a visão muito peculiar de Sam Lake: é divertido, assustador, engraçado e criativo, e mistura cenas filmadas com videogame.",
+          "vodTimestamp": 4349
+        }
+      ],
+      "genres": [
+        "terror",
+        "narrativa"
+      ]
+    },
+    "amnesia-the-bunker": {
+      "synopsis": "Terror em primeira pessoa num bunker da Primeira Guerra Mundial, com apenas uma bala na arma e terrores à espreita no escuro.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1944430/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ],
+      "cellbit": [
+        {
+          "year": 2023,
+          "text": "Levou a Escolha do Cellbit em Terror. Fazia tempo que ele não ficava tão assustado num jogo: é curto e extremamente eficiente, passou despercebido por muita gente e deu vontade de rejogar todos os Amnesia.",
+          "vodTimestamp": 1083
+        },
+        {
+          "year": 2023,
+          "text": "Levou a Escolha do Cellbit em Design de Som. Ele disse que o jogo é praticamente só som: quase sempre você não enxerga nada, e ele se assustava até com os próprios tiros de pistola, de tão imerso.",
+          "vodTimestamp": 3064
+        }
+      ]
+    },
+    "ancestors-the-humankind-odyssey": {
+      "synopsis": "Sobrevivência na África de 10 milhões de anos atrás: você lidera um clã de primatas e ajuda a espécie a evoluir ao longo das gerações.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/536270/"
+        }
+      ],
+      "genres": [
+        "mundo-aberto"
+      ]
+    },
+    "anglerfish": {
+      "synopsis": "Dating sim de terror num bar isolado: você morre várias vezes, e a cada nova tentativa algo muda na noite.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1613670/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "acao"
+      ],
+      "cellbit": [
+        {
+          "year": 2023,
+          "text": "Levou a Escolha do Cellbit em Engraçado: hilário do começo ao fim, um dos jogos mais engraçados que ele já jogou.",
+          "vodTimestamp": 1713
+        }
+      ]
+    },
+    "arg-do-qsmp": {
+      "genres": [
+        "quebra-cabeca",
+        "investigacao"
+      ],
+      "synopsis": "Jogo de realidade alternativa (ARG) da Quackity Studios, aberto a criadores e à comunidade do QSMP: de 9 a 20 de maio de 2023, os jogadores resolveram em grupo enigmas, cifras e imagens escondidas espalhadas pelo Twitter e por sites externos. Quem chegou ao fim recebeu bilhetes numerados.",
+      "synopsisSource": {
+        "name": "QSMP Wiki",
+        "url": "https://qsmp.fandom.com/pt-br/wiki/ARG_do_QSMP"
+      },
+      "cellbit": [
+        {
+          "year": 2023,
+          "text": "Indicado em Difícil. Ao apresentar os indicados, Cellbit disse que nunca vai esquecer esse trauma.",
+          "vodTimestamp": 1184
+        }
+      ]
+    },
+    "baba-is-you": {
+      "synopsis": "Quebra-cabeças em que as regras da fase são blocos de palavras. Empurrando as palavras você muda as regras, como transformar \"Baba é você\" em \"Pedra é você\".",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/736260/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca"
+      ]
+    },
+    "backpack-battles": {
+      "synopsis": "Batalhas de mochila: você compra itens e organiza a mochila para criar combinações poderosas antes de enfrentar outros jogadores.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2427700/"
+        }
+      ],
+      "genres": [
+        "roguelike"
+      ]
+    },
+    "baldurs-gate-3": {
+      "synopsis": "RPG da Larian nos Reinos Esquecidos: um parasita devorador de mentes desperta poderes em você, e suas escolhas decidem se resiste ou cede à corrupção.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1086940/"
+        }
+      ],
+      "cellbit": [
+        {
+          "year": 2023,
+          "text": "Levou Melhor Jogo que Eu Não Joguei. Cellbit jogou só cerca de 40 minutos, mas disse que parece ser o que ele mais vai gostar quando tiver tempo; o problema são as cerca de 250 horas de jogo.",
+          "vodTimestamp": 3948
+        }
+      ],
+      "genres": [
+        "narrativa",
+        "rpg"
+      ]
+    },
+    "bem-feito": {
+      "synopsis": "Relançamento de \"Bem Feito\", apresentado como um clássico de 1999 do portátil JOGAROTO: você visita Reginaldo no planetinha B-613.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2368190/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "narrativa"
+      ]
+    },
+    "beton-brutal": {
+      "synopsis": "Parkour em primeira pessoa: escalar uma torre de concreto enorme, sem checkpoints, onde um erro pode custar muito progresso.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2330500/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "plataforma"
+      ],
+      "cellbit": [
+        {
+          "year": 2023,
+          "text": "Levou a Escolha do Cellbit em Difícil. Ele disse que sofreu muito e não quer mais ver o jogo na frente, mas que é um ótimo jogo: ser difícil não o torna ruim.",
+          "vodTimestamp": 1225
+        }
+      ]
+    },
+    "big-walk": {
+      "synopsis": "Aventura cooperativa de mundo aberto sobre comunicação: os amigos passeiam, resolvem quebra-cabeças e inventam jeitos de se comunicar quando ficam mudos.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1478500/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "mundo-aberto",
+        "comedia"
+      ],
+      "cellbit": [
+        {
+          "year": 2026,
+          "text": "Levou Multiplayer nas duas votações. Cellbit disse que o jogo é como acampar com os amigos: explorar e fazer descobertas juntos. Elogiou a comunicação por proximidade e o fato de ensinar tudo quase sem palavras, só com intuição e exploração. Para ele, tem um dos melhores finais dos últimos anos, pelo jeito que usa a conexão com os amigos como mecânica do próprio jogo.",
+          "vodTimestamp": 1071
+        }
+      ]
+    },
+    "blair-witch": {
+      "synopsis": "Terror psicológico em primeira pessoa baseado em A Bruxa de Blair. Um ex-policial e seu cão procuram um menino desaparecido na floresta de Black Hills.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1092660/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ]
+    },
+    "blasphemous": {
+      "synopsis": "Ação e plataforma brutal com combate exigente. Você atravessa o mundo sombrio e religioso de Cvstodia, melhorando suas habilidades a cada inimigo.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/774361/"
+        }
+      ],
+      "genres": [
+        "soulslike"
+      ]
+    },
+    "blasphemous-2": {
+      "synopsis": "Continuação de Blasphemous: o Penitente desperta numa terra nova e volta ao ciclo de vida, morte e ressurreição.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2114740/"
+        }
+      ],
+      "genres": [
+        "soulslike",
+        "plataforma"
+      ]
+    },
+    "blood-typers": {
+      "synopsis": "Terror de sobrevivência jogado só no teclado: você digita para derrotar zumbis num set de filmagem que vira pesadelo, sozinho ou com até 4 jogadores.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2790330/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "cooperativo"
+      ]
+    },
+    "blue-prince": {
+      "synopsis": "Mistério e estratégia na mansão Mt. Holly, cujos cômodos mudam de lugar a cada dia, em busca da lendária Sala 46.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1569580/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "investigacao",
+        "roguelike"
+      ],
+      "cellbit": [
+        {
+          "year": 2025,
+          "text": "Levou Enigma nas duas votações. Cellbit disse que não dá para explicar a complexidade e a sutileza dos enigmas, milhares de peças que se encaixam com elegância, e que resolvê-los dá uma satisfação que nenhum outro jogo dá. Lamentou que seja quase impossível traduzi-lo, porque depende de muitas camadas de palavras em inglês; até o título tem duplo sentido.",
+          "vodTimestamp": 1495
+        },
+        {
+          "year": 2025,
+          "text": "Levou a Escolha do Cellbit em Jogo do Ano: para ele, é o melhor jogo que já jogou na vida. Ele sonhava com o jogo, montou um quadro de investigação com centenas de prints e anotações, e disse que a experiência só é possível num videogame, porque é sobre a sua transformação como jogador, crescendo junto com a casa.",
+          "vodTimestamp": 4209
+        }
+      ]
+    },
+    "bomb-rush-cyberfunk": {
+      "synopsis": "Ação de patins, skate e BMX num futuro em que gangues de grafite disputam as ruas de New Amsterdam com manobras, danças e pichações.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1353230/"
+        }
+      ],
+      "genres": [
+        "acao",
+        "plataforma"
+      ]
+    },
+    "bramble-the-mountain-king": {
+      "synopsis": "Aventura sombria inspirada em contos nórdicos: Olle tenta salvar a irmã, sequestrada por um troll.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1623940/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ],
+      "cellbit": [
+        {
+          "year": 2023,
+          "text": "Levou a Escolha do Cellbit em Trilha Sonora. Ele disse que é uma trilha diferente de tudo o que já tinha escutado, consistente e marcante do começo ao fim, numa disputa muito acirrada.",
+          "vodTimestamp": 2958
+        }
+      ]
+    },
+    "bread-and-fred": {
+      "synopsis": "Plataforma cooperativa difícil para dois jogadores: os pinguins Bread e Fred escalam juntos uma montanha nevada, balançando um ao outro a cada salto.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1607680/"
+        }
+      ],
+      "genres": [
+        "cooperativo",
+        "plataforma"
+      ]
+    },
+    "card-shark": {
+      "synopsis": "Aventura de trapaças no baralho na França do século 18: você aprende golpes com o Conde de Saint-Germain para enganar os oponentes.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1371720/"
+        }
+      ],
+      "genres": [
+        "investigacao",
+        "narrativa"
+      ]
+    },
+    "carrion": {
+      "synopsis": "Terror \"reverso\": você controla uma criatura amorfa que escapa da prisão e caça quem a aprisionou.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/953490/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ]
+    },
+    "chants-of-sennaar": {
+      "synopsis": "Quebra-cabeças de linguagem: você decifra os idiomas dos povos de uma torre, que não se falam mais, para reaproximá-los.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1931770/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca"
+      ],
+      "cellbit": [
+        {
+          "year": 2023,
+          "text": "Levou a Votação do Chat em Enigma. Cellbit disse que seria a escolha dele se não fosse Talos Principle 2: você decifra línguas fictícias e conhece culturas enquanto explora o mundo, e o jogo tem uma mensagem muito bonita.",
+          "vodTimestamp": 1954
+        }
+      ]
+    },
+    "clair-obscur-expedition-33": {
+      "synopsis": "RPG em que, uma vez por ano, a Artífice pinta um número e todos com idade acima dele desaparecem. A Expedição 33 parte para destruí-la antes que pinte o \"33\".",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1903340/"
+        }
+      ],
+      "genres": [
+        "narrativa",
+        "rpg"
+      ],
+      "cellbit": [
+        {
+          "year": 2025,
+          "text": "Verso levou a Escolha do Cellbit em Melhor Personagem. Ele disse que o personagem tem incontáveis camadas e parece um ser humano real: depois do fim, você fica pensando no que faria no lugar dele.",
+          "vodTimestamp": 1909
+        },
+        {
+          "year": 2025,
+          "text": "Levou Trilha Sonora nas duas votações. Foi uma das escolhas mais difíceis para Cellbit, entre Silksong, Deltarune e Expedition 33: ele disse que o jogo é \"metralhado\" de músicas impecáveis, com muita voz e uma orquestração diferente do normal.",
+          "vodTimestamp": 2963
+        },
+        {
+          "year": 2025,
+          "text": "Levou a Escolha do Cellbit em Narrativa, uma das escolhas mais difíceis do ano. Ele disse que é muito bem escrito, com personagens profundos, e que apresenta um universo novo, quebra expectativas e continua apaixonante.",
+          "vodTimestamp": 3676
+        },
+        {
+          "year": 2025,
+          "text": "Indicado a Jogo do Ano: Cellbit disse que seria o escolhido se não tivesse saído no mesmo ano de Silksong. Tem um dos plot twists mais bem desenvolvidos dos últimos anos, e o deixou com vontade de jogar outros RPGs de turno, coisa que ele raramente faz.",
+          "vodTimestamp": 4049
+        }
+      ]
+    },
+    "clive-barkers-hellraiser-revival": {
+      "synopsis": "Terror em primeira pessoa da série Hellraiser: Aidan usa uma caixa de enigmas misteriosa para tirar a namorada, Sunny, do inferno.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1551980/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ]
+    },
+    "cloudpunk": {
+      "synopsis": "História neon-noir numa metrópole cyberpunk chuvosa. Você faz entregas de carro voador com duas regras: não perder entregas e não perguntar o que tem no pacote.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/746850/"
+        }
+      ],
+      "genres": [
+        "mundo-aberto"
+      ]
+    },
+    "cocoon": {
+      "synopsis": "Aventura de quebra-cabeças de Jeppe Carlsen, de LIMBO e INSIDE: cada mundo existe dentro de um orbe que você pode carregar para outros mundos.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1497440/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "plataforma"
+      ]
+    },
+    "control": {
+      "synopsis": "Aventura de ação em terceira pessoa: uma presença corrupta invadiu o Departamento Federal de Controle, e você usa o próprio ambiente como arma para contê-la.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/870780/"
+        }
+      ],
+      "genres": [
+        "narrativa",
+        "acao"
+      ]
+    },
+    "cyberpunk-2077-phantom-liberty": {
+      "synopsis": "Expansão de suspense e espionagem de Cyberpunk 2077: V se junta ao agente secreto Solomon Reed numa rede de traições e intrigas políticas.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2138330/"
+        }
+      ],
+      "genres": [
+        "narrativa",
+        "rpg",
+        "mundo-aberto"
+      ]
+    },
+    "daemon-masquerade": {
+      "synopsis": "Investigação sobrenatural: o detetive Lambda e o daemon Biblios têm 7 dias para descobrir os nomes e poderes dos outros competidores.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2277090/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "investigacao"
+      ]
+    },
+    "dead-letter-dept": {
+      "synopsis": "Terror de digitação: num emprego temporário, você transcreve imagens que os computadores não conseguem ler, e o trabalho fica cada vez mais estranho.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1627350/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "investigacao"
+      ],
+      "cellbit": [
+        {
+          "year": 2025,
+          "text": "Levou a Escolha do Cellbit em Diamante Escondido. A mecânica de digitar cartas e pacotes é simples, mas usada de forma inteligente para contar várias histórias ao mesmo tempo num mundo demoníaco. Ele disse que é difícil algo assustá-lo de verdade, e esse jogo conseguiu.",
+          "vodTimestamp": 2263
+        }
+      ]
+    },
+    "dead-space-remake": {
+      "synopsis": "Remake do clássico de terror espacial: o engenheiro Isaac Clarke vai consertar uma nave mineradora e encontra a tripulação transformada em monstros.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1693980/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ]
+    },
+    "death-stranding": {
+      "synopsis": "Jogo de Hideo Kojima em que Sam Bridges atravessa um mundo transformado pelo Death Stranding para reconstruí-lo passo a passo.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1190460/"
+        }
+      ],
+      "genres": [
+        "narrativa",
+        "mundo-aberto"
+      ]
+    },
+    "death-stranding-2": {
+      "synopsis": "Continuação de Death Stranding, de Hideo Kojima, num vasto mundo aberto.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/3280350/"
+        }
+      ],
+      "genres": [
+        "narrativa",
+        "mundo-aberto"
+      ],
+      "cellbit": [
+        {
+          "year": 2025,
+          "text": "Levou Melhor Jogo que Eu Não Joguei, mas o Edu Jogou nas duas votações. Quem apresentou o prêmio foi o próprio Edu: ele disse que o jogo vai muito além dos gráficos, com uma história que se desenvolve de maneira absurda, jogabilidade que evolui em relação ao primeiro, e áudio, dublagem e tradução muito bons.",
+          "vodTimestamp": 2638
+        }
+      ]
+    },
+    "decarnation": {
+      "synopsis": "Terror psicológico em pixel art: em Paris, 1990, Gloria enfrenta monstros que vêm de dentro e de fora da sua cabeça, num mundo lovecraftiano.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1672310/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca"
+      ]
+    },
+    "deltarune": {
+      "synopsis": "A nova aventura da série UNDERTALE, de Toby Fox: uma história paralela com novos personagens, em que você pode lutar ou poupar os inimigos.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1671210/"
+        }
+      ],
+      "genres": [
+        "narrativa",
+        "rpg",
+        "comedia"
+      ]
+    },
+    "demons-souls": {
+      "synopsis": "Remake da Bluepoint, para PS5, de um clássico do PlayStation: o reino de Boletaria foi coberto por uma névoa depois que o rei Allant canalizou artes ancestrais em busca de poder.",
+      "stores": [
+        {
+          "store": "playstation",
+          "url": "https://store.playstation.com/pt-br/product/UP9000-PPSA01342_00-DEMONSSOULS00000"
+        }
+      ],
+      "genres": [
+        "acao",
+        "rpg",
+        "soulslike"
+      ]
+    },
+    "devotion": {
+      "stores": [
+        {
+          "store": "redcandle",
+          "url": "https://shop.redcandlegames.com/products/devotion"
+        }
+      ],
+      "synopsis": "Terror psicológico em primeira pessoa da Red Candle Games, ambientado em Taiwan nos anos 1980, quase todo num prédio de apartamentos em Taipé, com elementos da cultura e da religião popular taiwanesa. Saiu da Steam uma semana depois do lançamento e voltou em 2021, na loja da própria Red Candle.",
+      "synopsisSource": {
+        "name": "Wikipédia",
+        "url": "https://pt.wikipedia.org/wiki/Devotion_(jogo_eletr%C3%B4nico)"
+      },
+      "genres": [
+        "terror",
+        "narrativa"
+      ],
+      "cellbit": [
+        {
+          "year": 2019,
+          "text": "Levou a Escolha do Cellbit em Terror. Ele lamentou que o jogo foi censurado e tirado da Steam por causa de uma piada comparando o presidente da China ao Ursinho Pooh, e disse que se sente sortudo por ter jogado quando saiu.",
+          "vodTimestamp": 664
+        }
+      ]
+    },
+    "doom-eternal": {
+      "synopsis": "Tiro em primeira pessoa frenético: como o Slayer, você enfrenta os exércitos do Inferno que invadiram a Terra.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/782330/"
+        }
+      ],
+      "genres": [
+        "acao"
+      ]
+    },
+    "doom-the-dark-ages": {
+      "synopsis": "Prequela de DOOM (2016) e DOOM Eternal: o DOOM Slayer numa guerra medieval contra as forças do Inferno.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/3017860/"
+        }
+      ],
+      "genres": [
+        "acao"
+      ]
+    },
+    "eastshade": {
+      "synopsis": "Aventura tranquila em que você é um pintor viajante na ilha de Eastshade: pinta paisagens, conversa com os moradores e ajuda quem precisa.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/715560/"
+        }
+      ],
+      "genres": [
+        "rpg",
+        "mundo-aberto"
+      ]
+    },
+    "ednaldo-pereira-mescladasso": {
+      "synopsis": "Jogo de plataforma brasileiro estrelado por Ednaldo Pereira, coletando notas douradas pelas fases. Na Steam está a versão remasterizada, DX.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2879870/",
+          "label": "versão DX"
+        }
+      ],
+      "genres": [
+        "acao",
+        "plataforma"
+      ]
+    },
+    "elden-ring": {
+      "synopsis": "RPG de ação e fantasia da FromSoftware: como Maculado, você explora as Terras Intermédias para se tornar um Lorde Prístino.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1245620/"
+        }
+      ],
+      "genres": [
+        "rpg",
+        "soulslike",
+        "mundo-aberto"
+      ],
+      "cellbit": [
+        {
+          "year": 2022,
+          "text": "Levou a Votação do Chat em Jogo do Ano. Cellbit o chamou de marco dos videogames: uma obra-prima de mundo aberto que reúne anos de experiência da FromSoftware.",
+          "vodTimestamp": 6272
+        }
+      ]
+    },
+    "elden-ring-nightreign": {
+      "synopsis": "Aventura cooperativa para três jogadores no universo de Elden Ring: os Notívagos têm dois dias para explorar Limveld antes da noite.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2622380/"
+        }
+      ],
+      "genres": [
+        "cooperativo",
+        "soulslike",
+        "roguelike"
+      ]
+    },
+    "endacopia": {
+      "synopsis": "Aventura point-and-click surreal: você guia Mellow, um garoto que perdeu todos os sentidos, para fugir de um lar desconfortável cheio de monstros.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2684630/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca"
+      ]
+    },
+    "enigma-do-medo": {
+      "synopsis": "Jogo do próprio Cellbit, feito com a Dumativa: a detetive Mia e seu cachorro Lupi investigam o sumiço do pai dela, líder da Ordo Realitas, uma organização de detetives paranormais.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1507580/"
+        }
+      ],
+      "cellbit": [
+        {
+          "year": 2022,
+          "text": "É o jogo do próprio Cellbit. Ao receber o prêmio do chat em Mais Aguardado 2023, ele brincou que estava se dando um troféu, disse que nunca esteve tão ansioso por nada e que o jogo precisa sair no tempo dele, sem pressa.",
+          "vodTimestamp": 5955
+        },
+        {
+          "year": 2023,
+          "text": "No fim da cerimônia, Cellbit anunciou que todos que apoiaram o jogo no Catarse receberiam uma versão beta ainda naquele mês.",
+          "vodTimestamp": 4375
+        },
+        {
+          "year": 2025,
+          "text": "Antes de anunciar o Jogo do Ano, Cellbit disse que, se fosse dar um prêmio a si mesmo, seria para Enigma do Medo, a paixão e o orgulho dele, mas que não ia ser \"nepo baby\".",
+          "vodTimestamp": 4170
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca",
+        "investigacao"
+      ]
+    },
+    "escape-the-backrooms": {
+      "synopsis": "Terror cooperativo para até 4 jogadores pelos níveis dos Backrooms, a lenda da internet. Cada nível tem saídas e perigos diferentes.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1943950/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "cooperativo"
+      ]
+    },
+    "faith-the-unholy-trinity": {
+      "synopsis": "Terror em pixel art inspirado nos jogos de 8 bits e no \"pânico satânico\" dos anos 80: com um crucifixo, você enfrenta possessões e cultistas.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1179080/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ]
+    },
+    "falta": {
+      "synopsis": "Terror de sobrevivência numa escola pública brasileira: Davi procura o melhor amigo desaparecido, Tiago, pelos corredores à noite, fugindo de um monstro.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1699960/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ]
+    },
+    "fears-to-fathom": {
+      "synopsis": "Série episódica de terror psicológico em que cada episódio conta a história de um sobrevivente. Indicado na forma do episódio cooperativo Scratch Creek (O Riacho da Serpente).",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/4121170/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "cooperativo"
+      ]
+    },
+    "filament": {
+      "synopsis": "Quebra-cabeças com cabos a bordo de uma nave abandonada, enquanto você descobre o que aconteceu com a tripulação do Alabaster.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1137350/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "narrativa"
+      ]
+    },
+    "final-fantasy-tactics-the-ivalice-chronicles": {
+      "synopsis": "Nova versão do RPG tático Final Fantasy Tactics: no reino de Ivalice, dois duques disputam a regência depois da morte do rei.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1004640/"
+        }
+      ],
+      "genres": [
+        "rpg"
+      ]
+    },
+    "final-sentence": {
+      "synopsis": "Battle royale de digitação: com um revólver apontado para a cabeça, você precisa digitar rápido e sem erros para sobreviver.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2413950/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ]
+    },
+    "fobia-st-dinfna-hotel": {
+      "synopsis": "Terror de sobrevivência brasileiro, da Pulsatrix: você explora um hotel em várias linhas do tempo e descobre a história de uma seita.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1298140/"
+        }
+      ],
+      "cellbit": [
+        {
+          "year": 2020,
+          "text": "Concorreu em Terror com a demo; o jogo completo saiu em 2022."
+        },
+        {
+          "year": 2022,
+          "text": "Levou Brasileiro nas duas votações. Cellbit disse que ficou muito feliz de ter apoiado o jogo no começo, no financiamento coletivo, e elogiou a atmosfera e a história intrigante.",
+          "vodTimestamp": 5081
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca"
+      ]
+    },
+    "fps-chess": {
+      "synopsis": "Xadrez de verdade, mas com armas: cada peça vira um personagem de jogo de tiro, e um bispo pode ser derrubado por um tiro de sniper da torre.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2021910/"
+        }
+      ],
+      "genres": [
+        "acao"
+      ]
+    },
+    "god-of-war-ragnarok": {
+      "synopsis": "Continuação de God of War (2018): com o Fimbulwinter em curso, Kratos e Atreus viajam pelos Nove Reinos enquanto Asgard se prepara para a guerra.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2322010/"
+        }
+      ],
+      "cellbit": [
+        {
+          "year": 2022,
+          "text": "Kratos levou a Escolha do Cellbit em Melhor Personagem. Ele disse que a evolução do personagem, de alguém que só queria vingança para um dos mais maduros e complexos dos videogames, é uma obra de arte. Contou que não jogou Ragnarök, mas assistiu à história inteira, porque prefere enigmas a combate.",
+          "vodTimestamp": 2737
+        }
+      ],
+      "genres": [
+        "acao",
+        "rpg"
+      ]
+    },
+    "golden-idol-the-sins-of-new-wells": {
+      "synopsis": "Expansão de The Rise of the Golden Idol: o detetive Roy Samson enfrenta, em quatro casos, um sindicato do crime que domina a cidade de New Wells.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/3333870/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "investigacao"
+      ]
+    },
+    "grand-theft-auto-vi": {
+      "synopsis": "Novo GTA da Rockstar, em Vice City: Jason e Lucia entram no lado mais sombrio da cidade depois que um serviço simples dá errado.",
+      "stores": [
+        {
+          "store": "rockstar",
+          "url": "https://www.rockstargames.com/VI"
+        },
+        {
+          "store": "playstation",
+          "url": "https://store.playstation.com/pt-br/product/EP1004-PPSA01547_00-GTAVISTANDARD001"
+        }
+      ],
+      "genres": [
+        "acao",
+        "mundo-aberto"
+      ],
+      "cellbit": [
+        {
+          "year": 2026,
+          "text": "Lucia Caminos levou Melhor Personagem nas duas votações. Cellbit disse que ela é extremamente complexa, cheia de nuances e conflitos, e que quase colocou o Jason junto, mas achou que a Lucia representa melhor a jornada dos personagens. Destacou o quanto ela evolui do começo ao fim e a performance da atriz.",
+          "vodTimestamp": 1870
+        },
+        {
+          "year": 2026,
+          "text": "Levou a Escolha do Cellbit em Trilha Sonora. Ele disse que é bizarro o que fizeram: músicas originais para vários momentos, além da trilha licenciada das rádios e das cenas scriptadas, como Lana Del Rey na saída da prisão. Para ele, a melhor parte é a trilha original do Justice nas missões principais.",
+          "vodTimestamp": 2331
+        },
+        {
+          "year": 2026,
+          "text": "Levou Direção de Arte nas duas votações. Cellbit disse que é inacreditável o que a Rockstar fez rodar num PlayStation 5: realista, mas com cenários e personagens sutilmente estilizados, e uma composição de cenários linda. Mesmo depois de muitas horas, você ainda para para observar o horizonte de Leonida.",
+          "vodTimestamp": 2568
+        },
+        {
+          "year": 2026,
+          "text": "Levou Jogo do Ano nas duas votações. Cellbit nunca tinha se interessado muito pela franquia e pretendia jogar só algumas horas, mas foi conquistado pela curiosidade: um mundo denso, cheio de mistérios, eventos secretos e personagens que se conectam, onde tudo tem motivo e você é recompensado por ficar obcecado com os detalhes. Para ele, o mundo e a exploração são os protagonistas. Disse que pode não ser o jogo preferido dele, mas é sem dúvidas o maior jogo da história.",
+          "vodTimestamp": 3024
+        }
+      ]
+    },
+    "gris": {
+      "synopsis": "Plataforma serena e sem mortes sobre Gris, uma jovem que lida com uma experiência dolorosa. Seu vestido ganha habilidades conforme ela atravessa a tristeza.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/683320/"
+        }
+      ],
+      "genres": [
+        "plataforma"
+      ],
+      "cellbit": [
+        {
+          "year": 2019,
+          "text": "Levou Direção de Arte. Cellbit disse que é um dos jogos mais bonitos que já jogou, tanto no visual quanto no que significa, e lembrou que tem um vídeo inteiro sobre ele.",
+          "vodTimestamp": 247
+        }
+      ]
+    },
+    "hades": {
+      "synopsis": "Roguelike da Supergiant: como o Príncipe do Submundo, você tenta fugir do domínio do deus dos mortos, com a ajuda dos deuses do Olimpo.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1145360/"
+        }
+      ],
+      "genres": [
+        "acao",
+        "roguelike"
+      ]
+    },
+    "hades-ii": {
+      "synopsis": "Continuação de Hades: como a princesa do Submundo, você usa bruxaria num roguelike inspirado na mitologia grega.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1145350/"
+        }
+      ],
+      "genres": [
+        "acao",
+        "rpg",
+        "roguelike"
+      ]
+    },
+    "heavens-vault": {
+      "synopsis": "Aventura narrativa da inkle: uma arqueóloga viaja por uma nebulosa antiga e decifra uma língua perdida, hieróglifo por hieróglifo.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/774201/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "investigacao"
+      ],
+      "cellbit": [
+        {
+          "year": 2019,
+          "text": "Levou a Escolha do Cellbit em Inovação, por fazer o jogador aprender aos poucos uma língua criada só para o jogo.",
+          "vodTimestamp": 824
+        }
+      ]
+    },
+    "hell-is-us": {
+      "synopsis": "Ação e aventura em terceira pessoa num país em guerra civil, onde uma calamidade misteriosa fez surgir criaturas sobrenaturais.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1620730/"
+        }
+      ],
+      "genres": [
+        "acao",
+        "soulslike"
+      ]
+    },
+    "hi-fi-rush": {
+      "synopsis": "Ação no ritmo da música: Chai e seus aliados enfrentam uma megacorporação de melhorias robóticas, com o mundo inteiro sincronizado com a trilha.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1817230/"
+        }
+      ],
+      "genres": [
+        "acao"
+      ],
+      "cellbit": [
+        {
+          "year": 2023,
+          "text": "Levou a Escolha do Cellbit em Jogabilidade. Ele elogiou a mecânica de lutar no ritmo da música e disse que é um jogo muito único, que merece todo o sucesso.",
+          "vodTimestamp": 2272
+        }
+      ]
+    },
+    "hollow-knight-silksong": {
+      "synopsis": "Continuação de Hollow Knight: como a caçadora Hornet, você atravessa um reino governado pela seda e pelas canções até o pico.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1030300/"
+        }
+      ],
+      "genres": [
+        "soulslike",
+        "plataforma"
+      ],
+      "cellbit": [
+        {
+          "year": 2025,
+          "text": "Hornet levou a Votação do Chat em Melhor Personagem. Cellbit disse que é assustador o quão bem escrita ela é: fala com todo mundo, dá opinião, escreve no diário e é sensível.",
+          "vodTimestamp": 1843
+        },
+        {
+          "year": 2025,
+          "text": "Levou Direção de Arte nas duas votações. Cellbit disse que é assustador pensar que quase tudo na tela foi desenhado e animado por uma pessoa só, Ari Gibson: o mundo inteiro parece vivo, e é possivelmente uma das melhores direções de arte da história dos videogames.",
+          "vodTimestamp": 3318
+        },
+        {
+          "year": 2025,
+          "text": "Levou a Votação do Chat em Jogo do Ano. Cellbit disse que jogar Silksong depois de tantos anos de espera foi como voltar para casa: o jogo agora está ao lado do Hollow Knight original no pódio dos mais importantes da vida dele.",
+          "vodTimestamp": 4095
+        }
+      ]
+    },
+    "hooked-on-you": {
+      "synopsis": "Dating sim cômico de Dead by Daylight: você acorda sem memória numa ilha e flerta com os quatro Assassinos do jogo.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1866180/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "narrativa"
+      ]
+    },
+    "house-of-da-vinci-2": {
+      "synopsis": "Quebra-cabeças mecânicos em 3D na Itália renascentista: como aprendiz de Leonardo da Vinci, você resolve mecanismos e viaja no tempo.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1259840/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "investigacao",
+        "narrativa"
+      ]
+    },
+    "i-did-not-buy-this-ticket": {
+      "synopsis": "História curta e atmosférica brasileira: Candelária, que vai a funerais de desconhecidos, encontra um bilhete que não comprou para a misteriosa Linha Eigengrau.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2158650/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "narrativa"
+      ]
+    },
+    "idols-of-ash": {
+      "synopsis": "Terror curto em primeira pessoa: você desce milhares de metros numa megaestrutura antiga, escalando com um gancho, enquanto um monstro enorme te caça.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/4450800/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "plataforma"
+      ]
+    },
+    "immortal-mantis": {
+      "synopsis": "Terror brasileiro em pixel art, visto de cima: Akin compra a casa dos sonhos e descobre a história de Mantis, um serial killer.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1878570/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "rpg"
+      ]
+    },
+    "immortality": {
+      "synopsis": "Thriller de Sam Barlow sobre os filmes perdidos da atriz Marissa Marcel: você vasculha as cenas para descobrir o que aconteceu com ela.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1350200/"
+        }
+      ],
+      "cellbit": [
+        {
+          "year": 2022,
+          "text": "Levou Narrativa nas duas votações. Cellbit disse que foi o jogo do ano em que mais pensou depois de jogar: passou duas semanas pensando no que ele significava. Elogiou a escrita, a direção e as atuações.",
+          "vodTimestamp": 1062
+        },
+        {
+          "year": 2022,
+          "text": "Levou a Votação do Chat em Inovação. Cellbit elogiou o sistema de investigação, em que clicar em qualquer coisa da cena leva a outro momento ligado a ela, e disse que quase foi a escolha dele; só não foi porque a ideia segue a de Her Story e dos outros jogos de Sam Barlow.",
+          "vodTimestamp": 5363
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca",
+        "narrativa"
+      ]
+    },
+    "inmost": {
+      "synopsis": "Plataforma cinematográfica em pixel art com três personagens e uma história sombria e interligada nas profundezas de um labirinto sobrenatural.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/938560/"
+        }
+      ],
+      "genres": [
+        "narrativa",
+        "plataforma"
+      ]
+    },
+    "inside-the-backrooms": {
+      "synopsis": "Terror cooperativo online para até 4 jogadores, baseado na creepypasta dos Backrooms: o grupo resolve quebra-cabeças para escapar de cada nível.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1987080/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca",
+        "cooperativo"
+      ]
+    },
+    "jump-force": {
+      "synopsis": "Em comemoração aos 50 anos da revista Weekly Jump, os heróis de mangá mais famosos são jogados no nosso mundo e se unem para lutar contra uma ameaça a toda a humanidade, num visual realista. As vendas e o serviço online do jogo já foram encerrados.",
+      "synopsisSource": {
+        "name": "site oficial da Bandai Namco",
+        "url": "https://en.bandainamcoent.eu/jump-force/jump-force"
+      },
+      "genres": [
+        "acao"
+      ],
+      "cellbit": [
+        {
+          "year": 2019,
+          "text": "Levou Pior AAA. Cellbit reclamou de ter pago mais de 200 reais no jogo.",
+          "vodTimestamp": 342
+        }
+      ]
+    },
+    "katana-zero": {
+      "synopsis": "Ação e plataforma neo-noir em pixel art, com combates de morte instantânea. Você manipula o tempo em meio a acrobacias brutais para desvendar o próprio passado.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/460950/"
+        }
+      ],
+      "genres": [
+        "narrativa",
+        "acao",
+        "plataforma"
+      ]
+    },
+    "kingdom-hearts-iii": {
+      "synopsis": "Sora, Pato Donald e Pateta viajam por mundos da Disney e da Pixar para deter a Organization XIII e reencontrar Riku e Kairi. Na Steam, vem junto com a expansão Re Mind.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2552450/",
+          "label": "com Re Mind"
+        }
+      ],
+      "genres": [
+        "acao",
+        "rpg"
+      ]
+    },
+    "lair-of-the-clockwork-god": {
+      "synopsis": "Mistura de aventura point-and-click com plataforma indie: Ben e Dan tentam impedir vários apocalipses ao mesmo tempo.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1060600/"
+        }
+      ],
+      "genres": [
+        "acao",
+        "plataforma",
+        "comedia"
+      ]
+    },
+    "laser-tag-massacre": {
+      "synopsis": "Terror de sobrevivência brasileiro no estilo PS1, inspirado nos filmes dos anos 80: cinco amigos fazem uma festa de Halloween num fliperama abandonado no interior de Campinas.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/3579960/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ]
+    },
+    "lethal-company": {
+      "synopsis": "Terror cooperativo: como funcionários da Empresa, vocês coletam sucata em luas abandonadas para bater a meta de lucro, enquanto fogem de criaturas.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1966720/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "cooperativo",
+        "comedia"
+      ],
+      "cellbit": [
+        {
+          "year": 2023,
+          "text": "Levou a Votação do Chat em Multiplayer. Cellbit disse que é extremamente divertido e não faria sentido sem os amigos.",
+          "vodTimestamp": 2453
+        }
+      ]
+    },
+    "lies-lies-lies": {
+      "genres": [
+        "quebra-cabeca",
+        "investigacao"
+      ],
+      "cellbit": [
+        {
+          "year": 2019,
+          "text": "Levou Enigma do Ano. Cellbit lembrou do mapa do enigma que montou em live logo no primeiro dia.",
+          "vodTimestamp": 956
+        }
+      ],
+      "synopsis": "A volta de Do Not Believe His Lies, o jogo de enigmas do polonês Lukasz Matablewski, quatro anos depois: em julho de 2019, o criador postou o link de um canal na Twitch, e os jogadores precisavam decifrar as pistas das transmissões e mandar as respostas por mensagem privada a um bot.",
+      "synopsisSource": {
+        "name": "relato da comunidade traduzido pelo Discord do Cellbit",
+        "url": "https://pt.scribd.com/document/434183264/Pt-br-Lies-lies-lies-Solutions-Doc-Parte-1"
+      }
+    },
+    "lies-of-p": {
+      "synopsis": "Soulslike inspirado em Pinóquio: você é um boneco criado por Geppetto, numa cidade de Krat tomada pela loucura.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1627720/"
+        }
+      ],
+      "genres": [
+        "narrativa",
+        "acao",
+        "rpg",
+        "soulslike"
+      ]
+    },
+    "life-is-strange-2": {
+      "synopsis": "Aventura narrativa em episódios: depois de uma tragédia, os irmãos Sean e Daniel Diaz fogem da polícia rumo ao México, escondendo o poder telecinético de Daniel.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/532210/"
+        }
+      ],
+      "genres": [
+        "narrativa"
+      ]
+    },
+    "like-a-dragon-pirate-yakuza-in-hawaii": {
+      "synopsis": "Aventura de ação da série Like a Dragon: Goro Majima perde a memória e vira capitão pirata, com combates em terra e no mar.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/3061810/"
+        }
+      ],
+      "genres": [
+        "acao",
+        "rpg",
+        "comedia"
+      ]
+    },
+    "little-goody-two-shoes": {
+      "synopsis": "Terror e simulação de namoro em pixel art: Elise encontra sapatos vermelhos que prometem realizar seu sonho de ficar rica.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1812370/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "rpg"
+      ]
+    },
+    "little-hope": {
+      "synopsis": "Segundo jogo da antologia The Dark Pictures: quatro estudantes e um professor presos numa cidade abandonada, perseguidos por aparições ligadas a julgamentos de bruxas.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1194630/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "narrativa",
+        "cooperativo"
+      ]
+    },
+    "look-outside": {
+      "synopsis": "RPG de terror de sobrevivência num prédio: quem olha pela janela vira monstro, e você explora os apartamentos atrás de comida e suprimentos.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/3373660/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "rpg"
+      ]
+    },
+    "lost-in-play": {
+      "synopsis": "Aventura de quebra-cabeças pela imaginação de duas crianças: os irmãos precisam voltar para casa passando por uma floresta encantada.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1328840/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "comedia"
+      ]
+    },
+    "love-love-school-days": {
+      "synopsis": "Simulador de namoro em que um aparelho de nova geração, o Brain Link, permite entrar no mundo do jogo \"Love School Days\".",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1305300/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "roguelike"
+      ]
+    },
+    "lunar-axe": {
+      "synopsis": "Aventura point-and-click brasileira desenhada à mão: depois de um terremoto, você fica preso num casarão abandonado e investiga um artefato místico.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1305820/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca"
+      ]
+    },
+    "madison": {
+      "synopsis": "Terror psicológico em primeira pessoa: Luca acorda trancado com as mãos cheias de sangue e é obrigado por um demônio a continuar um ritual. Você usa uma câmera instantânea.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1670870/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca"
+      ]
+    },
+    "man-of-medan": {
+      "synopsis": "Primeiro jogo da antologia de terror The Dark Pictures: cinco amigos fazem uma viagem de mergulho que vira pesadelo em um navio-fantasma. As escolhas decidem quem sobrevive.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/939850/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "narrativa",
+        "cooperativo"
+      ],
+      "cellbit": [
+        {
+          "year": 2019,
+          "text": "Levou a Escolha do Cellbit em Decepção. Ele disse que a expectativa era alta por causa de Until Dawn, mas o jogo inteiro depende de uma história cuja revelação é óbvia desde o começo: podia ter sido muito legal, e não foi.",
+          "vodTimestamp": 511
+        }
+      ]
+    },
+    "manifold-garden": {
+      "synopsis": "Quebra-cabeças em primeira pessoa num mundo infinito de arquitetura impossível, no estilo de Escher, em que você muda a direção da gravidade.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/473950/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "plataforma"
+      ]
+    },
+    "meccha-chameleon": {
+      "synopsis": "Esconde-esconde online: o time que se esconde pinta o próprio corpo para se camuflar no cenário, enquanto o outro time procura.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/4704690/"
+        }
+      ],
+      "genres": [
+        "cooperativo",
+        "comedia"
+      ]
+    },
+    "metal-hellsinger": {
+      "synopsis": "FPS de ritmo: como Enigmata, meio humana e meio demônio, você enfrenta o Inferno atirando no compasso do heavy metal.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1061910/"
+        }
+      ],
+      "genres": [
+        "acao"
+      ],
+      "cellbit": [
+        {
+          "year": 2022,
+          "text": "Levou Trilha Sonora nas duas votações. Cellbit disse que é um álbum musical que vem com um jogo, e que atirar no ritmo da música é muito satisfatório. O jogo puxa muito de DOOM, e ele queria que DOOM usasse a mesma mecânica.",
+          "vodTimestamp": 5684
+        }
+      ]
+    },
+    "moldrise": {
+      "synopsis": "Terror de sobrevivência: algo começou no seu pé e agora está na sua cabeça. Seu único pensamento é subir os trinta andares do prédio, lidando com fome, sede e uma infecção.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/4519130/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ]
+    },
+    "mole": {
+      "synopsis": "Terror psicológico com simulação tátil: você é o Navegador de uma perfuratriz gigante, sozinho, enquanto um Sinal não para de chamar.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/4064510/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca"
+      ],
+      "cellbit": [
+        {
+          "year": 2026,
+          "text": "Levou a Escolha do Cellbit em Terror. Ele disse que o jogo não esconde as inspirações em Mouthwashing e Iron Lung, mas conta a própria história de um jeito eficiente e assustador: o mistério de onde você está cresce enquanto você cava cada vez mais fundo, literal e narrativamente. Elogiou o design de som e os momentos de tensão. Não reinventa a roda, mas executa tudo muito bem.",
+          "vodTimestamp": 1263
+        }
+      ]
+    },
+    "monomoon": {
+      "synopsis": "Exploração não linear sem instruções, no estilo metroidbrainia: você deduz os objetivos, resolve enigmas e descobre segredos num pequeno mundo aberto.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/3285880/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "plataforma"
+      ]
+    },
+    "my-friend-pedro": {
+      "synopsis": "Ação violenta e estilosa em câmera lenta, com tiros acrobáticos, guiada por Pedro, uma banana falante.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/557340/"
+        }
+      ],
+      "genres": [
+        "acao"
+      ]
+    },
+    "mystery-of-the-malign": {
+      "synopsis": "Investigação com interrogatórios num mundo de intrigas, para desvendar o Mistério do Maligno.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/3521490/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "investigacao",
+        "narrativa"
+      ]
+    },
+    "necrobarista": {
+      "synopsis": "Visual novel num café de Melbourne onde os mortos ganham uma última noite entre os vivos.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/725270/"
+        }
+      ],
+      "genres": [
+        "narrativa"
+      ]
+    },
+    "neon-white": {
+      "synopsis": "Ação em primeira pessoa muito rápida: White, um assassino vindo do Inferno, elimina demônios infiltrados no Paraíso usando cartas que são armas e movimentos.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1533420/"
+        }
+      ],
+      "genres": [
+        "acao",
+        "plataforma"
+      ],
+      "cellbit": [
+        {
+          "year": 2022,
+          "text": "Levou a Escolha do Cellbit em Jogabilidade. Ele disse que é muito viciante, que nada é mais satisfatório do que ficar em primeiro no placar dos amigos, e elogiou o visual e as músicas.",
+          "vodTimestamp": 4457
+        }
+      ]
+    },
+    "no-im-not-a-human": {
+      "synopsis": "Terror no fim do mundo: o sol queima tudo durante o dia, e à noite alguém bate na sua porta pedindo abrigo. Você decide quem deixar entrar.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/3180070/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "narrativa"
+      ],
+      "cellbit": [
+        {
+          "year": 2025,
+          "text": "Levou a Votação do Chat em Terror. Cellbit elogiou a estética muito única do jogo.",
+          "vodTimestamp": 751
+        }
+      ]
+    },
+    "no-players-online": {
+      "synopsis": "Terror num computador velho que imita a área de trabalho dos anos 90: você abre um jogo de tiro abandonado e descobre que ele esconde outro propósito.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2701800/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "narrativa"
+      ]
+    },
+    "observo": {
+      "synopsis": "Homenagem brasileira ao terror do início dos anos 2000: Edgar passa a noite numa pousada de beira de estrada no interior, com enigmas e combate leve.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2105130/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca",
+        "acao"
+      ],
+      "cellbit": [
+        {
+          "year": 2023,
+          "text": "Levou a Escolha do Cellbit em Brasileiro. Ele destacou que foi feito por uma pessoa só, com quebra-cabeças interessantes e uma vibe forte de Silent Hill, e que é um dos poucos jogos que replicam a pegada da época do PS1 sem ficar cansativo.",
+          "vodTimestamp": 3496
+        }
+      ]
+    },
+    "ocarina-of-time": {
+      "genres": [
+        "acao"
+      ],
+      "synopsis": "Remake exclusivo do Nintendo Switch 2: o maligno Ganondorf quer roubar a Triforça do Domínio Sagrado, e Link precisa se tornar o Herói do Tempo. A ocarina pode ser tocada com os botões ou cantarolando no microfone do console.",
+      "stores": [
+        {
+          "store": "nintendo",
+          "url": "https://www.nintendo.com/pt-br/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/"
+        }
+      ],
+      "cellbit": [
+        {
+          "year": 2026,
+          "text": "Levou Melhor Jogo que Eu Não Joguei nas duas votações. Cellbit disse que nunca jogou o original nem o remake, que sabe que é um dos jogos mais icônicos e influentes de todos os tempos, e que é o jogo da lista que ele está com mais vontade de jogar.",
+          "vodTimestamp": 1470
+        }
+      ]
+    },
+    "offering-app": {
+      "synopsis": "Jogo difícil e perturbador apresentado como um aplicativo que supostamente vai te ajudar, com fases isométricas cheias de obstáculos e minijogos horrendos.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1860560/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca",
+        "narrativa",
+        "plataforma"
+      ]
+    },
+    "omega-strikers": {
+      "synopsis": "Jogo competitivo 3x3 que mistura futebol e luta: você arremessa adversários para fora da arena enquanto tenta marcar gols.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1869590/"
+        }
+      ],
+      "genres": [
+        "acao"
+      ]
+    },
+    "order-of-the-sinking-star": {
+      "synopsis": "Aventura de quebra-cabeças de Jonathan Blow, de Braid e The Witness, com mais de mil desafios em quatro mundos.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/499170/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca"
+      ],
+      "cellbit": [
+        {
+          "year": 2026,
+          "text": "Levou a Escolha do Cellbit em Enigma. Ele disse que o jogo tem mais de 1.400 puzzles e que, com mais de cem horas, ainda não chegou ao final. É um sokoban de empurrar caixas, mas cada fase traz uma ideia nova: as mecânicas vão se somando, o jogo fica cada vez mais complexo e nunca cansa. Chamou de obra-prima de game design.",
+          "vodTimestamp": 1647
+        }
+      ]
+    },
+    "ori-and-the-will-of-the-wisps": {
+      "synopsis": "Plataforma e exploração num mundo vasto: Ori enfrenta inimigos gigantes e quebra-cabeças para descobrir seu destino.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1057090/"
+        }
+      ],
+      "genres": [
+        "plataforma"
+      ]
+    },
+    "outer-wilds": {
+      "synopsis": "Mistério de mundo aberto num sistema solar preso em um loop temporal. Como recruta de um programa espacial, você explora planetas em busca de respostas.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/753640/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "investigacao",
+        "narrativa"
+      ],
+      "cellbit": [
+        {
+          "year": 2019,
+          "text": "Levou Jogo do Ano. Cellbit disse que o jogo mexeu com ele de várias maneiras e representa tudo o que ele ama nessa forma de arte, da trilha sonora ao jeito como a curiosidade conduz a exploração do mundo.",
+          "vodTimestamp": 1567
+        }
+      ]
+    },
+    "party-animals": {
+      "synopsis": "Jogo de festa com bichinhos fofos: vale bagunçar com os amigos de vários jeitos ou se juntar a eles para eliminar os outros jogadores.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1260320/"
+        }
+      ],
+      "genres": [
+        "cooperativo",
+        "comedia"
+      ]
+    },
+    "peepo-island": {
+      "synopsis": "Plataforma 3D difícil: você tenta atravessar um percurso de obstáculos enquanto um exército de Peepos fofos tenta te empurrar para a queda.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2069990/"
+        }
+      ],
+      "genres": [
+        "plataforma"
+      ]
+    },
+    "phasmophobia": {
+      "synopsis": "Terror cooperativo online para até 4 pessoas: a equipe usa equipamentos de caça a fantasmas para descobrir qual espírito assombra o lugar.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/739630/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "cooperativo"
+      ]
+    },
+    "phonopolis": {
+      "synopsis": "Aventura de quebra-cabeças da Amanita Design numa cidade distópica de papelão, controlada por alto-falantes que ditam a vida de todos.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1206070/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "narrativa"
+      ]
+    },
+    "pineapple-on-pizza": {
+      "synopsis": "Jogo curto, de uns 10 minutos, numa ilha cheia de gente dançando: você procura um jeito de estragar a festa. A loja recomenda jogar sem saber mais nada.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2263010/"
+        }
+      ],
+      "genres": [
+        "comedia"
+      ]
+    },
+    "pizza-tower": {
+      "synopsis": "Plataforma 2D acelerada em pixel art inspirada em desenhos dos anos 90: o pizzaiolo Peppino Spaghetti invade a Pizza Tower para salvar seu restaurante.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2231450/"
+        }
+      ],
+      "genres": [
+        "plataforma",
+        "comedia"
+      ]
+    },
+    "please-love-my-computer-game": {
+      "synopsis": "Quebra-cabeças misterioso em preto e branco: você explora uma casa abandonada e resolve enigmas enigmáticos, pensado para ser investigado em grupo.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/796910/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ]
+    },
+    "post-trauma": {
+      "synopsis": "Terror de sobrevivência inspirado nos clássicos, com foco em quebra-cabeças desafiadores.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1750030/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca",
+        "acao"
+      ]
+    },
+    "punhos-de-repudio": {
+      "synopsis": "Beat 'em up satírico brasileiro: quatro cidadãs, de luva e máscara, enfrentam fanáticos que negam uma pandemia.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1425760/"
+        }
+      ],
+      "genres": [
+        "acao"
+      ]
+    },
+    "rain-world-downpour": {
+      "synopsis": "Expansão de Rain World com cinco novos personagens jogáveis, novas regiões e novos predadores.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1933390/"
+        }
+      ],
+      "genres": [
+        "acao"
+      ]
+    },
+    "re-requiem": {
+      "synopsis": "Novo capítulo de Resident Evil: a analista do FBI Grace Ashcroft e o agente Leon S. Kennedy em duas jornadas que se cruzam.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/3764200/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ]
+    },
+    "reanimal": {
+      "synopsis": "Terror cooperativo dos criadores de Little Nightmares: dois irmãos passam pelo inferno, no mar e em terra, para resgatar amigos desaparecidos.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2129530/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca",
+        "cooperativo"
+      ]
+    },
+    "repo": {
+      "synopsis": "Terror cooperativo online para até 6 jogadores com física e chat por proximidade: a equipe extrai objetos valiosos de lugares cheios de monstros.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/3241660/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "cooperativo",
+        "comedia"
+      ],
+      "cellbit": [
+        {
+          "year": 2025,
+          "text": "Levou a Votação do Chat em Multiplayer. Cellbit disse que é um jogo muito bom e divertido.",
+          "vodTimestamp": 430
+        }
+      ]
+    },
+    "resident-evil-2": {
+      "synopsis": "Remake do clássico de 1998: Leon e Claire tentam sobreviver a Raccoon City, tomada por zumbis depois de um vírus da Umbrella.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/883710/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ]
+    },
+    "resident-evil-3": {
+      "synopsis": "Remake do Resident Evil 3: Jill Valentine tenta fugir de Raccoon City perseguida por Nemesis, a arma biológica da Umbrella.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/952060/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "acao"
+      ]
+    },
+    "resident-evil-4-remake": {
+      "synopsis": "Remake de Resident Evil 4: o agente Leon S. Kennedy vai a uma vila isolada na Europa para resgatar a filha raptada do presidente.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2050650/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "acao"
+      ]
+    },
+    "sayonara-wild-hearts": {
+      "synopsis": "Jogo musical de arcade, apresentado como um álbum pop jogável: você anda de moto e skate, dança, atira com laser e luta com espadas a 300 km/h.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1122720/"
+        }
+      ],
+      "genres": [
+        "acao"
+      ],
+      "cellbit": [
+        {
+          "year": 2019,
+          "text": "Levou a Escolha do Cellbit em Trilha Sonora. Ele disse que a escolha foi difícil, e que Sayonara é um jogo inteiro que funciona como um álbum musical, mais sobre as músicas do que sobre o jogo em si.",
+          "vodTimestamp": 1301
+        }
+      ]
+    },
+    "scene-investigators": {
+      "synopsis": "Investigação num futuro próximo: como estagiário, você analisa cenas de casos reconstruídas para se tornar investigador licenciado.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1159830/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "investigacao"
+      ]
+    },
+    "scorn": {
+      "synopsis": "Terror em primeira pessoa num mundo onírico e perturbador de formas estranhas, explorado de maneira não linear, com quebra-cabeças em cada região.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/698670/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca"
+      ],
+      "cellbit": [
+        {
+          "year": 2022,
+          "text": "Levou a Escolha do Cellbit em Direção de Arte. Ele disse que o jogo tem problemas de jogabilidade, mas é um dos mais bonitos que já jogou: tudo é muito detalhado, a história é contada só pela estrutura do mundo, e o visual, inspirado em H. R. Giger, é asqueroso e bizarro do próprio jeito.",
+          "vodTimestamp": 527
+        }
+      ]
+    },
+    "scrutinized": {
+      "synopsis": "Investigação por documentos: com denúncias, fichas policiais e redes sociais, você decide quem da cidade é uma ameaça real.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1384770/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "investigacao"
+      ]
+    },
+    "sea-of-stars": {
+      "synopsis": "RPG por turnos inspirado nos clássicos, com ataques que ficam mais fortes quando você aperta o botão no tempo certo.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1244090/"
+        }
+      ],
+      "genres": [
+        "cooperativo",
+        "rpg"
+      ]
+    },
+    "shadows-of-doubt": {
+      "synopsis": "Investigação em sandbox numa cidade gerada por algoritmo, numa versão alternativa dos anos 80: você resolve casos como detetive particular.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/986130/"
+        }
+      ],
+      "genres": [
+        "investigacao",
+        "mundo-aberto"
+      ]
+    },
+    "silent-hill-f": {
+      "synopsis": "Terror no Japão dos anos 1960: Hinako Shimizu atravessa a cidade de Ebisugaoka, tomada por uma névoa, enfrentando monstros e resolvendo enigmas.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2947440/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "narrativa",
+        "soulslike"
+      ],
+      "cellbit": [
+        {
+          "year": 2025,
+          "text": "Levou Melhor Jogo que Eu Não Joguei nas duas votações. Cellbit disse que é o primeiro que vai jogar quando voltar a jogar videogame, e tapou a tela para não tomar spoiler.",
+          "vodTimestamp": 1177
+        }
+      ]
+    },
+    "silent-hill-townfall": {
+      "synopsis": "Terror da série Silent Hill: Simon Ordell volta à ilha de St. Amelia, coberta de neblina, e descobre fragmentos do próprio passado.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1636440/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "acao"
+      ]
+    },
+    "silver-pines": {
+      "synopsis": "Suspense atmosférico: o detetive particular Red Walker chega à esquecida Silver Pines para encontrar Eddie Velvet, um músico desaparecido.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2333000/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ]
+    },
+    "simulacra-2": {
+      "synopsis": "Thriller num celular: você investiga as mensagens, vídeos e redes sociais de um influenciador morto para descobrir o que aconteceu.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1011190/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "investigacao",
+        "narrativa"
+      ]
+    },
+    "simulacra-3": {
+      "synopsis": "Terceiro jogo da série Simulacra: pessoas somem na cidade de Stonecreek deixando símbolos estranhos, e você investiga pelo celular.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1925970/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca",
+        "investigacao",
+        "narrativa"
+      ]
+    },
+    "somerville": {
+      "synopsis": "Aventura de ficção científica: à beira de uma catástrofe causada por visitantes misteriosos, você tenta se reunir com a família no interior.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1671410/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "narrativa"
+      ]
+    },
+    "song-of-horror": {
+      "synopsis": "Terror de sobrevivência com câmera fixa. Você foge da Presença, uma entidade que não pode ser enfrentada: só dá para se esconder e não fazer barulho.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1096570/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "narrativa",
+        "acao"
+      ]
+    },
+    "sons-of-the-forest": {
+      "synopsis": "Terror de sobrevivência em mundo aberto dos criadores de The Forest: procurando um bilionário desaparecido, você fica preso numa ilha cheia de canibais.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1326470/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "cooperativo",
+        "mundo-aberto"
+      ]
+    },
+    "split-fiction": {
+      "synopsis": "Aventura cooperativa dos criadores de It Takes Two: Mio e Zoe, uma escritora de ficção científica e outra de fantasia, ficam presas nas próprias histórias.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2001120/"
+        }
+      ],
+      "genres": [
+        "cooperativo",
+        "plataforma"
+      ],
+      "cellbit": [
+        {
+          "year": 2025,
+          "text": "Levou a Escolha do Cellbit em Multiplayer. Ele disse que a Hazelight sempre acerta, e que é refrescante ver um estúdio AAA fazer com muito amor uma experiência para ser compartilhada com a pessoa ao seu lado, numa indústria AAA que tende a se repetir.",
+          "vodTimestamp": 456
+        }
+      ]
+    },
+    "storyteller": {
+      "synopsis": "Quebra-cabeças de montar histórias: você arrasta cenários e personagens para quadrinhos até a trama bater com o título de cada fase.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1624540/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "narrativa"
+      ]
+    },
+    "stray": {
+      "synopsis": "Aventura felina em terceira pessoa: um gato de rua separado da família precisa desvendar um mistério antigo para fugir de uma cibercidade decadente.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1332010/"
+        }
+      ],
+      "genres": [
+        "plataforma"
+      ]
+    },
+    "subversive-memories": {
+      "synopsis": "Terror brasileiro: Renata, assombrada por um vazio interior, segue uma pista até uma base militar de pesquisa que guarda segredos.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2821110/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca"
+      ]
+    },
+    "sucker-for-love": {
+      "synopsis": "Indicado como parte do Dread X Collection 2, coletânea de jogos de terror curtos feitos em 10 dias. Sucker for Love é um dating sim de terror cósmico.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1380390/",
+          "label": "Dread X Collection 2"
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca"
+      ]
+    },
+    "super-mario-bros-wonder": {
+      "synopsis": "Mario e seus amigos visitam o Reino Flor, onde Bowser virou um castelo voador. As Flores Fenomenais viram a fase de ponta-cabeça.",
+      "stores": [
+        {
+          "store": "nintendo",
+          "url": "https://www.nintendo.com/pt-br/store/products/super-mario-bros-wonder-switch/"
+        }
+      ],
+      "genres": [
+        "plataforma"
+      ]
+    },
+    "superliminal": {
+      "synopsis": "Quebra-cabeças em primeira pessoa num sonho surreal, em que a perspectiva muda o tamanho real dos objetos.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1049410/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca"
+      ]
+    },
+    "taiji": {
+      "synopsis": "Quebra-cabeças num mundo misterioso em que todos os desafios usam a mesma interface: uma grade de peças que acendem e apagam.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1141580/"
+        }
+      ],
+      "cellbit": [
+        {
+          "year": 2022,
+          "text": "Levou a Escolha do Cellbit em Difícil pelo final branco (White Ending), que exige zerar o jogo 100%: horas de dor de cabeça olhando quadrados na tela, mas a satisfação de vencer valeu a pena.",
+          "vodTimestamp": 3646
+        }
+      ],
+      "genres": [
+        "quebra-cabeca"
+      ]
+    },
+    "tchia": {
+      "synopsis": "Aventura tropical de mundo aberto: Tchia tenta resgatar o pai do tirano Meavora e pode controlar qualquer animal ou objeto que encontra.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1496590/"
+        }
+      ],
+      "genres": [
+        "plataforma",
+        "mundo-aberto"
+      ]
+    },
+    "teardown": {
+      "synopsis": "Mundo de voxels totalmente destrutível: você planeja assaltos derrubando paredes com veículos e explosivos para abrir os próprios atalhos.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1167630/"
+        }
+      ]
+    },
+    "teleforum": {
+      "synopsis": "Terror analógico brasileiro curto: uma repórter e um câmera vão entrevistar uma viúva, e a gravação revela o que nunca deveria ser mostrado.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2186570/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "narrativa"
+      ]
+    },
+    "telling-lies": {
+      "synopsis": "Thriller de Sam Barlow, de Her Story: você vasculha vídeos gravados em segredo para descobrir a verdade sobre quatro pessoas ligadas por uma grande mentira.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/762830/"
+        }
+      ],
+      "genres": [
+        "investigacao",
+        "narrativa"
+      ]
+    },
+    "tenebrae-lux": {
+      "genres": [
+        "quebra-cabeca"
+      ],
+      "synopsis": "Jogo fictício de quebra-cabeça jogável dentro de GTA VI, no console da casa de Jason. Criado pelo desenvolvedor solo Johannes Zuch, se passa numa ilha com um farol, em preto e branco granulado, e é pretensioso e tedioso de propósito: uma paródia dos jogos indie autorais, com quebra-cabeças de blocos deslizantes.",
+      "synopsisSource": {
+        "name": "Aftermath",
+        "url": "https://aftermath.site/tenebrae-lux-gta-vi/"
+      },
+      "cellbit": [
+        {
+          "year": 2026,
+          "text": "No discurso de Jogo do Ano de GTA VI, Cellbit citou o jogo dentro do jogo: zomba justamente do que ele mais ama, jogos independentes que se levam a sério demais, mas é extremamente bem feito e tem puzzles muito bem executados.",
+          "vodTimestamp": 3197
+        }
+      ]
+    },
+    "tenebris-somnia": {
+      "synopsis": "Terror de sobrevivência em 2D retrô, no estilo de Silent Hill e Resident Evil, com segredos escondidos nas cenas cinematográficas.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2121510/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ]
+    },
+    "terminal-81": {
+      "synopsis": "Simulação de trabalho com mistério e terror psicológico, em São Paulo em 2008: Lorena arruma um emprego num terminal de ônibus.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2444470/"
+        }
+      ],
+      "cellbit": [
+        {
+          "year": 2023,
+          "text": "Levou a Votação do Chat em Brasileiro. Cellbit achou o jogo extremamente divertido e lembrou que, apesar de o desenvolvedor ser argentino, ele mora no Brasil, e o jogo se passa aqui, cheio de referências brasileiras.",
+          "vodTimestamp": 3456
+        }
+      ],
+      "genres": [
+        "terror",
+        "investigacao",
+        "acao"
+      ]
+    },
+    "terminal-lucidity": {
+      "synopsis": "Terror com decifração de códigos: um técnico faz manutenção em supercomputadores enterrados sob a terra, e descobre a verdade quebrando as cifras.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/4154810/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca",
+        "investigacao"
+      ]
+    },
+    "tetradome": {
+      "synopsis": "Quebra-cabeças brasileiro: preso num domo mágico dos quatro elementos, você desfaz a magia de cada um para escapar.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/3191420/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "investigacao"
+      ],
+      "cellbit": [
+        {
+          "year": 2025,
+          "text": "Levou a Votação do Chat em Diamante Escondido. Cellbit ficou orgulhoso de ver membros da comunidade fazendo os próprios jogos, e contou que aparece escondido nele como um esqueleto, num easter egg bem difícil de achar.",
+          "vodTimestamp": 2219
+        }
+      ]
+    },
+    "the-7th-guest-and-the-13th-doll": {
+      "synopsis": "Indicação conjunta ao clássico de casa assombrada The 7th Guest e a The 13th Doll, jogo feito por fãs que virou continuação licenciada, ambos na mansão do fabricante de brinquedos Henry Stauf.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1044340/",
+          "label": "The 7th Guest"
+        },
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1107230/",
+          "label": "The 13th Doll"
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca",
+        "investigacao"
+      ]
+    },
+    "the-beast-inside": {
+      "synopsis": "Suspense e terror de sobrevivência com dois protagonistas em épocas diferentes, ligados por uma herança sombria cheia de segredos e tragédias.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/792300/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ]
+    },
+    "the-blood-of-dawnwalker": {
+      "synopsis": "RPG de ação na Europa do século 14, em meio à peste bubônica, quando criaturas da noite saem das sombras para tomar o poder.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/3751260/"
+        }
+      ],
+      "genres": [
+        "rpg",
+        "mundo-aberto"
+      ]
+    },
+    "the-bookwalker": {
+      "synopsis": "Aventura em que Etienne Quist, um escritor proibido de escrever, entra em mundos de livros para roubar artefatos lendários a mando de um chefe do crime.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1432100/"
+        }
+      ],
+      "genres": [
+        "investigacao",
+        "narrativa",
+        "comedia"
+      ],
+      "cellbit": [
+        {
+          "year": 2023,
+          "text": "O protagonista, Etienne Quist, levou a Escolha do Cellbit em Design de Personagem.",
+          "vodTimestamp": 791
+        }
+      ]
+    },
+    "the-callisto-protocol": {
+      "synopsis": "Terror de sobrevivência 300 anos no futuro: Jacob Lee tenta escapar de uma prisão em Calisto, lua de Júpiter, depois que os presos viram monstros.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1544020/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ],
+      "cellbit": [
+        {
+          "year": 2022,
+          "text": "Levou Decepção do Ano nas duas votações. Cellbit disse que esperava muito pelos trailers; não é um jogo ruim e tem muita coisa boa, mas entregou bem menos do que ele esperava. Reclamou de repetir um chefe quatro vezes.",
+          "vodTimestamp": 2037
+        }
+      ]
+    },
+    "the-case-of-the-golden-idol": {
+      "synopsis": "Investigação no século 18: você observa doze cenas de morte ligadas ao misterioso Ídolo Dourado e deduz quem matou, como e por quê.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1677770/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "investigacao"
+      ]
+    },
+    "the-case-of-the-golden-idol-dlcs": {
+      "synopsis": "Indicação conjunta às duas expansões de The Case of the Golden Idol, The Spider of Lanka e The Lemurian Vampire, com novos casos para deduzir no estilo do jogo base.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2377000/",
+          "label": "The Spider of Lanka"
+        },
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2377001/",
+          "label": "The Lemurian Vampire"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "investigacao",
+        "narrativa"
+      ]
+    },
+    "the-devil-in-me": {
+      "synopsis": "Quarto jogo da antologia The Dark Pictures: uma equipe de documentário visita uma réplica do \"Castelo da Morte\" do assassino H. H. Holmes.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1567020/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "narrativa",
+        "acao"
+      ]
+    },
+    "the-flayed-man": {
+      "synopsis": "Terror curto, de uns 30 minutos: você é o Homem Esfolado, desperto numa casa decadente, e precisa julgar os pecados do passado e decidir seu destino.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/3471670/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ]
+    },
+    "the-fridge-is-red": {
+      "synopsis": "Antologia de seis histórias de terror em primeira pessoa, cada uma com uma mecânica diferente, ligadas por uma geladeira vermelha.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1532460/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca",
+        "investigacao",
+        "narrativa"
+      ]
+    },
+    "the-henry-stickmin-collection": {
+      "synopsis": "Coletânea da série Henry Stickmin, em que cada decisão leva a um caminho diferente e falhar costuma ser mais divertido que acertar.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1089980/"
+        }
+      ],
+      "genres": [
+        "comedia"
+      ]
+    },
+    "the-last-case-of-benedict-fox": {
+      "synopsis": "Aventura sombria em que o autoproclamado detetive Benedict Fox desce a um limbo de memórias para resolver um caso. Na Steam está a Definitive Edition.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2023360/"
+        }
+      ],
+      "genres": [
+        "plataforma"
+      ]
+    },
+    "the-last-of-us-part-ii": {
+      "synopsis": "Continuação de The Last of Us, da Naughty Dog, que conta as histórias de Ellie e Abby. No PC, saiu na versão Remastered, com o modo roguelike Sem Volta.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2531310/",
+          "label": "Remastered"
+        }
+      ],
+      "genres": [
+        "terror",
+        "narrativa"
+      ]
+    },
+    "the-legend-of-zelda-tears-of-the-kingdom": {
+      "synopsis": "Continuação de Breath of the Wild: você explora as vastas terras e os céus de Hyrule, escolhendo o próprio caminho.",
+      "stores": [
+        {
+          "store": "nintendo",
+          "url": "https://www.nintendo.com/pt-br/store/products/the-legend-of-zelda-tears-of-the-kingdom-switch/"
+        }
+      ],
+      "genres": [
+        "acao",
+        "mundo-aberto"
+      ]
+    },
+    "the-longing": {
+      "synopsis": "Mistura de jogo idle com aventura: sozinha no subterrâneo, uma Sombra precisa esperar 400 dias reais até o rei acordar.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/893850/"
+        }
+      ],
+      "genres": [
+        "narrativa"
+      ]
+    },
+    "the-looker": {
+      "synopsis": "Paródia de The Witness: uma ilha com mais de 55 quebra-cabeças e piadas, para cerca de duas horas de jogo.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1985690/"
+        }
+      ],
+      "cellbit": [
+        {
+          "year": 2022,
+          "text": "Levou a Escolha do Cellbit em Engraçado. Ele disse que é uma paródia muito bem feita de The Witness, com quebra-cabeças inteligentes, e que é preciso ter jogado o original para entender todas as piadas.",
+          "vodTimestamp": 1556
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "comedia"
+      ]
+    },
+    "the-mermaid-mask": {
+      "synopsis": "Mistério de quarto trancado: o capitão de um submarino estranho foi assassinado, e os rumores dizem que ele era imortal ou vampiro.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1696770/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "investigacao",
+        "narrativa"
+      ]
+    },
+    "the-message-from-deep-space": {
+      "synopsis": "Quebra-cabeças de tradução em 1973: um meteorito transmite ondas de rádio, e você, como tradutor da missão, decifra uma língua alienígena do zero.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/4080030/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "investigacao"
+      ],
+      "cellbit": [
+        {
+          "year": 2026,
+          "text": "Levou Diamante Escondido nas duas votações. Cellbit disse que é um jogo de decifrar uma linguagem alienígena usando lógica e ciência real: parecia estar na escola, fazendo equações e aprendendo regras, mas de um jeito apaixonante. Foi uma das maiores surpresas de 2026 para ele, que jogou umas 40 horas e prometeu terminar nas lives.",
+          "vodTimestamp": 2105
+        }
+      ]
+    },
+    "the-midnight-walk": {
+      "synopsis": "Aventura dos criadores de Lost in Random, com cenários de argila em stop motion: você atravessa um mundo de maravilhas e terror com uma criatura-lanterna.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2863640/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ]
+    },
+    "the-mortuary-assistant": {
+      "synopsis": "Terror num necrotério: durante um plantão de embalsamamentos, você precisa descobrir qual demônio possuiu um dos corpos.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1295920/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "investigacao"
+      ],
+      "cellbit": [
+        {
+          "year": 2022,
+          "text": "Levou Terror nas duas votações. Cellbit disse que premia o jogo que mais o assustou, e nenhum o deixou tão paranoico: o jogo usa a câmera e o posicionamento para colocar demônios no canto da tela. A jogabilidade é um pouco repetitiva e o final se perde um pouco, mas os sustos são muito bem planejados.",
+          "vodTimestamp": 3189
+        }
+      ]
+    },
+    "the-outlast-trials": {
+      "synopsis": "Terror cooperativo na Guerra Fria: cobaias humanas tentam sobreviver às experiências de lavagem cerebral da Murkoff, sozinhas ou em grupo.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1304930/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "cooperativo"
+      ],
+      "cellbit": [
+        {
+          "year": 2023,
+          "text": "Levou a Escolha do Cellbit em Multiplayer, pela quantidade de mecânicas e pelas inovações: o chat de voz imersivo é muito bem feito, as fases são interessantes de explorar e as perseguições assustam. Foi o melhor multiplayer que ele jogou no ano.",
+          "vodTimestamp": 2485
+        }
+      ]
+    },
+    "the-past-within": {
+      "synopsis": "Quebra-cabeças da Rusty Lake só para dois jogadores: um no passado e outro no futuro, conversando para desvendar os mistérios de Albert Vanderboom.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1515210/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca",
+        "investigacao",
+        "cooperativo"
+      ]
+    },
+    "the-quarry": {
+      "synopsis": "Terror cinematográfico da Supermassive: no fim do acampamento de verão, monitores adolescentes descobrem que estão sendo caçados. As escolhas decidem quem sobrevive.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1577120/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "narrativa"
+      ]
+    },
+    "the-rise-of-the-golden-idol-dlcs": {
+      "synopsis": "Indicação às expansões de The Rise of the Golden Idol, continuação de The Case of the Golden Idol em que você investiga casos de crime e morte interligados.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2716400/",
+          "label": "jogo base"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "investigacao"
+      ]
+    },
+    "the-seance-of-blake-manor": {
+      "synopsis": "Mistério na Irlanda de 1897: o detetive Declan Ward chega à Mansão Blake para investigar o sumiço de uma hóspede, Evelyn Deane.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1395520/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "investigacao"
+      ],
+      "cellbit": [
+        {
+          "year": 2026,
+          "text": "Levou a Escolha do Cellbit em Narrativa. Para ele, é um dos melhores jogos de investigação que já jogou: uma mansão com 24 personagens interessantes, com motivações que fazem sentido, e entender a personalidade de cada um é o que permite deduzir onde eles vão estar. Elogiou os atores de voz, o final que fecha todas as pontas e o protagonista brutalmente honesto e comicamente intrometido.",
+          "vodTimestamp": 2768
+        }
+      ]
+    },
+    "the-suicide-of-rachel-foster": {
+      "synopsis": "Mistério narrativo em primeira pessoa: dez anos depois, Nicole volta ao hotel da família em Montana e fica presa lá enquanto descobre a verdade sobre a morte de Rachel.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1057750/"
+        }
+      ],
+      "genres": [
+        "investigacao",
+        "narrativa"
+      ]
+    },
+    "the-talos-principle-2": {
+      "synopsis": "Quebra-cabeças filosófico em primeira pessoa num mundo em que a humanidade foi extinta e vive numa cidade de robôs, diante de uma megaestrutura misteriosa.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/835960/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "narrativa",
+        "plataforma"
+      ],
+      "cellbit": [
+        {
+          "year": 2023,
+          "text": "Levou a Escolha do Cellbit em Enigma. Fazia tempo que ele não conseguia parar de jogar um jogo de quebra-cabeça: sonhava com ele e procurava brechas no dia para jogar mais. Os enigmas são fluidos e bem pensados, até os difíceis, e o jogo é um grande avanço em relação ao primeiro.",
+          "vodTimestamp": 1995
+        }
+      ]
+    },
+    "the-textorcist": {
+      "synopsis": "Mistura de bullet hell com jogo de digitação: você desvia de projéteis enquanto digita exorcismos, como o exorcista particular Ray Bibbia.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/940680/"
+        }
+      ],
+      "genres": [
+        "acao"
+      ]
+    },
+    "the-white-door": {
+      "synopsis": "Quebra-cabeças da Rusty Lake: Robert Hill acorda numa instituição psiquiátrica sem memória, e você acompanha sua rotina e seus sonhos para recuperar o passado.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1145960/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca",
+        "investigacao"
+      ]
+    },
+    "the-windows-are-gone": {
+      "synopsis": "Terror psicológico curto: depois de um acidente trágico, você começa a sonhar com uma casa que parece te chamar.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2590250/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ]
+    },
+    "the-wolf-among-us-2": {
+      "synopsis": "Suspense neon-noir da Telltale: como Bigby Wolf, xerife de Fabletown, você enfrenta uma conspiração entre as Fábulas exiladas.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1884870/"
+        }
+      ],
+      "genres": [
+        "narrativa",
+        "acao"
+      ]
+    },
+    "there-is-no-game-wrong-dimension": {
+      "synopsis": "Aventura point-and-click cômica e cheia de metalinguagem, em que o próprio \"Jogo\" tenta impedir você de voltar para casa por universos de videogame inesperados.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1240210/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "comedia"
+      ]
+    },
+    "there-is-no-light": {
+      "synopsis": "Ação e aventura num mundo subterrâneo pós-apocalíptico, onde uma sociedade religiosa segue a Grande Mão, que leva os recém-nascidos escolhidos.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1132980/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "acao",
+        "soulslike"
+      ]
+    },
+    "tmnt-shredders-revenge": {
+      "synopsis": "Beat 'em up de rolagem lateral com as Tartarugas Ninja, no estilo dos clássicos dos anos 80 e 90.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1361510/"
+        }
+      ],
+      "genres": [
+        "cooperativo",
+        "acao"
+      ]
+    },
+    "tormented-souls-2": {
+      "synopsis": "Continuação de Tormented Souls: Caroline Walker tenta livrar a irmã, Anna, de visões de violência que viram horrores reais.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2464280/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca"
+      ]
+    },
+    "tormenture": {
+      "synopsis": "Terror psicológico nos anos 80: uma criança joga um jogo amaldiçoado de 8 bits, um jogo dentro do jogo.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2545220/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca"
+      ]
+    },
+    "tunic": {
+      "synopsis": "Ação isométrica com uma pequena raposa num reino cheio de segredos e lendas perdidas.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/553420/"
+        }
+      ],
+      "cellbit": [
+        {
+          "year": 2022,
+          "text": "Levou Enigma nas duas votações. Cellbit disse que é um dos melhores jogos da vida dele: nunca viu tanta criatividade nos enigmas, com língua própria e páginas do manual para encontrar e interpretar. Tudo é impecável, menos o combate.",
+          "vodTimestamp": 4015
+        },
+        {
+          "year": 2022,
+          "text": "Levou a Escolha do Cellbit em Inovação: o manual e o jeito como o jogo usa o que você espera de um videogame fazem você se sentir de novo uma criança que não sabe inglês, descobrindo o que cada botão faz. Para ele, era algo completamente novo.",
+          "vodTimestamp": 5395
+        },
+        {
+          "year": 2022,
+          "text": "Levou a Escolha do Cellbit em Jogo do Ano. Ele disse que é o jogo que gostaria de esquecer só para jogar de novo pela primeira vez, e que nenhum outro lhe deu uma experiência tão marcante.",
+          "vodTimestamp": 6353
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "soulslike"
+      ]
+    },
+    "unheard": {
+      "synopsis": "Investigação só com áudio: você ouve tudo o que foi dito na cena de um crime e usa as vozes para identificar suspeitos e resolver o caso.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/942970/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "investigacao"
+      ]
+    },
+    "utter-a-name": {
+      "synopsis": "Aventura de detetive numa mansão antiga, onde almas perdidas vagam: você investiga quem eram e quem as matou.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/3213430/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "investigacao"
+      ]
+    },
+    "vampire-survivors": {
+      "synopsis": "Roguelite de terror gótico minimalista: você sobrevive a hordas de milhares de monstros até o amanhecer, ficando mais forte a cada escolha.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1794680/"
+        }
+      ],
+      "genres": [
+        "roguelike"
+      ],
+      "cellbit": [
+        {
+          "year": 2022,
+          "text": "Levou a Votação do Chat em Jogabilidade. Cellbit disse que é viciante e praticamente criou um gênero novo, misturando gêneros antigos.",
+          "vodTimestamp": 4426
+        }
+      ]
+    },
+    "viewfinder": {
+      "synopsis": "Quebra-cabeças em primeira pessoa em que as fotos que você tira viram parte do mundo quando colocadas no cenário.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1382070/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "plataforma"
+      ],
+      "cellbit": [
+        {
+          "year": 2023,
+          "text": "Levou Inovação nas duas votações. Cellbit disse que nunca existiu nada parecido: as fotos que você coloca no mundo viram realidade, ele nem imagina como o jogo foi programado, e um mesmo enigma pode ser resolvido de 20 maneiras.",
+          "vodTimestamp": 3817
+        }
+      ]
+    },
+    "visage": {
+      "synopsis": "Terror psicológico em primeira pessoa, focado em exploração e tensão lenta, numa casa misteriosa que muda o tempo todo.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/594330/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ]
+    },
+    "void-stranger": {
+      "synopsis": "Quebra-cabeças no estilo sokoban em que cada passo conta, num labirinto esquecido cheio de armadilhas e segredos.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2121980/"
+        }
+      ],
+      "cellbit": [
+        {
+          "year": 2023,
+          "text": "Indicado em Melhor Jogo que Eu Não Joguei: Cellbit jogou cerca de 4 horas, mas não o bastante para considerar jogado.",
+          "vodTimestamp": 3916
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "investigacao"
+      ]
+    },
+    "we-were-here-expeditions-the-friendship": {
+      "synopsis": "Experiência curta e independente da série We Were Here: dois amigos enfrentam desafios que exigem comunicação, trabalho em equipe e confiança.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2296990/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "cooperativo"
+      ]
+    },
+    "we-were-here-forever": {
+      "synopsis": "Quebra-cabeças cooperativo para duas pessoas, presas no reino de Castle Rock, que só escapam se se comunicarem bem.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1341290/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "cooperativo"
+      ],
+      "cellbit": [
+        {
+          "year": 2022,
+          "text": "Levou Multiplayer nas duas votações. Cellbit disse que foi a melhor experiência multiplayer que teve no ano, provavelmente a segunda melhor da série We Were Here, que meio que criou o gênero de dois jogadores trocando informações pelo rádio.",
+          "vodTimestamp": 4755
+        }
+      ]
+    },
+    "we-were-here-together": {
+      "synopsis": "Quebra-cabeças cooperativo para dois jogadores, que precisam se comunicar e trabalhar juntos para resgatar colegas exploradores na Antártica e escapar de um castelo assombrado.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/865360/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "narrativa",
+        "cooperativo"
+      ]
+    },
+    "welcome-to-the-game-3": {
+      "synopsis": "Terror estratégico na dark web: você busca peças de um quebra-cabeça para quitar uma dívida, hackeando e se defendendo de psicopatas.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/3869850/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "quebra-cabeca",
+        "roguelike"
+      ]
+    },
+    "what-the-golf": {
+      "synopsis": "Paródia de golfe em que cada fase é um jeito novo e absurdo de jogar golfe.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/785790/"
+        }
+      ],
+      "genres": [
+        "comedia"
+      ]
+    },
+    "white-knuckle": {
+      "synopsis": "Roguelite de escalada em primeira pessoa: você sobe o mais rápido possível sem perder a força, porque a queda é fatal.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/3195790/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "roguelike",
+        "plataforma"
+      ],
+      "cellbit": [
+        {
+          "year": 2025,
+          "text": "Levou a Escolha do Cellbit em Terror. Fazia muitos anos que um jogo não o aterrorizava tanto: não é um jogo de sustos, ele exige habilidade, e mesmo melhorando você continua apavorado. A atmosfera é inspirada nos jogos da Valve, mas tem profundidade própria. Para ele, foi uma das maiores surpresas de 2025.",
+          "vodTimestamp": 774
+        }
+      ]
+    },
+    "whos-lila": {
+      "synopsis": "Aventura point-and-click em que, em vez de escolher falas, você controla o rosto de William, suspeito no desaparecimento de uma garota.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/1697700/"
+        }
+      ],
+      "genres": [
+        "terror",
+        "investigacao"
+      ]
+    },
+    "wuchang-fallen-feathers": {
+      "synopsis": "RPG de ação soulslike no fim da dinastia Ming: a pirata Wuchang, sem memória, enfrenta criaturas nascidas de uma doença misteriosa.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2277560/"
+        }
+      ],
+      "genres": [
+        "rpg",
+        "soulslike",
+        "mundo-aberto"
+      ]
+    },
+    "xxx-cyberrat-xxx": {
+      "synopsis": "Terror de hacker no estilo Welcome to the Game: num quarto de motel, você explora 100 páginas da dark web enquanto controla sua ansiedade.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2132430/"
+        }
+      ],
+      "genres": [
+        "terror"
+      ]
+    },
+    "yeah-you-want-those-games-right": {
+      "synopsis": "Coleção de minijogos com bonecos palito: os famosos \"aqueles jogos\" que você sempre quis jogar à vontade, com fases, missões e desafios de tempo.",
+      "stores": [
+        {
+          "store": "steam",
+          "url": "https://store.steampowered.com/app/2348100/"
+        }
+      ],
+      "genres": [
+        "quebra-cabeca",
+        "plataforma",
+        "comedia"
+      ]
+    }
+  }
+}

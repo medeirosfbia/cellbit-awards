@@ -155,6 +155,42 @@ for (const file of files) {
   console.log(`✓ ${file}: ${categories.length} categorias verificadas`);
 }
 
+// data/games.json: resumo, lojas e comentários de jogos que existem nas edições.
+{
+  const allGames = new Set();
+  const vodYears = new Set();
+  for (const file of files) {
+    try {
+      const { edition, categories } = JSON.parse(readFileSync(join(dataDir, file), "utf8"));
+      if (edition?.vod) vodYears.add(edition.year);
+      for (const c of categories ?? []) for (const n of c.nominees ?? []) if (!n.textOnly) allGames.add(n.id);
+    } catch {
+      /* já reportado acima */
+    }
+  }
+  const genres = ["terror", "quebra-cabeca", "investigacao", "narrativa", "cooperativo", "acao", "rpg", "soulslike", "roguelike", "plataforma", "mundo-aberto", "comedia"];
+  const stores = ["steam", "nintendo", "playstation", "epic", "rockstar", "redcandle"];
+  const info = JSON.parse(readFileSync(join(dataDir, "games.json"), "utf8")).games ?? {};
+  for (const [id, g] of Object.entries(info)) {
+    const at = (msg) => `games.json "${id}": ${msg}`;
+    if (!allGames.has(id)) errors.push(at("não é indicado em nenhuma edição"));
+    if (g.synopsis !== undefined && !g.synopsis.trim()) errors.push(at("synopsis vazio"));
+    if (g.synopsisSource && !/^https:\/\//.test(g.synopsisSource.url ?? "")) errors.push(at("synopsisSource sem url https"));
+    for (const genre of g.genres ?? [])
+      if (!genres.includes(genre)) errors.push(at(`gênero desconhecido "${genre}"`));
+    for (const s of g.stores ?? []) {
+      if (!stores.includes(s.store)) errors.push(at(`loja desconhecida "${s.store}"`));
+      if (!/^https:\/\//.test(s.url ?? "")) errors.push(at(`url de loja inválida: ${s.url}`));
+    }
+    for (const c of g.cellbit ?? []) {
+      if (!c.text) errors.push(at("comentário do Cellbit sem texto"));
+      if (c.vodTimestamp !== undefined && (!vodYears.has(c.year) || !Number.isInteger(c.vodTimestamp)))
+        errors.push(at(`comentário de ${c.year}: vodTimestamp inválido ou edição sem vod`));
+    }
+  }
+  console.log(`✓ games.json: ${Object.keys(info).length} jogos verificados`);
+}
+
 for (const w of warnings) console.warn(`⚠ ${w}`);
 if (errors.length) {
   for (const e of errors) console.error(`✗ ${e}`);

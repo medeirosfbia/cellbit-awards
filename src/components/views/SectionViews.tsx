@@ -29,6 +29,7 @@ import {
   KIND_LABEL,
 } from "@/lib/awards";
 import { plural } from "@/lib/format";
+import { getGameInfo } from "@/lib/game-info";
 import { sectionHref } from "@/lib/site";
 import { allVotingMethods, computeAllTimeStats, computeEditionStats } from "@/lib/stats";
 import type { Edition, EntityKind } from "@/lib/types";
@@ -294,6 +295,7 @@ export function EntityIndexView({ kind, edition }: { kind: EntityKind; edition?:
         entities={entities}
         methods={edition ? edition.votingMethods : allVotingMethods()}
         year={edition?.year}
+        genresOf={kind === "game" ? (id) => getGameInfo(id)?.genres ?? [] : undefined}
       />
     </Container>
   );

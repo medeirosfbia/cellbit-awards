@@ -6,7 +6,9 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Container } from "@/components/ui/Container";
 import { Cover } from "@/components/ui/Cover";
 import { EntityName } from "@/components/ui/EntityName";
+import { CellbitComments, GameSynopsis } from "@/components/awards/GameInfo";
 import { getEdition, getEditions, KIND_LABEL } from "@/lib/awards";
+import { getGameInfo } from "@/lib/game-info";
 import { tallyNominations } from "@/lib/stats";
 import type { Entity, MethodOutcome, VotingMethod } from "@/lib/types";
 
@@ -42,6 +44,7 @@ export function EntityView({ entity }: { entity: Entity }) {
   const tally = tallyNominations(entity.nominations, methods);
 
   const years = [...new Set(entity.nominations.map((n) => n.editionYear))];
+  const info = entity.kind === "game" ? getGameInfo(entity.id) : undefined;
 
   return (
     <Container className="pt-10 sm:pt-14">
@@ -83,6 +86,7 @@ export function EntityView({ entity }: { entity: Entity }) {
           <h1 className="mt-4 text-balance font-display text-5xl font-bold uppercase leading-[0.9] tracking-tight text-bone-50 sm:text-7xl">
             <EntityName name={entity.name} />
           </h1>
+          {info && <GameSynopsis info={info} />}
           <div className="mt-5 flex flex-wrap gap-2">
             {tally.sweeps > 0 && (
               <span className="rounded-full border border-gold-400/50 bg-gold-900 px-3 py-1 text-xs text-gold-200">
@@ -116,6 +120,8 @@ export function EntityView({ entity }: { entity: Entity }) {
           </dl>
         </div>
       </header>
+
+      {info && <CellbitComments info={info} />}
 
       {years.map((year) => {
         const edition = getEdition(year)!;
