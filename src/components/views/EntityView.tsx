@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CircleDashed, Minus } from "lucide-react";
+import { Award, CircleDashed, Minus } from "lucide-react";
 import { OutcomeBadges } from "@/components/awards/Badges";
 import { methodMeta, TONE_ICON } from "@/components/awards/method-meta";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
@@ -161,6 +161,23 @@ export function EntityView({ entity }: { entity: Entity }) {
                   </dl>
                 </li>
               ))}
+              {entity.extraAwards
+                .filter((a) => a.editionYear === year)
+                .map((a) => (
+                  <li key={a.name} className="surface flex flex-col gap-2 border-gold-500/30 p-5">
+                    <Link
+                      href={`${a.editionHref}#outros-premios`}
+                      className="font-display text-2xl leading-tight text-bone-50 hover:text-gold-200"
+                    >
+                      {a.name}
+                    </Link>
+                    <p className="flex items-center gap-1.5 text-sm text-bone-300">
+                      <Award aria-hidden className="size-3.5 text-gold-300" />
+                      <span className="font-medium text-gold-200">Venceu</span> · prêmio extra, anunciado
+                      fora da cerimônia (sem indicados nem modalidade registrados)
+                    </p>
+                  </li>
+                ))}
             </ul>
           </section>
         );

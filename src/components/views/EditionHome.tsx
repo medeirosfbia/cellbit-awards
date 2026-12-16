@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { CategoryCard } from "@/components/awards/CategoryCard";
+import { EditionExtras } from "@/components/awards/EditionExtras";
 import { EditionLeaderboards, MethodBreakdown } from "@/components/awards/EditionStats";
 import { MethodLegend } from "@/components/awards/MethodLegend";
 import { WinnerSpotlight } from "@/components/awards/WinnerSpotlight";
@@ -138,6 +139,13 @@ export function EditionHome({ edition }: { edition: Edition }) {
           ))}
         </ul>
       </Container>
+
+      {/* Prêmios extras e categorias só em texto */}
+      {(edition.extraAwards.length > 0 || edition.textCategories.length > 0) && (
+        <Container as="section" className="pt-20">
+          <EditionExtras edition={edition} />
+        </Container>
+      )}
 
       {/* Vencedores */}
       <Container as="section" className="pt-20">

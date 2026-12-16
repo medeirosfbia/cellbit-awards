@@ -21,6 +21,11 @@ export interface RawNominee {
   name: string;
   /** Caminho opcional de imagem (ex.: "/images/games/big-walk.jpg"). */
   image?: string;
+  /**
+   * Indicado que não é um jogo (ex.: uma piada): aparece só pelo nome na
+   * categoria, sem página própria e fora das listas e estatísticas.
+   */
+  textOnly?: boolean;
 }
 
 export interface RawCategory {
@@ -75,6 +80,31 @@ export interface Vod extends RawVod {
   twitchId?: string;
 }
 
+/**
+ * Prêmio citado fora da cerimônia (ex.: faixa "X também venceu na categoria Y"),
+ * sem indicados nem modalidade de votação conhecidos.
+ */
+export interface RawExtraAward {
+  name: string;
+  /** Id de um indicado desta edição. */
+  winner: string;
+  /** Momento do vídeo da edição em que o prêmio é citado, em segundos. */
+  vodTimestamp?: number;
+}
+
+/**
+ * Categoria registrada só em texto (ex.: memes): indicados e vencedores
+ * pelo nome, sem páginas, fora das listas de jogos e das estatísticas.
+ */
+export interface RawTextCategory {
+  id: string;
+  name: string;
+  nominees: string[];
+  /** Vencedor por modalidade (nome do indicado). */
+  winners: Record<string, string | null>;
+  vodTimestamps?: RawCategory["vodTimestamps"];
+}
+
 export interface RawEdition {
   edition: {
     name: string;
@@ -84,6 +114,8 @@ export interface RawEdition {
     nomineesPerCategory?: number;
     votingMethods: RawVotingMethod[];
     vod?: RawVod;
+    extraAwards?: RawExtraAward[];
+    textCategories?: RawTextCategory[];
   };
   categories: RawCategory[];
 }
@@ -131,6 +163,8 @@ export interface Nominee {
   imageCredit?: ImageCredit;
   kind: EntityKind;
   href: string;
+  /** Sem página própria (ver `RawNominee.textOnly`). */
+  textOnly?: boolean;
   outcomes: Record<string, MethodOutcome>;
 }
 
@@ -165,6 +199,14 @@ export interface Edition {
   isLatest: boolean;
   href: string;
   vod?: Vod;
+  extraAwards: ExtraAward[];
+  textCategories: RawTextCategory[];
+}
+
+export interface ExtraAward {
+  name: string;
+  winner: Nominee;
+  vodTimestamp?: number;
 }
 
 export interface Nomination {
@@ -183,4 +225,6 @@ export interface Entity {
   imageCredit?: ImageCredit;
   href: string;
   nominations: Nomination[];
+  /** Prêmios extras (ver `RawExtraAward`), mais recentes primeiro. */
+  extraAwards: { editionYear: number; name: string; editionHref: string }[];
 }

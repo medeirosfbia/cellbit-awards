@@ -45,6 +45,7 @@ const manual: Record<EntityKind, Record<string, string>> = {
   game: manualManifest.games,
   character: manualManifest.characters,
 };
+const manualCredits = (manualManifest as { credits?: Record<string, ImageCredit> }).credits ?? {};
 
 /**
  * Imagem de um jogo ou personagem, em ordem de prioridade:
@@ -54,7 +55,10 @@ const manual: Record<EntityKind, Record<string, string>> = {
  */
 function coverFor(kind: EntityKind, id: string, image?: string) {
   if (image) return { image };
-  if (manual[kind][id]) return { image: manual[kind][id] };
+  if (manual[kind][id]) {
+    const imageCredit = kind === "game" ? manualCredits[id] : undefined;
+    return { image: manual[kind][id], ...(imageCredit && { imageCredit }) };
+  }
   const entry = kind === "game" ? covers[id] : undefined;
   if (!entry) return {};
   return {
@@ -92,6 +96,7 @@ function buildEdition(source: EditionSource): Edition {
       ...coverFor(nomineeKind, n.id, n.image),
       kind: nomineeKind,
       href: entityHref(nomineeKind, n.id),
+      ...(n.textOnly && { textOnly: true }),
       outcomes: Object.fromEntries(
         methodIds.map((m) => [
           m,
@@ -115,6 +120,13 @@ function buildEdition(source: EditionSource): Edition {
     };
   });
 
+  const nomineeById = new Map(normalized.flatMap((c) => c.nominees).map((n) => [n.id, n]));
+  const extraAwards = (edition.extraAwards ?? []).map((a) => {
+    const winner = nomineeById.get(a.winner);
+    if (!winner) throw new Error(`${edition.year}: prêmio extra "${a.name}" com vencedor desconhecido "${a.winner}"`);
+    return { name: a.name, winner, vodTimestamp: a.vodTimestamp };
+  });
+
   return {
     year: edition.year,
     name: edition.name,
@@ -133,6 +145,8 @@ function buildEdition(source: EditionSource): Edition {
       youtubeId: youtubeId(edition.vod.url),
       twitchId: twitchVideoId(edition.vod.url),
     },
+    extraAwards,
+    textCategories: edition.textCategories ?? [],
   };
 }
 
@@ -147,6 +161,7 @@ function buildEntities(): Map<string, Entity> {
   for (const edition of [...editions].reverse()) {
     for (const category of edition.categories) {
       for (const nominee of category.nominees) {
+        if (nominee.textOnly) continue;
         const key = `${nominee.kind}:${nominee.id}`;
         const existing = map.get(key);
         const nomination = {
@@ -172,9 +187,17 @@ function buildEntities(): Map<string, Entity> {
             imageCredit: nominee.imageCredit,
             href: nominee.href,
             nominations: [nomination],
+            extraAwards: [],
           });
         }
       }
+    }
+    for (const award of edition.extraAwards) {
+      map.get(`${award.winner.kind}:${award.winner.id}`)?.extraAwards.unshift({
+        editionYear: edition.year,
+        name: award.name,
+        editionHref: edition.href,
+      });
     }
   }
   // Indicações mais recentes primeiro.
@@ -247,6 +270,7 @@ export function getEntitiesForEdition(edition: Edition, kind?: EntityKind): Enti
   const keys = new Set<string>();
   for (const category of edition.categories) {
     for (const n of category.nominees) {
+      if (n.textOnly) continue;
       if (!kind || n.kind === kind) keys.add(`${n.kind}:${n.id}`);
     }
   }

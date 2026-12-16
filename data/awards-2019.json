@@ -1,0 +1,410 @@
+{
+  "edition": {
+    "name": "Cellbit Awards",
+    "year": 2019,
+    "description": "Premiação de jogos apresentada por Cellbit.",
+    "totalCategories": 8,
+    "votingMethods": [
+      {
+        "id": "chat",
+        "name": "Votação do Chat",
+        "description": "Vencedor escolhido pelo público."
+      },
+      {
+        "id": "cellbit",
+        "name": "Escolha do Cellbit",
+        "description": "Vencedor escolhido pelo próprio Cellbit."
+      }
+    ],
+    "vod": {
+      "url": "https://www.youtube.com/watch?v=etch1RW_lwE",
+      "title": "CELLBIT AWARDS 2019 [COMPLETO]",
+      "channel": "Cellbit Lives",
+      "date": "2019-12-21"
+    },
+    "extraAwards": [
+      {
+        "name": "Melhor Cena",
+        "winner": "gris",
+        "vodTimestamp": 251
+      },
+      {
+        "name": "Dificuldade",
+        "winner": "lies-lies-lies",
+        "vodTimestamp": 963
+      },
+      {
+        "name": "Narrativa",
+        "winner": "outer-wilds",
+        "vodTimestamp": 1587
+      }
+    ],
+    "textCategories": [
+      {
+        "id": "pior-meme",
+        "name": "Pior Meme",
+        "nominees": [
+          "Caneta Azul",
+          "É o Brad",
+          "Lanso a Braba",
+          "O Curso",
+          "Ticolé"
+        ],
+        "winners": {
+          "chat": "Caneta Azul",
+          "cellbit": "Caneta Azul"
+        },
+        "vodTimestamps": {
+          "nominees": 1009,
+          "winners": {
+            "chat": 1055,
+            "cellbit": 1074
+          }
+        }
+      },
+      {
+        "id": "melhor-meme",
+        "name": "Melhor Meme",
+        "nominees": [
+          "Alek",
+          "Corsinha Derrapando em Marte",
+          "Jacquin",
+          "Keanu Reeves",
+          "OK Boomer",
+          "spongePls"
+        ],
+        "winners": {
+          "chat": "Jacquin",
+          "cellbit": "spongePls"
+        },
+        "vodTimestamps": {
+          "nominees": 1127,
+          "winners": {
+            "chat": 1173,
+            "cellbit": 1183
+          }
+        }
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "direcao-de-arte",
+      "name": "Direção de Arte",
+      "nominees": [
+        {
+          "id": "a-plague-tale-innocence",
+          "name": "A Plague Tale: Innocence"
+        },
+        {
+          "id": "blasphemous",
+          "name": "Blasphemous"
+        },
+        {
+          "id": "control",
+          "name": "Control"
+        },
+        {
+          "id": "death-stranding",
+          "name": "Death Stranding"
+        },
+        {
+          "id": "gris",
+          "name": "Gris"
+        },
+        {
+          "id": "katana-zero",
+          "name": "Katana Zero"
+        }
+      ],
+      "winners": {
+        "chat": "gris",
+        "cellbit": "gris"
+      },
+      "vodTimestamps": {
+        "nominees": 190,
+        "winners": {
+          "chat": 237,
+          "cellbit": 247
+        }
+      }
+    },
+    {
+      "id": "pior-aaa",
+      "name": "Pior AAA",
+      "nominees": [
+        {
+          "id": "control",
+          "name": "Control"
+        },
+        {
+          "id": "jump-force",
+          "name": "Jump Force"
+        },
+        {
+          "id": "kingdom-hearts-iii",
+          "name": "Kingdom Hearts III"
+        },
+        {
+          "id": "man-of-medan",
+          "name": "The Dark Pictures Anthology: Man of Medan"
+        }
+      ],
+      "winners": {
+        "chat": "jump-force",
+        "cellbit": "jump-force"
+      },
+      "vodTimestamps": {
+        "nominees": 303,
+        "winners": {
+          "chat": 335,
+          "cellbit": 342
+        }
+      }
+    },
+    {
+      "id": "decepcao-do-ano",
+      "name": "Decepção",
+      "nominees": [
+        {
+          "id": "control",
+          "name": "Control"
+        },
+        {
+          "id": "eastshade",
+          "name": "Eastshade"
+        },
+        {
+          "id": "life-is-strange-2",
+          "name": "Life is Strange 2"
+        },
+        {
+          "id": "man-of-medan",
+          "name": "The Dark Pictures Anthology: Man of Medan"
+        },
+        {
+          "id": "telling-lies",
+          "name": "Telling Lies"
+        },
+        {
+          "id": "we-were-here-together",
+          "name": "We Were Here Together"
+        }
+      ],
+      "winners": {
+        "chat": "control",
+        "cellbit": "man-of-medan"
+      },
+      "vodTimestamps": {
+        "nominees": 403,
+        "winners": {
+          "chat": 501,
+          "cellbit": 511
+        }
+      }
+    },
+    {
+      "id": "terror",
+      "name": "Terror",
+      "nominees": [
+        {
+          "id": "blair-witch",
+          "name": "Blair Witch"
+        },
+        {
+          "id": "devotion",
+          "name": "Devotion"
+        },
+        {
+          "id": "resident-evil-2",
+          "name": "Resident Evil 2"
+        },
+        {
+          "id": "song-of-horror",
+          "name": "Song of Horror"
+        },
+        {
+          "id": "visage",
+          "name": "Visage"
+        },
+        {
+          "id": "the-beast-inside",
+          "name": "The Beast Inside"
+        }
+      ],
+      "winners": {
+        "chat": "resident-evil-2",
+        "cellbit": "devotion"
+      },
+      "vodTimestamps": {
+        "nominees": 585,
+        "winners": {
+          "chat": 639,
+          "cellbit": 664
+        }
+      }
+    },
+    {
+      "id": "inovacao",
+      "name": "Inovação",
+      "nominees": [
+        {
+          "id": "ancestors-the-humankind-odyssey",
+          "name": "Ancestors: The Humankind Odyssey"
+        },
+        {
+          "id": "baba-is-you",
+          "name": "Baba Is You"
+        },
+        {
+          "id": "heavens-vault",
+          "name": "Heaven's Vault"
+        },
+        {
+          "id": "superliminal",
+          "name": "Superliminal"
+        },
+        {
+          "id": "the-textorcist",
+          "name": "The Textorcist"
+        },
+        {
+          "id": "unheard",
+          "name": "Unheard"
+        },
+        {
+          "id": "what-the-golf",
+          "name": "What the Golf?"
+        }
+      ],
+      "winners": {
+        "chat": "superliminal",
+        "cellbit": "heavens-vault"
+      },
+      "vodTimestamps": {
+        "nominees": 771,
+        "winners": {
+          "chat": 813,
+          "cellbit": 824
+        }
+      }
+    },
+    {
+      "id": "enigma",
+      "name": "Enigma do Ano",
+      "nominees": [
+        {
+          "id": "cartas-do-assassino",
+          "name": "Cartas do Assassino",
+          "textOnly": true
+        },
+        {
+          "id": "lies-lies-lies",
+          "name": "Lies, Lies, Lies"
+        },
+        {
+          "id": "please-love-my-computer-game",
+          "name": "Please Love My Computer Game"
+        },
+        {
+          "id": "no-players-online",
+          "name": "No Players Online"
+        },
+        {
+          "id": "tentar-abrir-cod",
+          "name": "Tentar Abrir COD",
+          "textOnly": true
+        }
+      ],
+      "winners": {
+        "chat": "lies-lies-lies",
+        "cellbit": "lies-lies-lies"
+      },
+      "vodTimestamps": {
+        "nominees": 891,
+        "winners": {
+          "chat": 943,
+          "cellbit": 956
+        }
+      }
+    },
+    {
+      "id": "trilha-sonora",
+      "name": "Trilha Sonora",
+      "nominees": [
+        {
+          "id": "the-7th-guest-and-the-13th-doll",
+          "name": "The 7th Guest & The 13th Doll"
+        },
+        {
+          "id": "gris",
+          "name": "Gris"
+        },
+        {
+          "id": "katana-zero",
+          "name": "Katana Zero"
+        },
+        {
+          "id": "my-friend-pedro",
+          "name": "My Friend Pedro"
+        },
+        {
+          "id": "sayonara-wild-hearts",
+          "name": "Sayonara Wild Hearts"
+        }
+      ],
+      "winners": {
+        "chat": "gris",
+        "cellbit": "sayonara-wild-hearts"
+      },
+      "vodTimestamps": {
+        "nominees": 1239,
+        "winners": {
+          "chat": 1293,
+          "cellbit": 1301
+        }
+      }
+    },
+    {
+      "id": "jogo-do-ano",
+      "name": "Jogo do Ano",
+      "nominees": [
+        {
+          "id": "baba-is-you",
+          "name": "Baba Is You"
+        },
+        {
+          "id": "gris",
+          "name": "Gris"
+        },
+        {
+          "id": "heavens-vault",
+          "name": "Heaven's Vault"
+        },
+        {
+          "id": "lies-lies-lies",
+          "name": "Lies, Lies, Lies"
+        },
+        {
+          "id": "outer-wilds",
+          "name": "Outer Wilds"
+        },
+        {
+          "id": "resident-evil-2",
+          "name": "Resident Evil 2"
+        }
+      ],
+      "winners": {
+        "chat": "outer-wilds",
+        "cellbit": "outer-wilds"
+      },
+      "vodTimestamps": {
+        "nominees": 1402,
+        "winners": {
+          "chat": 1543,
+          "cellbit": 1567
+        }
+      }
+    }
+  ]
+}

@@ -18,18 +18,17 @@ export function NomineeList({
     <ol className={size === "sm" ? "flex flex-col gap-1.5" : "flex flex-col gap-2.5"}>
       {category.nominees.map((nominee) => {
         const isWinner = methods.some((m) => nominee.outcomes[m.id] === "won");
-        return (
-          <li key={nominee.id}>
-            <Link
-              href={nominee.href}
-              className={`group flex items-center gap-3 rounded-lg border transition-colors ${
+        const className = `group flex items-center gap-3 rounded-lg border transition-colors ${
                 size === "sm" ? "px-2.5 py-2" : "p-3 sm:gap-4"
               } ${
                 isWinner
                   ? "border-gold-500/35 bg-gold-900/30 hover:border-gold-400/60"
-                  : "border-transparent hover:border-bone-100/10 hover:bg-ink-800"
-              }`}
-            >
+                  : nominee.textOnly
+                    ? "border-transparent"
+                    : "border-transparent hover:border-bone-100/10 hover:bg-ink-800"
+              }`;
+        const content = (
+            <>
               {size === "md" && (
                 <Cover
                   name={nominee.name}
@@ -44,11 +43,23 @@ export function NomineeList({
                   name={nominee.name}
                   className={`min-w-0 text-pretty ${size === "sm" ? "text-sm" : "text-base"} ${
                     isWinner ? "font-medium text-bone-50" : "text-bone-200"
-                  } transition-colors group-hover:text-gold-200`}
+                  } ${nominee.textOnly ? "" : "transition-colors group-hover:text-gold-200"}`}
                 />
                 <OutcomeBadges outcomes={nominee.outcomes} methods={methods} />
               </div>
-            </Link>
+            </>
+        );
+        return (
+          <li key={nominee.id}>
+            {nominee.textOnly ? (
+              <div className={className} title="Não é um jogo: sem página no arquivo">
+                {content}
+              </div>
+            ) : (
+              <Link href={nominee.href} className={className}>
+                {content}
+              </Link>
+            )}
           </li>
         );
       })}

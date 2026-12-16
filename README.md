@@ -128,6 +128,26 @@ Campos opcionais da categoria:
 - A diferença para `null`: `null` é um resultado que existiu e ainda não foi registrado. Uma modalidade fora de `methods` simplesmente não aconteceu. O site mostra "sem votação", não conta como pendente e não entra em vitórias duplas nem decisões divididas.
 - `note` é uma observação editorial (curiosidades, contexto) mostrada abaixo dos vencedores.
 
+### O que não é jogo (opcional)
+
+O arquivo registra jogos. O que concorreu mas não é jogo fica só em texto:
+
+```json
+"edition": {
+  "extraAwards": [{ "name": "Narrativa", "winner": "outer-wilds", "vodTimestamp": 1587 }],
+  "textCategories": [{
+    "id": "pior-meme", "name": "Pior Meme",
+    "nominees": ["Caneta Azul", "…"],
+    "winners": { "chat": "Caneta Azul", "cellbit": "Caneta Azul" }
+  }]
+},
+"categories": [{ "nominees": [{ "id": "tentar-abrir-cod", "name": "Tentar Abrir COD", "textOnly": true }] }]
+```
+
+- `textOnly: true` num indicado: aparece na categoria só pelo nome, sem página, e fica fora das listas de jogos e das estatísticas (ex.: piadas em Enigma do Ano 2019).
+- `textCategories`: categorias inteiras que não são de jogos (ex.: memes em 2019). Aparecem só na página da edição e não contam em `totalCategories`.
+- `extraAwards`: prêmios citados fora da cerimônia, como as faixas "X também venceu na categoria Y" de 2019. O vencedor é o id de um indicado da edição. Aparecem na página da edição ("Outros prêmios") e na página do jogo.
+
 ### Vídeo da cerimônia (opcional)
 
 Cada edição pode registrar o vídeo oficial e os momentos de cada categoria, para criar links com tempo marcado:

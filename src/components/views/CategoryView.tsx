@@ -47,11 +47,13 @@ export function CategoryView({ edition, category }: { edition: Edition; category
           {category.name}
         </h1>
         <p className="mt-4 text-bone-400">
-          {plural(
-            category.nominees.length,
-            category.nomineeKind === "character" ? "personagem indicado" : "jogo indicado",
-            category.nomineeKind === "character" ? "personagens indicados" : "jogos indicados",
-          )}
+          {category.nominees.some((n) => n.textOnly)
+            ? plural(category.nominees.length, "indicado", "indicados")
+            : plural(
+                category.nominees.length,
+                category.nomineeKind === "character" ? "personagem indicado" : "jogo indicado",
+                category.nomineeKind === "character" ? "personagens indicados" : "jogos indicados",
+              )}
         </p>
       </header>
 

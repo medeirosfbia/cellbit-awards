@@ -10,6 +10,7 @@
  * personagens) ficam aqui, fora do JSON.
  */
 import type { EditionSource, RawEdition } from "@/lib/types";
+import awards2019 from "./awards-2019.json";
 import awards2020 from "./awards-2020.json";
 import awards2022 from "./awards-2022.json";
 import awards2023 from "./awards-2023.json";
@@ -41,6 +42,10 @@ export const editionSources: EditionSource[] = [
     data: awards2020 as RawEdition,
     featuredCategoryId: "jogo-do-ano",
     characterCategoryIds: ["melhor-personagem"],
+  },
+  {
+    data: awards2019 as RawEdition,
+    featuredCategoryId: "jogo-do-ano",
   },
 ];
 

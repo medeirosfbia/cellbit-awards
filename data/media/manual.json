@@ -1,9 +1,13 @@
 {
-  "$comment": "Imagens adicionadas manualmente (não são tocadas por `npm run covers`). Caminhos relativos a /public. Formato recomendado: WebP 600×900 (2:3).",
+  "$comment": "Imagens adicionadas manualmente (não são tocadas por `npm run covers`). Caminhos relativos a /public. Formato recomendado: WebP 600×900 (2:3). `credits` (opcional): origem de uma imagem manual, mostrada na página do jogo.",
   "games": {
     "tenebrae-lux": "/images/games/tenebrae-lux.webp",
     "golden-idol-the-sins-of-new-wells": "/images/games/golden-idol-the-sins-of-new-wells.webp",
-    "arg-do-qsmp": "/images/games/arg-do-qsmp.webp"
+    "arg-do-qsmp": "/images/games/arg-do-qsmp.webp",
+    "cartas-do-assassino": "/images/games/cartas-do-assassino.webp",
+    "tentar-abrir-cod": "/images/games/tentar-abrir-cod.webp",
+    "lies-lies-lies": "/images/games/lies-lies-lies.webp",
+    "the-7th-guest-and-the-13th-doll": "/images/games/the-7th-guest-and-the-13th-doll.webp"
   },
   "characters": {
     "abby": "/images/characters/abby.webp",
@@ -32,5 +36,27 @@
     "two-sea-of-stars": "/images/characters/two-sea-of-stars.webp",
     "verso": "/images/characters/verso.webp",
     "zagreus": "/images/characters/zagreus.webp"
+  },
+  "credits": {
+    "cartas-do-assassino": {
+      "source": "Quadro do vídeo Cellbit Awards 2019",
+      "sourceUrl": "https://www.youtube.com/watch?v=etch1RW_lwE&t=903s",
+      "author": "Cellbit Lives"
+    },
+    "tentar-abrir-cod": {
+      "source": "Quadro do vídeo Cellbit Awards 2019",
+      "sourceUrl": "https://www.youtube.com/watch?v=etch1RW_lwE&t=930s",
+      "author": "Cellbit Lives"
+    },
+    "lies-lies-lies": {
+      "source": "Quadro do vídeo Cellbit Awards 2019",
+      "sourceUrl": "https://www.youtube.com/watch?v=etch1RW_lwE&t=909s",
+      "author": "Cellbit Lives"
+    },
+    "the-7th-guest-and-the-13th-doll": {
+      "source": "Quadro do vídeo Cellbit Awards 2019",
+      "sourceUrl": "https://www.youtube.com/watch?v=etch1RW_lwE&t=1252s",
+      "author": "Cellbit Lives"
+    }
   }
 }

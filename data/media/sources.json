@@ -726,5 +726,106 @@
     "steamAppId": 1380390,
     "match": "Dread X Collection 2",
     "note": "Sucker for Love fazia parte do Dread X Collection 2; usa a capa da coletânea."
+  },
+  "a-plague-tale-innocence": {
+    "steamAppId": 752590
+  },
+  "blasphemous": {
+    "steamAppId": 774361
+  },
+  "control": {
+    "steamAppId": 870780
+  },
+  "death-stranding": {
+    "steamAppId": 1190460
+  },
+  "gris": {
+    "steamAppId": 683320,
+    "prefer": "steam"
+  },
+  "katana-zero": {
+    "steamAppId": 460950
+  },
+  "jump-force": {
+    "search": "Jump Force"
+  },
+  "kingdom-hearts-iii": {
+    "search": "Kingdom Hearts III"
+  },
+  "man-of-medan": {
+    "steamAppId": 939850
+  },
+  "eastshade": {
+    "steamAppId": 715560
+  },
+  "life-is-strange-2": {
+    "steamAppId": 532210
+  },
+  "telling-lies": {
+    "steamAppId": 762830
+  },
+  "we-were-here-together": {
+    "steamAppId": 865360
+  },
+  "blair-witch": {
+    "steamAppId": 1092660
+  },
+  "devotion": {
+    "search": "Devotion"
+  },
+  "resident-evil-2": {
+    "steamAppId": 883710
+  },
+  "song-of-horror": {
+    "steamAppId": 1096570
+  },
+  "visage": {
+    "steamAppId": 594330
+  },
+  "the-beast-inside": {
+    "steamAppId": 792300
+  },
+  "ancestors-the-humankind-odyssey": {
+    "steamAppId": 536270
+  },
+  "baba-is-you": {
+    "steamAppId": 736260
+  },
+  "heavens-vault": {
+    "steamAppId": 774201
+  },
+  "superliminal": {
+    "steamAppId": 1049410
+  },
+  "the-textorcist": {
+    "steamAppId": 940680
+  },
+  "unheard": {
+    "steamAppId": 942970,
+    "prefer": "steam"
+  },
+  "what-the-golf": {
+    "steamAppId": 785790
+  },
+  "lies-lies-lies": {
+    "skip": "Imagem manual (data/media/manual.json): quadro do vídeo de 2019; fora da Steam e sem capa no SteamGridDB."
+  },
+  "please-love-my-computer-game": {
+    "steamAppId": 796910
+  },
+  "no-players-online": {
+    "steamAppId": 2701800
+  },
+  "the-7th-guest-and-the-13th-doll": {
+    "skip": "Imagem manual (data/media/manual.json): quadro do vídeo de 2019; indicação conjunta, sem capa única."
+  },
+  "my-friend-pedro": {
+    "steamAppId": 557340
+  },
+  "sayonara-wild-hearts": {
+    "steamAppId": 1122720
+  },
+  "outer-wilds": {
+    "steamAppId": 753640
   }
 }

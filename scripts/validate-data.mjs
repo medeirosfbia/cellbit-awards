@@ -11,7 +11,9 @@
  * - vencedores (não nulos) existentes entre os indicados da categoria;
  * - o mesmo id sempre com o mesmo nome dentro da edição;
  * - tempos do vídeo (vodTimestamps): segundos válidos, modalidades declaradas
- *   e edition.vod presente.
+ *   e edition.vod presente;
+ * - prêmios extras (edition.extraAwards) com vencedor entre os indicados da edição;
+ * - categorias só em texto (edition.textCategories) com vencedores entre os indicados.
  */
 import { readdirSync, readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
@@ -81,6 +83,7 @@ for (const file of files) {
       if (!n.id || !slug.test(n.id)) errors.push(at(`indicado com id inválido: ${JSON.stringify(n)}`));
       if (!n.name) errors.push(at(`indicado "${n.id}" sem nome`));
       if (ids.has(n.id)) errors.push(at(`indicado "${n.id}" duplicado`));
+      if (n.textOnly !== undefined && n.textOnly !== true) errors.push(at(`indicado "${n.id}": textOnly deve ser true`));
       ids.add(n.id);
       const known = namesById.get(n.id);
       if (known && known !== n.name)
@@ -122,6 +125,31 @@ for (const file of files) {
       if (!held.includes(m)) errors.push(at(`winners.${m} não é uma modalidade desta categoria`));
       if (!isSec(v)) errors.push(at(`winners.${m} não é um número de segundos`));
     }
+  }
+
+  const entityIds = new Set(
+    categories.flatMap((c) => (c.nominees ?? []).filter((n) => !n.textOnly).map((n) => n.id)),
+  );
+  for (const a of edition.extraAwards ?? []) {
+    const at = (msg) => where(`prêmio extra "${a.name}": ${msg}`);
+    if (!a.name) errors.push(at("nome ausente"));
+    if (!entityIds.has(a.winner)) errors.push(at(`vencedor "${a.winner}" não é um indicado (com página) desta edição`));
+    if (a.vodTimestamp !== undefined && (!edition.vod || !isSec(a.vodTimestamp)))
+      errors.push(at("vodTimestamp inválido ou edition.vod ausente"));
+  }
+  for (const c of edition.textCategories ?? []) {
+    const at = (msg) => where(`categoria só em texto "${c.id}": ${msg}`);
+    if (!c.id || !slug.test(c.id)) errors.push(at("id ausente ou fora do formato slug"));
+    if (categoryIds.has(c.id)) errors.push(at("id repete o de outra categoria"));
+    categoryIds.add(c.id);
+    if (!c.name || !Array.isArray(c.nominees) || c.nominees.length === 0) errors.push(at("nome ou indicados ausentes"));
+    for (const [m, w] of Object.entries(c.winners ?? {})) {
+      if (!methods.includes(m)) errors.push(at(`winners.${m} não é uma modalidade declarada`));
+      if (w !== null && !c.nominees?.includes(w)) errors.push(at(`winners.${m} = "${w}" não está entre os indicados`));
+    }
+    const t = c.vodTimestamps;
+    if (t && (!edition.vod || (t.nominees !== undefined && !isSec(t.nominees)) || Object.values(t.winners ?? {}).some((v) => !isSec(v))))
+      errors.push(at("vodTimestamps inválido ou edition.vod ausente"));
   }
 
   console.log(`✓ ${file}: ${categories.length} categorias verificadas`);
